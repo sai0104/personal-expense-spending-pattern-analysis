@@ -1,0 +1,2947 @@
+date,category,description,amount,payment_mode
+2023-11-01,Food & Dining,Food & Dining payment 17,174,UPI
+2023-11-01,Food & Dining,Food & Dining payment 19,229,Net Banking
+2023-11-01,Rent,Rent payment 1,9750,UPI
+2023-11-02,Transport,Transport payment 17,147,UPI
+2023-11-03,Food & Dining,Food & Dining payment 24,337,UPI
+2023-11-03,Health,Health payment 1,258,UPI
+2023-11-04,Food & Dining,Food & Dining payment 27,169,UPI
+2023-11-04,Groceries,Groceries payment 1,721,Credit Card
+2023-11-04,Groceries,Groceries payment 7,666,Net Banking
+2023-11-04,Transport,Transport payment 10,94,Debit Card
+2023-11-04,Utilities,Utilities payment 4,509,UPI
+2023-11-05,Food & Dining,Food & Dining payment 12,178,UPI
+2023-11-05,Groceries,Groceries payment 3,682,Debit Card
+2023-11-05,Transport,Transport payment 9,121,Credit Card
+2023-11-06,Food & Dining,Food & Dining payment 6,244,Net Banking
+2023-11-06,Transport,Transport payment 2,192,Cash
+2023-11-06,Transport,Transport payment 6,142,UPI
+2023-11-07,Transport,Transport payment 5,107,UPI
+2023-11-07,Utilities,Utilities payment 2,314,UPI
+2023-11-07,Utilities,Utilities payment 3,598,Net Banking
+2023-11-08,Education,Education payment 1,417,Cash
+2023-11-08,Food & Dining,Food & Dining payment 4,185,Cash
+2023-11-08,Transport,Transport payment 7,170,UPI
+2023-11-10,Food & Dining,Food & Dining payment 23,283,Credit Card
+2023-11-10,Food & Dining,Food & Dining payment 9,222,UPI
+2023-11-11,Food & Dining,Food & Dining payment 18,327,Credit Card
+2023-11-12,Utilities,Utilities payment 1,694,UPI
+2023-11-13,Groceries,Groceries payment 10,340,Credit Card
+2023-11-13,Groceries,Groceries payment 8,553,UPI
+2023-11-14,Food & Dining,Food & Dining payment 1,1056,Net Banking
+2023-11-15,Food & Dining,Food & Dining payment 28,218,UPI
+2023-11-15,Others,Others payment 2,342,Credit Card
+2023-11-15,Transport,Transport payment 1,148,UPI
+2023-11-15,Transport,Transport payment 18,133,UPI
+2023-11-16,Food & Dining,Food & Dining payment 5,218,UPI
+2023-11-17,Food & Dining,Food & Dining payment 14,177,Cash
+2023-11-17,Food & Dining,Food & Dining payment 16,180,Credit Card
+2023-11-17,Others,Others payment 3,445,UPI
+2023-11-17,Transport,Transport payment 16,102,UPI
+2023-11-18,Education,Education payment 2,166,Net Banking
+2023-11-18,Entertainment,Entertainment payment 5,327,UPI
+2023-11-18,Shopping,Shopping payment 4,2146,UPI
+2023-11-19,Entertainment,Entertainment payment 2,204,UPI
+2023-11-19,Food & Dining,Food & Dining payment 10,155,UPI
+2023-11-19,Food & Dining,Food & Dining payment 11,200,Credit Card
+2023-11-19,Transport,Transport payment 14,112,Credit Card
+2023-11-19,Transport,Transport payment 8,138,UPI
+2023-11-20,Transport,Transport payment 12,156,UPI
+2023-11-20,Transport,Transport payment 13,99,Credit Card
+2023-11-21,Travel,Travel payment 2,760,UPI
+2023-11-22,Entertainment,Entertainment payment 4,329,UPI
+2023-11-22,Transport,Transport payment 3,177,UPI
+2023-11-23,Entertainment,Entertainment payment 1,365,Credit Card
+2023-11-23,Food & Dining,Food & Dining payment 13,144,Credit Card
+2023-11-23,Groceries,Groceries payment 2,649,UPI
+2023-11-23,Health,Health payment 2,193,UPI
+2023-11-23,Shopping,Shopping payment 5,1619,UPI
+2023-11-23,Transport,Transport payment 15,105,UPI
+2023-11-24,Food & Dining,Food & Dining payment 15,311,UPI
+2023-11-25,Entertainment,Entertainment payment 6,301,Cash
+2023-11-25,Food & Dining,Food & Dining payment 22,218,UPI
+2023-11-25,Groceries,Groceries payment 6,398,UPI
+2023-11-25,Others,Others payment 1,387,Cash
+2023-11-25,Travel,Travel payment 1,574,UPI
+2023-11-26,Entertainment,Entertainment payment 3,222,Credit Card
+2023-11-26,Food & Dining,Food & Dining payment 21,150,UPI
+2023-11-26,Food & Dining,Food & Dining payment 25,215,UPI
+2023-11-26,Food & Dining,Food & Dining payment 3,230,UPI
+2023-11-26,Food & Dining,Food & Dining payment 8,339,Credit Card
+2023-11-26,Transport,Transport payment 4,192,Debit Card
+2023-11-27,Food & Dining,Food & Dining payment 7,171,UPI
+2023-11-28,Food & Dining,Food & Dining payment 20,299,UPI
+2023-11-28,Shopping,Shopping payment 2,1672,UPI
+2023-11-28,Transport,Transport payment 11,157,UPI
+2023-11-29,Food & Dining,Food & Dining payment 2,1056,UPI
+2023-11-29,Food & Dining,Food & Dining payment 26,311,UPI
+2023-11-29,Shopping,Shopping payment 3,1367,UPI
+2023-11-30,Groceries,Groceries payment 4,304,UPI
+2023-11-30,Groceries,Groceries payment 5,453,UPI
+2023-11-30,Groceries,Groceries payment 9,463,UPI
+2023-11-30,Shopping,Shopping payment 1,892,UPI
+2023-12-01,Entertainment,Entertainment payment 4,181,Cash
+2023-12-01,Rent,Rent payment 1,9750,Credit Card
+2023-12-02,Food & Dining,Food & Dining payment 16,196,Net Banking
+2023-12-02,Food & Dining,Food & Dining payment 6,146,UPI
+2023-12-02,Health,Health payment 1,166,Net Banking
+2023-12-03,Groceries,Groceries payment 5,673,UPI
+2023-12-03,Transport,Transport payment 9,113,UPI
+2023-12-04,Entertainment,Entertainment payment 1,364,Cash
+2023-12-04,Shopping,Shopping payment 4,1123,Net Banking
+2023-12-04,Transport,Transport payment 6,157,UPI
+2023-12-04,Utilities,Utilities payment 2,459,UPI
+2023-12-05,Food & Dining,Food & Dining payment 12,239,Debit Card
+2023-12-05,Food & Dining,Food & Dining payment 27,269,Debit Card
+2023-12-05,Transport,Transport payment 14,143,Credit Card
+2023-12-05,Transport,Transport payment 16,116,Credit Card
+2023-12-06,Entertainment,Entertainment payment 3,337,UPI
+2023-12-06,Transport,Transport payment 18,180,UPI
+2023-12-06,Transport,Transport payment 5,141,UPI
+2023-12-07,Food & Dining,Food & Dining payment 14,180,UPI
+2023-12-08,Transport,Transport payment 11,104,UPI
+2023-12-08,Transport,Transport payment 8,149,UPI
+2023-12-09,Entertainment,Entertainment payment 6,284,Cash
+2023-12-09,Food & Dining,Food & Dining payment 1,1056,Credit Card
+2023-12-09,Food & Dining,Food & Dining payment 19,145,UPI
+2023-12-09,Groceries,Groceries payment 6,381,Net Banking
+2023-12-09,Transport,Transport payment 10,141,Debit Card
+2023-12-09,Transport,Transport payment 4,110,Credit Card
+2023-12-09,Utilities,Utilities payment 3,393,Cash
+2023-12-10,Food & Dining,Food & Dining payment 28,157,UPI
+2023-12-10,Shopping,Shopping payment 5,1193,UPI
+2023-12-10,Utilities,Utilities payment 1,401,Debit Card
+2023-12-11,Groceries,Groceries payment 8,283,Net Banking
+2023-12-11,Others,Others payment 3,431,UPI
+2023-12-12,Food & Dining,Food & Dining payment 17,144,UPI
+2023-12-12,Groceries,Groceries payment 10,495,Net Banking
+2023-12-12,Transport,Transport payment 13,189,UPI
+2023-12-12,Transport,Transport payment 2,176,UPI
+2023-12-13,Food & Dining,Food & Dining payment 15,271,UPI
+2023-12-13,Groceries,Groceries payment 9,410,UPI
+2023-12-13,Others,Others payment 2,336,Credit Card
+2023-12-14,Food & Dining,Food & Dining payment 22,207,UPI
+2023-12-14,Food & Dining,Food & Dining payment 3,141,Credit Card
+2023-12-14,Transport,Transport payment 12,88,Cash
+2023-12-15,Food & Dining,Food & Dining payment 21,315,Cash
+2023-12-16,Food & Dining,Food & Dining payment 13,172,Net Banking
+2023-12-16,Shopping,Shopping payment 1,886,UPI
+2023-12-17,Food & Dining,Food & Dining payment 25,267,UPI
+2023-12-17,Food & Dining,Food & Dining payment 5,162,Debit Card
+2023-12-17,Groceries,Groceries payment 7,687,Cash
+2023-12-18,Groceries,Groceries payment 4,585,UPI
+2023-12-18,Transport,Transport payment 7,171,UPI
+2023-12-19,Utilities,Utilities payment 4,348,UPI
+2023-12-21,Education,Education payment 1,269,Credit Card
+2023-12-22,Health,Health payment 2,289,Net Banking
+2023-12-23,Food & Dining,Food & Dining payment 26,302,UPI
+2023-12-23,Transport,Transport payment 1,133,Debit Card
+2023-12-23,Travel,Travel payment 2,918,Net Banking
+2023-12-24,Groceries,Groceries payment 1,492,Credit Card
+2023-12-25,Entertainment,Entertainment payment 5,176,UPI
+2023-12-25,Food & Dining,Food & Dining payment 20,185,Debit Card
+2023-12-26,Transport,Transport payment 17,132,Net Banking
+2023-12-27,Food & Dining,Food & Dining payment 11,218,Credit Card
+2023-12-27,Food & Dining,Food & Dining payment 8,179,UPI
+2023-12-27,Transport,Transport payment 3,159,Net Banking
+2023-12-28,Food & Dining,Food & Dining payment 4,235,Cash
+2023-12-28,Shopping,Shopping payment 3,574,Cash
+2023-12-30,Education,Education payment 2,404,UPI
+2023-12-30,Entertainment,Entertainment payment 2,293,Net Banking
+2023-12-30,Food & Dining,Food & Dining payment 10,255,Credit Card
+2023-12-30,Food & Dining,Food & Dining payment 2,1057,Net Banking
+2023-12-30,Food & Dining,Food & Dining payment 23,305,Net Banking
+2023-12-30,Groceries,Groceries payment 2,291,UPI
+2023-12-30,Groceries,Groceries payment 3,339,Credit Card
+2023-12-30,Others,Others payment 1,399,Debit Card
+2023-12-30,Shopping,Shopping payment 2,565,UPI
+2023-12-30,Transport,Transport payment 15,94,Net Banking
+2023-12-31,Food & Dining,Food & Dining payment 18,340,Debit Card
+2023-12-31,Food & Dining,Food & Dining payment 24,259,Debit Card
+2023-12-31,Food & Dining,Food & Dining payment 7,255,Credit Card
+2023-12-31,Food & Dining,Food & Dining payment 9,317,UPI
+2023-12-31,Travel,Travel payment 1,904,Net Banking
+2024-01-01,Food & Dining,Food & Dining payment 15,295,UPI
+2024-01-01,Food & Dining,Food & Dining payment 22,333,UPI
+2024-01-01,Others,Others payment 2,292,Net Banking
+2024-01-01,Rent,Rent payment 1,9750,UPI
+2024-01-03,Food & Dining,Food & Dining payment 23,265,UPI
+2024-01-03,Transport,Transport payment 10,121,Net Banking
+2024-01-04,Entertainment,Entertainment payment 4,260,UPI
+2024-01-04,Food & Dining,Food & Dining payment 1,1056,UPI
+2024-01-04,Food & Dining,Food & Dining payment 12,199,Debit Card
+2024-01-04,Groceries,Groceries payment 1,368,Net Banking
+2024-01-05,Entertainment,Entertainment payment 3,216,Credit Card
+2024-01-05,Groceries,Groceries payment 3,663,Net Banking
+2024-01-05,Others,Others payment 1,226,UPI
+2024-01-06,Entertainment,Entertainment payment 5,185,UPI
+2024-01-06,Entertainment,Entertainment payment 6,258,UPI
+2024-01-06,Transport,Transport payment 11,83,UPI
+2024-01-06,Transport,Transport payment 3,123,UPI
+2024-01-06,Transport,Transport payment 4,76,Net Banking
+2024-01-06,Utilities,Utilities payment 4,328,UPI
+2024-01-07,Education,Education payment 1,384,UPI
+2024-01-07,Food & Dining,Food & Dining payment 6,294,Cash
+2024-01-07,Groceries,Groceries payment 10,479,Debit Card
+2024-01-07,Transport,Transport payment 12,92,Credit Card
+2024-01-09,Entertainment,Entertainment payment 2,254,UPI
+2024-01-09,Food & Dining,Food & Dining payment 14,300,UPI
+2024-01-09,Food & Dining,Food & Dining payment 18,226,UPI
+2024-01-09,Food & Dining,Food & Dining payment 3,297,Cash
+2024-01-09,Food & Dining,Food & Dining payment 8,161,Debit Card
+2024-01-09,Groceries,Groceries payment 7,668,UPI
+2024-01-09,Shopping,Shopping payment 4,985,Net Banking
+2024-01-09,Transport,Transport payment 15,149,UPI
+2024-01-09,Transport,Transport payment 17,153,Cash
+2024-01-10,Shopping,Shopping payment 5,516,UPI
+2024-01-10,Transport,Transport payment 1,177,UPI
+2024-01-10,Transport,Transport payment 14,103,UPI
+2024-01-11,Entertainment,Entertainment payment 1,240,UPI
+2024-01-11,Transport,Transport payment 13,180,UPI
+2024-01-11,Transport,Transport payment 6,157,UPI
+2024-01-13,Travel,Travel payment 1,448,Net Banking
+2024-01-14,Education,Education payment 2,243,Debit Card
+2024-01-14,Food & Dining,Food & Dining payment 13,299,Cash
+2024-01-14,Food & Dining,Food & Dining payment 21,199,Cash
+2024-01-14,Groceries,Groceries payment 5,414,UPI
+2024-01-14,Groceries,Groceries payment 8,361,Cash
+2024-01-14,Transport,Transport payment 18,112,UPI
+2024-01-15,Utilities,Utilities payment 2,311,UPI
+2024-01-16,Food & Dining,Food & Dining payment 9,312,Debit Card
+2024-01-16,Others,Others payment 3,196,Net Banking
+2024-01-18,Food & Dining,Food & Dining payment 2,1057,Cash
+2024-01-18,Food & Dining,Food & Dining payment 20,134,UPI
+2024-01-18,Food & Dining,Food & Dining payment 26,335,UPI
+2024-01-19,Food & Dining,Food & Dining payment 28,152,UPI
+2024-01-19,Transport,Transport payment 8,81,Cash
+2024-01-20,Food & Dining,Food & Dining payment 17,176,Net Banking
+2024-01-20,Food & Dining,Food & Dining payment 4,319,UPI
+2024-01-20,Food & Dining,Food & Dining payment 7,215,Credit Card
+2024-01-20,Health,Health payment 1,302,UPI
+2024-01-20,Shopping,Shopping payment 2,1246,Net Banking
+2024-01-20,Transport,Transport payment 16,174,UPI
+2024-01-20,Transport,Transport payment 2,144,Debit Card
+2024-01-20,Transport,Transport payment 7,94,UPI
+2024-01-21,Groceries,Groceries payment 9,649,UPI
+2024-01-21,Utilities,Utilities payment 3,553,UPI
+2024-01-23,Food & Dining,Food & Dining payment 19,297,UPI
+2024-01-23,Food & Dining,Food & Dining payment 5,182,UPI
+2024-01-23,Health,Health payment 2,184,UPI
+2024-01-24,Shopping,Shopping payment 3,592,Cash
+2024-01-25,Food & Dining,Food & Dining payment 16,314,Cash
+2024-01-26,Transport,Transport payment 5,153,Debit Card
+2024-01-27,Food & Dining,Food & Dining payment 11,135,Net Banking
+2024-01-27,Food & Dining,Food & Dining payment 27,332,UPI
+2024-01-27,Groceries,Groceries payment 2,607,Net Banking
+2024-01-27,Groceries,Groceries payment 6,335,Cash
+2024-01-27,Transport,Transport payment 9,139,UPI
+2024-01-27,Utilities,Utilities payment 1,701,UPI
+2024-01-28,Food & Dining,Food & Dining payment 10,300,Cash
+2024-01-28,Food & Dining,Food & Dining payment 24,336,UPI
+2024-01-28,Food & Dining,Food & Dining payment 25,327,UPI
+2024-01-28,Shopping,Shopping payment 1,1168,UPI
+2024-01-31,Groceries,Groceries payment 4,505,UPI
+2024-01-31,Travel,Travel payment 2,390,Net Banking
+2024-02-01,Food & Dining,Food & Dining payment 9,297,UPI
+2024-02-01,Health,Health payment 1,275,Debit Card
+2024-02-01,Rent,Rent payment 1,9750,UPI
+2024-02-02,Groceries,Groceries payment 7,659,Credit Card
+2024-02-02,Shopping,Shopping payment 2,506,UPI
+2024-02-03,Food & Dining,Food & Dining payment 16,309,UPI
+2024-02-03,Utilities,Utilities payment 2,414,Credit Card
+2024-02-04,Entertainment,Entertainment payment 4,298,UPI
+2024-02-04,Food & Dining,Food & Dining payment 27,270,Debit Card
+2024-02-04,Groceries,Groceries payment 6,530,Debit Card
+2024-02-05,Groceries,Groceries payment 10,624,Net Banking
+2024-02-05,Transport,Transport payment 7,75,UPI
+2024-02-06,Entertainment,Entertainment payment 5,303,UPI
+2024-02-07,Shopping,Shopping payment 1,1247,Debit Card
+2024-02-08,Food & Dining,Food & Dining payment 7,222,UPI
+2024-02-08,Others,Others payment 3,416,UPI
+2024-02-08,Shopping,Shopping payment 3,1025,UPI
+2024-02-09,Food & Dining,Food & Dining payment 26,225,Net Banking
+2024-02-09,Groceries,Groceries payment 2,431,UPI
+2024-02-09,Transport,Transport payment 3,171,Cash
+2024-02-10,Entertainment,Entertainment payment 1,331,UPI
+2024-02-10,Food & Dining,Food & Dining payment 18,170,Net Banking
+2024-02-10,Food & Dining,Food & Dining payment 19,233,UPI
+2024-02-10,Food & Dining,Food & Dining payment 2,1056,Credit Card
+2024-02-10,Food & Dining,Food & Dining payment 22,151,UPI
+2024-02-10,Food & Dining,Food & Dining payment 23,167,Debit Card
+2024-02-10,Transport,Transport payment 14,124,UPI
+2024-02-10,Transport,Transport payment 15,165,Cash
+2024-02-11,Education,Education payment 2,396,Net Banking
+2024-02-11,Entertainment,Entertainment payment 2,378,UPI
+2024-02-11,Food & Dining,Food & Dining payment 15,180,UPI
+2024-02-11,Food & Dining,Food & Dining payment 5,220,Credit Card
+2024-02-11,Groceries,Groceries payment 8,578,UPI
+2024-02-12,Food & Dining,Food & Dining payment 24,238,UPI
+2024-02-12,Food & Dining,Food & Dining payment 25,182,Cash
+2024-02-12,Food & Dining,Food & Dining payment 28,255,Debit Card
+2024-02-13,Shopping,Shopping payment 5,1148,UPI
+2024-02-13,Transport,Transport payment 18,170,UPI
+2024-02-13,Transport,Transport payment 4,115,UPI
+2024-02-15,Food & Dining,Food & Dining payment 4,129,UPI
+2024-02-15,Groceries,Groceries payment 4,583,UPI
+2024-02-16,Food & Dining,Food & Dining payment 11,263,UPI
+2024-02-16,Transport,Transport payment 12,162,UPI
+2024-02-16,Transport,Transport payment 16,170,Credit Card
+2024-02-17,Food & Dining,Food & Dining payment 6,268,UPI
+2024-02-17,Transport,Transport payment 11,121,UPI
+2024-02-17,Transport,Transport payment 2,110,UPI
+2024-02-17,Utilities,Utilities payment 1,294,Debit Card
+2024-02-18,Food & Dining,Food & Dining payment 3,193,UPI
+2024-02-18,Groceries,Groceries payment 5,448,UPI
+2024-02-18,Groceries,Groceries payment 9,458,UPI
+2024-02-18,Transport,Transport payment 10,122,Credit Card
+2024-02-18,Transport,Transport payment 8,108,UPI
+2024-02-18,Transport,Transport payment 9,75,UPI
+2024-02-19,Education,Education payment 1,246,UPI
+2024-02-19,Food & Dining,Food & Dining payment 17,217,Credit Card
+2024-02-19,Transport,Transport payment 13,119,UPI
+2024-02-20,Food & Dining,Food & Dining payment 14,172,UPI
+2024-02-20,Transport,Transport payment 6,187,UPI
+2024-02-21,Food & Dining,Food & Dining payment 12,302,Net Banking
+2024-02-21,Food & Dining,Food & Dining payment 21,288,Net Banking
+2024-02-21,Food & Dining,Food & Dining payment 8,229,Cash
+2024-02-21,Groceries,Groceries payment 1,665,Credit Card
+2024-02-21,Others,Others payment 2,234,Debit Card
+2024-02-21,Shopping,Shopping payment 4,857,Cash
+2024-02-21,Travel,Travel payment 2,375,UPI
+2024-02-22,Entertainment,Entertainment payment 6,234,Cash
+2024-02-22,Food & Dining,Food & Dining payment 1,1056,Credit Card
+2024-02-22,Food & Dining,Food & Dining payment 13,271,UPI
+2024-02-23,Health,Health payment 2,197,UPI
+2024-02-24,Entertainment,Entertainment payment 3,201,UPI
+2024-02-24,Groceries,Groceries payment 3,675,Net Banking
+2024-02-24,Transport,Transport payment 17,108,Net Banking
+2024-02-24,Travel,Travel payment 1,315,Cash
+2024-02-25,Food & Dining,Food & Dining payment 20,268,UPI
+2024-02-27,Food & Dining,Food & Dining payment 10,147,UPI
+2024-02-27,Utilities,Utilities payment 3,697,UPI
+2024-02-28,Transport,Transport payment 5,74,Debit Card
+2024-02-29,Others,Others payment 1,359,Net Banking
+2024-02-29,Transport,Transport payment 1,117,UPI
+2024-02-29,Utilities,Utilities payment 4,630,Net Banking
+2024-03-01,Groceries,Groceries payment 1,464,UPI
+2024-03-01,Groceries,Groceries payment 5,320,UPI
+2024-03-01,Rent,Rent payment 1,9750,Credit Card
+2024-03-01,Transport,Transport payment 9,172,Net Banking
+2024-03-02,Food & Dining,Food & Dining payment 26,266,Net Banking
+2024-03-02,Transport,Transport payment 10,88,Net Banking
+2024-03-03,Education,Education payment 1,371,UPI
+2024-03-03,Food & Dining,Food & Dining payment 17,134,Credit Card
+2024-03-03,Health,Health payment 1,320,UPI
+2024-03-03,Shopping,Shopping payment 1,686,Cash
+2024-03-03,Transport,Transport payment 13,77,UPI
+2024-03-04,Food & Dining,Food & Dining payment 22,288,Cash
+2024-03-05,Transport,Transport payment 18,78,Debit Card
+2024-03-06,Shopping,Shopping payment 3,1229,UPI
+2024-03-06,Shopping,Shopping payment 4,918,UPI
+2024-03-06,Transport,Transport payment 12,127,Net Banking
+2024-03-06,Transport,Transport payment 2,111,Net Banking
+2024-03-06,Transport,Transport payment 8,96,Cash
+2024-03-08,Food & Dining,Food & Dining payment 23,182,UPI
+2024-03-08,Transport,Transport payment 17,113,Credit Card
+2024-03-09,Entertainment,Entertainment payment 1,253,UPI
+2024-03-09,Entertainment,Entertainment payment 4,273,Debit Card
+2024-03-09,Food & Dining,Food & Dining payment 10,175,UPI
+2024-03-09,Food & Dining,Food & Dining payment 11,221,UPI
+2024-03-09,Food & Dining,Food & Dining payment 16,213,Credit Card
+2024-03-09,Food & Dining,Food & Dining payment 18,158,UPI
+2024-03-09,Food & Dining,Food & Dining payment 19,140,UPI
+2024-03-09,Groceries,Groceries payment 6,571,Cash
+2024-03-09,Others,Others payment 1,440,Net Banking
+2024-03-09,Transport,Transport payment 14,166,UPI
+2024-03-09,Transport,Transport payment 3,193,UPI
+2024-03-09,Transport,Transport payment 6,80,Net Banking
+2024-03-09,Utilities,Utilities payment 1,610,Credit Card
+2024-03-09,Utilities,Utilities payment 4,476,UPI
+2024-03-10,Food & Dining,Food & Dining payment 20,174,UPI
+2024-03-10,Groceries,Groceries payment 8,547,UPI
+2024-03-13,Food & Dining,Food & Dining payment 27,267,Net Banking
+2024-03-13,Travel,Travel payment 1,603,Cash
+2024-03-14,Health,Health payment 2,161,Credit Card
+2024-03-14,Others,Others payment 2,270,Cash
+2024-03-16,Food & Dining,Food & Dining payment 4,310,Net Banking
+2024-03-16,Food & Dining,Food & Dining payment 9,245,Credit Card
+2024-03-16,Shopping,Shopping payment 5,534,Net Banking
+2024-03-17,Entertainment,Entertainment payment 5,386,UPI
+2024-03-17,Food & Dining,Food & Dining payment 14,228,UPI
+2024-03-17,Food & Dining,Food & Dining payment 21,290,UPI
+2024-03-17,Food & Dining,Food & Dining payment 28,329,UPI
+2024-03-17,Food & Dining,Food & Dining payment 6,203,Net Banking
+2024-03-17,Transport,Transport payment 11,103,Net Banking
+2024-03-18,Utilities,Utilities payment 3,529,UPI
+2024-03-19,Groceries,Groceries payment 4,644,UPI
+2024-03-20,Education,Education payment 2,201,Net Banking
+2024-03-20,Food & Dining,Food & Dining payment 12,200,Credit Card
+2024-03-20,Food & Dining,Food & Dining payment 15,260,UPI
+2024-03-20,Food & Dining,Food & Dining payment 2,1057,Cash
+2024-03-20,Transport,Transport payment 4,168,UPI
+2024-03-20,Transport,Transport payment 5,175,Debit Card
+2024-03-20,Transport,Transport payment 7,82,UPI
+2024-03-21,Groceries,Groceries payment 10,717,Credit Card
+2024-03-21,Groceries,Groceries payment 3,483,Credit Card
+2024-03-22,Entertainment,Entertainment payment 3,225,Debit Card
+2024-03-23,Food & Dining,Food & Dining payment 24,133,UPI
+2024-03-23,Food & Dining,Food & Dining payment 25,341,UPI
+2024-03-23,Food & Dining,Food & Dining payment 3,252,Net Banking
+2024-03-23,Transport,Transport payment 15,191,UPI
+2024-03-23,Transport,Transport payment 16,155,UPI
+2024-03-23,Utilities,Utilities payment 2,440,UPI
+2024-03-24,Food & Dining,Food & Dining payment 13,215,UPI
+2024-03-24,Food & Dining,Food & Dining payment 8,218,Net Banking
+2024-03-25,Entertainment,Entertainment payment 6,286,Debit Card
+2024-03-25,Groceries,Groceries payment 7,442,Credit Card
+2024-03-26,Food & Dining,Food & Dining payment 5,210,UPI
+2024-03-27,Transport,Transport payment 1,133,UPI
+2024-03-28,Shopping,Shopping payment 2,929,Credit Card
+2024-03-29,Food & Dining,Food & Dining payment 1,1056,UPI
+2024-03-29,Food & Dining,Food & Dining payment 7,309,Debit Card
+2024-03-30,Groceries,Groceries payment 2,431,UPI
+2024-03-30,Others,Others payment 3,460,UPI
+2024-03-31,Entertainment,Entertainment payment 2,193,Credit Card
+2024-03-31,Groceries,Groceries payment 9,323,UPI
+2024-03-31,Travel,Travel payment 2,760,UPI
+2024-04-01,Entertainment,Entertainment payment 2,303,Credit Card
+2024-04-01,Food & Dining,Food & Dining payment 1,1057,Debit Card
+2024-04-01,Food & Dining,Food & Dining payment 16,227,Credit Card
+2024-04-01,Rent,Rent payment 1,9750,Credit Card
+2024-04-01,Shopping,Shopping payment 3,594,UPI
+2024-04-01,Transport,Transport payment 15,157,UPI
+2024-04-02,Transport,Transport payment 16,95,UPI
+2024-04-03,Food & Dining,Food & Dining payment 22,131,Debit Card
+2024-04-03,Others,Others payment 3,399,UPI
+2024-04-04,Food & Dining,Food & Dining payment 12,222,Net Banking
+2024-04-04,Food & Dining,Food & Dining payment 15,315,UPI
+2024-04-04,Food & Dining,Food & Dining payment 25,275,Credit Card
+2024-04-04,Others,Others payment 2,229,UPI
+2024-04-04,Transport,Transport payment 8,101,Debit Card
+2024-04-04,Utilities,Utilities payment 2,386,UPI
+2024-04-05,Food & Dining,Food & Dining payment 3,220,UPI
+2024-04-05,Transport,Transport payment 13,182,UPI
+2024-04-06,Food & Dining,Food & Dining payment 2,294,UPI
+2024-04-06,Food & Dining,Food & Dining payment 9,285,Debit Card
+2024-04-06,Groceries,Groceries payment 6,592,Credit Card
+2024-04-06,Transport,Transport payment 11,97,Credit Card
+2024-04-07,Food & Dining,Food & Dining payment 6,152,Debit Card
+2024-04-07,Health,Health payment 1,282,Cash
+2024-04-07,Transport,Transport payment 4,186,Debit Card
+2024-04-07,Transport,Transport payment 7,168,UPI
+2024-04-08,Groceries,Groceries payment 2,579,Net Banking
+2024-04-08,Transport,Transport payment 2,84,UPI
+2024-04-08,Utilities,Utilities payment 3,370,Credit Card
+2024-04-09,Entertainment,Entertainment payment 5,331,UPI
+2024-04-09,Transport,Transport payment 12,116,UPI
+2024-04-10,Food & Dining,Food & Dining payment 17,210,UPI
+2024-04-10,Groceries,Groceries payment 5,448,UPI
+2024-04-10,Others,Others payment 1,395,Debit Card
+2024-04-11,Transport,Transport payment 10,170,UPI
+2024-04-11,Travel,Travel payment 1,759,Net Banking
+2024-04-13,Education,Education payment 2,380,UPI
+2024-04-13,Food & Dining,Food & Dining payment 20,201,Cash
+2024-04-14,Entertainment,Entertainment payment 1,169,Debit Card
+2024-04-14,Entertainment,Entertainment payment 3,402,UPI
+2024-04-15,Transport,Transport payment 18,173,Debit Card
+2024-04-15,Utilities,Utilities payment 4,861,UPI
+2024-04-16,Transport,Transport payment 1,145,UPI
+2024-04-17,Education,Certification exam,14500,Credit Card
+2024-04-18,Food & Dining,Food & Dining payment 5,308,Net Banking
+2024-04-19,Food & Dining,Food & Dining payment 10,186,Net Banking
+2024-04-19,Food & Dining,Food & Dining payment 28,275,UPI
+2024-04-20,Food & Dining,Food & Dining payment 24,232,Net Banking
+2024-04-20,Transport,Transport payment 3,84,Credit Card
+2024-04-20,Transport,Transport payment 9,168,Net Banking
+2024-04-21,Food & Dining,Food & Dining payment 18,308,UPI
+2024-04-21,Food & Dining,Food & Dining payment 23,147,Net Banking
+2024-04-21,Food & Dining,Food & Dining payment 4,236,UPI
+2024-04-21,Food & Dining,Food & Dining payment 7,263,Net Banking
+2024-04-21,Shopping,Shopping payment 1,780,Credit Card
+2024-04-21,Shopping,Shopping payment 4,1120,Credit Card
+2024-04-21,Shopping,Shopping payment 5,827,Debit Card
+2024-04-21,Travel,Travel payment 2,476,UPI
+2024-04-22,Food & Dining,Food & Dining payment 21,278,UPI
+2024-04-22,Groceries,Groceries payment 3,568,Debit Card
+2024-04-23,Food & Dining,Food & Dining payment 11,242,UPI
+2024-04-24,Food & Dining,Food & Dining payment 26,233,Net Banking
+2024-04-24,Food & Dining,Food & Dining payment 8,278,UPI
+2024-04-24,Groceries,Groceries payment 7,359,Net Banking
+2024-04-24,Transport,Transport payment 14,126,UPI
+2024-04-24,Transport,Transport payment 17,162,UPI
+2024-04-24,Utilities,Utilities payment 1,675,UPI
+2024-04-25,Food & Dining,Food & Dining payment 13,185,Cash
+2024-04-25,Groceries,Groceries payment 10,575,UPI
+2024-04-25,Groceries,Groceries payment 9,626,Cash
+2024-04-26,Entertainment,Entertainment payment 4,266,Credit Card
+2024-04-27,Food & Dining,Food & Dining payment 27,149,UPI
+2024-04-27,Groceries,Groceries payment 1,544,Credit Card
+2024-04-27,Groceries,Groceries payment 4,391,UPI
+2024-04-27,Health,Health payment 2,155,UPI
+2024-04-27,Shopping,Shopping payment 2,1213,Cash
+2024-04-27,Transport,Transport payment 5,148,UPI
+2024-04-27,Transport,Transport payment 6,151,Net Banking
+2024-04-28,Education,Education payment 1,245,Debit Card
+2024-04-28,Groceries,Groceries payment 8,374,UPI
+2024-04-29,Food & Dining,Food & Dining payment 14,305,UPI
+2024-04-29,Food & Dining,Food & Dining payment 19,174,Net Banking
+2024-04-30,Entertainment,Entertainment payment 6,182,Net Banking
+2024-05-01,Food & Dining,Food & Dining payment 26,278,UPI
+2024-05-01,Rent,Rent payment 1,9750,Net Banking
+2024-05-01,Shopping,Shopping payment 2,1044,Debit Card
+2024-05-01,Transport,Transport payment 11,104,UPI
+2024-05-01,Transport,Transport payment 7,97,UPI
+2024-05-03,Education,Education payment 1,304,Credit Card
+2024-05-03,Transport,Transport payment 2,140,Credit Card
+2024-05-04,Entertainment,Entertainment payment 4,264,UPI
+2024-05-04,Food & Dining,Food & Dining payment 10,141,UPI
+2024-05-04,Food & Dining,Food & Dining payment 12,339,UPI
+2024-05-04,Food & Dining,Food & Dining payment 22,166,UPI
+2024-05-04,Groceries,Groceries payment 5,391,UPI
+2024-05-04,Groceries,Groceries payment 6,656,UPI
+2024-05-04,Health,Health payment 2,160,UPI
+2024-05-04,Utilities,Utilities payment 4,599,UPI
+2024-05-05,Entertainment,Entertainment payment 5,378,UPI
+2024-05-05,Transport,Transport payment 3,112,Credit Card
+2024-05-05,Utilities,Utilities payment 2,750,Net Banking
+2024-05-06,Food & Dining,Food & Dining payment 11,248,UPI
+2024-05-06,Food & Dining,Food & Dining payment 15,239,UPI
+2024-05-06,Food & Dining,Food & Dining payment 23,130,UPI
+2024-05-06,Food & Dining,Food & Dining payment 25,178,Net Banking
+2024-05-06,Groceries,Groceries payment 10,664,UPI
+2024-05-06,Groceries,Groceries payment 4,628,UPI
+2024-05-06,Transport,Transport payment 10,137,Net Banking
+2024-05-07,Food & Dining,Food & Dining payment 16,223,Cash
+2024-05-07,Food & Dining,Food & Dining payment 24,254,UPI
+2024-05-08,Food & Dining,Food & Dining payment 9,144,Credit Card
+2024-05-08,Transport,Transport payment 14,132,Cash
+2024-05-09,Food & Dining,Food & Dining payment 21,268,UPI
+2024-05-09,Food & Dining,Food & Dining payment 28,296,Credit Card
+2024-05-09,Food & Dining,Food & Dining payment 8,303,UPI
+2024-05-09,Groceries,Groceries payment 7,663,Credit Card
+2024-05-09,Transport,Transport payment 5,82,Cash
+2024-05-09,Travel,Travel payment 1,669,Cash
+2024-05-10,Entertainment,Entertainment payment 2,338,Debit Card
+2024-05-10,Transport,Transport payment 4,86,UPI
+2024-05-11,Food & Dining,Food & Dining payment 6,168,UPI
+2024-05-12,Entertainment,Entertainment payment 3,257,Credit Card
+2024-05-12,Transport,Transport payment 18,118,Net Banking
+2024-05-12,Transport,Transport payment 6,89,Cash
+2024-05-12,Transport,Transport payment 9,173,Credit Card
+2024-05-13,Food & Dining,Food & Dining payment 4,314,Credit Card
+2024-05-13,Health,Health payment 1,188,Credit Card
+2024-05-15,Food & Dining,Food & Dining payment 17,338,UPI
+2024-05-15,Food & Dining,Food & Dining payment 2,277,UPI
+2024-05-16,Others,Others payment 1,305,UPI
+2024-05-17,Food & Dining,Food & Dining payment 13,290,Credit Card
+2024-05-17,Food & Dining,Food & Dining payment 20,173,UPI
+2024-05-17,Food & Dining,Food & Dining payment 27,274,Debit Card
+2024-05-17,Food & Dining,Food & Dining payment 3,312,UPI
+2024-05-17,Transport,Transport payment 17,186,UPI
+2024-05-18,Entertainment,Entertainment payment 1,247,UPI
+2024-05-18,Entertainment,Entertainment payment 6,237,Debit Card
+2024-05-18,Food & Dining,Food & Dining payment 1,1056,UPI
+2024-05-18,Transport,Transport payment 1,136,UPI
+2024-05-19,Shopping,Shopping payment 1,727,Net Banking
+2024-05-19,Utilities,Utilities payment 3,443,Credit Card
+2024-05-20,Shopping,Shopping payment 4,513,Credit Card
+2024-05-20,Transport,Transport payment 16,81,UPI
+2024-05-20,Transport,Transport payment 8,86,Credit Card
+2024-05-21,Utilities,Utilities payment 1,374,Net Banking
+2024-05-22,Education,Education payment 2,358,UPI
+2024-05-22,Food & Dining,Food & Dining payment 7,328,UPI
+2024-05-22,Travel,Travel payment 2,834,UPI
+2024-05-23,Food & Dining,Food & Dining payment 18,260,Credit Card
+2024-05-23,Food & Dining,Food & Dining payment 5,228,UPI
+2024-05-23,Transport,Transport payment 15,83,Net Banking
+2024-05-24,Food & Dining,Food & Dining payment 14,297,UPI
+2024-05-24,Groceries,Groceries payment 9,673,UPI
+2024-05-25,Groceries,Groceries payment 8,697,UPI
+2024-05-25,Transport,Transport payment 13,185,UPI
+2024-05-26,Groceries,Groceries payment 1,579,UPI
+2024-05-26,Groceries,Groceries payment 2,314,UPI
+2024-05-26,Transport,Transport payment 12,146,UPI
+2024-05-27,Groceries,Groceries payment 3,608,UPI
+2024-05-27,Others,Others payment 2,396,UPI
+2024-05-30,Others,Others payment 3,332,Debit Card
+2024-05-30,Shopping,Shopping payment 3,916,UPI
+2024-05-30,Shopping,Shopping payment 5,725,UPI
+2024-05-31,Food & Dining,Food & Dining payment 19,286,Debit Card
+2024-06-01,Entertainment,Entertainment payment 4,364,Net Banking
+2024-06-01,Food & Dining,Food & Dining payment 21,245,Debit Card
+2024-06-01,Rent,Rent payment 1,9750,UPI
+2024-06-01,Transport,Transport payment 3,179,UPI
+2024-06-02,Food & Dining,Food & Dining payment 20,290,UPI
+2024-06-02,Food & Dining,Food & Dining payment 25,163,UPI
+2024-06-02,Food & Dining,Food & Dining payment 8,203,UPI
+2024-06-02,Groceries,Groceries payment 2,492,Credit Card
+2024-06-02,Shopping,Shopping payment 1,1224,Cash
+2024-06-02,Transport,Transport payment 4,95,UPI
+2024-06-03,Transport,Transport payment 18,110,UPI
+2024-06-03,Transport,Transport payment 8,193,UPI
+2024-06-04,Food & Dining,Food & Dining payment 14,198,Debit Card
+2024-06-04,Groceries,Groceries payment 4,276,UPI
+2024-06-05,Food & Dining,Food & Dining payment 9,271,Cash
+2024-06-06,Groceries,Groceries payment 5,616,UPI
+2024-06-06,Shopping,Shopping payment 5,983,UPI
+2024-06-06,Transport,Transport payment 11,146,Credit Card
+2024-06-06,Transport,Transport payment 15,121,Net Banking
+2024-06-08,Food & Dining,Food & Dining payment 24,257,UPI
+2024-06-08,Transport,Transport payment 13,185,UPI
+2024-06-08,Transport,Transport payment 2,128,Credit Card
+2024-06-09,Food & Dining,Food & Dining payment 10,198,Net Banking
+2024-06-09,Food & Dining,Food & Dining payment 13,225,UPI
+2024-06-09,Groceries,Groceries payment 1,595,Net Banking
+2024-06-09,Groceries,Groceries payment 10,446,UPI
+2024-06-09,Transport,Transport payment 5,114,UPI
+2024-06-10,Entertainment,Entertainment payment 1,170,UPI
+2024-06-10,Food & Dining,Food & Dining payment 23,155,Debit Card
+2024-06-10,Utilities,Utilities payment 1,349,UPI
+2024-06-11,Education,Education payment 1,216,UPI
+2024-06-12,Shopping,Shopping payment 3,601,Net Banking
+2024-06-12,Shopping,Shopping payment 4,695,Net Banking
+2024-06-13,Food & Dining,Food & Dining payment 3,137,Net Banking
+2024-06-13,Groceries,Groceries payment 6,617,UPI
+2024-06-13,Others,Others payment 3,387,Net Banking
+2024-06-13,Transport,Transport payment 17,135,Debit Card
+2024-06-14,Food & Dining,Food & Dining payment 22,222,Net Banking
+2024-06-15,Entertainment,Entertainment payment 2,419,Credit Card
+2024-06-15,Food & Dining,Food & Dining payment 18,168,UPI
+2024-06-15,Food & Dining,Food & Dining payment 19,289,Credit Card
+2024-06-15,Groceries,Groceries payment 9,455,Debit Card
+2024-06-16,Food & Dining,Food & Dining payment 4,229,Credit Card
+2024-06-16,Health,Health payment 1,146,UPI
+2024-06-16,Transport,Transport payment 10,125,Net Banking
+2024-06-16,Transport,Transport payment 12,99,Net Banking
+2024-06-17,Food & Dining,Food & Dining payment 12,301,UPI
+2024-06-17,Groceries,Groceries payment 7,616,UPI
+2024-06-17,Utilities,Utilities payment 3,503,UPI
+2024-06-18,Entertainment,Entertainment payment 3,283,Cash
+2024-06-18,Food & Dining,Food & Dining payment 28,227,UPI
+2024-06-18,Travel,Travel payment 2,627,UPI
+2024-06-19,Transport,Transport payment 14,189,UPI
+2024-06-20,Entertainment,Entertainment payment 6,349,UPI
+2024-06-20,Food & Dining,Food & Dining payment 5,323,UPI
+2024-06-21,Food & Dining,Food & Dining payment 1,1056,Debit Card
+2024-06-22,Education,Education payment 2,416,UPI
+2024-06-22,Entertainment,Entertainment payment 5,318,Net Banking
+2024-06-22,Food & Dining,Food & Dining payment 15,214,UPI
+2024-06-22,Food & Dining,Food & Dining payment 16,338,Credit Card
+2024-06-22,Others,Others payment 2,400,Net Banking
+2024-06-22,Transport,Transport payment 9,118,Net Banking
+2024-06-23,Food & Dining,Food & Dining payment 11,190,Debit Card
+2024-06-23,Transport,Transport payment 16,191,Credit Card
+2024-06-23,Travel,Travel payment 1,672,Cash
+2024-06-25,Food & Dining,Food & Dining payment 7,233,UPI
+2024-06-25,Transport,Transport payment 1,150,UPI
+2024-06-26,Food & Dining,Food & Dining payment 27,338,Debit Card
+2024-06-26,Groceries,Groceries payment 3,354,Credit Card
+2024-06-27,Utilities,Utilities payment 2,831,UPI
+2024-06-28,Groceries,Groceries payment 8,550,Credit Card
+2024-06-28,Others,Others payment 1,362,Debit Card
+2024-06-29,Food & Dining,Food & Dining payment 17,244,UPI
+2024-06-29,Food & Dining,Food & Dining payment 2,271,UPI
+2024-06-29,Food & Dining,Food & Dining payment 6,252,Credit Card
+2024-06-29,Health,Health payment 2,194,UPI
+2024-06-29,Shopping,Shopping payment 2,544,Cash
+2024-06-29,Transport,Transport payment 6,194,UPI
+2024-06-29,Utilities,Utilities payment 4,583,UPI
+2024-06-30,Food & Dining,Food & Dining payment 26,246,UPI
+2024-06-30,Transport,Transport payment 7,115,UPI
+2024-07-01,Groceries,Groceries payment 3,349,Net Banking
+2024-07-01,Rent,Rent payment 1,9750,UPI
+2024-07-01,Transport,Transport payment 3,168,UPI
+2024-07-02,Entertainment,Entertainment payment 1,399,UPI
+2024-07-02,Transport,Transport payment 11,177,Cash
+2024-07-04,Transport,Transport payment 18,79,Net Banking
+2024-07-06,Education,Education payment 2,365,UPI
+2024-07-06,Food & Dining,Food & Dining payment 26,150,Credit Card
+2024-07-06,Transport,Transport payment 10,172,UPI
+2024-07-06,Transport,Transport payment 13,145,UPI
+2024-07-06,Travel,Travel payment 1,620,UPI
+2024-07-06,Travel,Travel payment 2,358,UPI
+2024-07-07,Groceries,Groceries payment 1,429,UPI
+2024-07-07,Groceries,Groceries payment 6,426,Cash
+2024-07-07,Transport,Transport payment 1,121,Debit Card
+2024-07-08,Food & Dining,Food & Dining payment 8,269,Net Banking
+2024-07-08,Groceries,Groceries payment 9,358,Debit Card
+2024-07-08,Others,Others payment 1,423,Cash
+2024-07-08,Transport,Transport payment 16,138,UPI
+2024-07-09,Food & Dining,Food & Dining payment 15,267,UPI
+2024-07-09,Food & Dining,Food & Dining payment 21,281,Net Banking
+2024-07-09,Food & Dining,Food & Dining payment 5,293,UPI
+2024-07-09,Transport,Transport payment 6,145,UPI
+2024-07-10,Food & Dining,Food & Dining payment 22,313,UPI
+2024-07-10,Shopping,Shopping payment 4,844,Credit Card
+2024-07-10,Utilities,Utilities payment 3,313,Credit Card
+2024-07-11,Groceries,Groceries payment 4,408,UPI
+2024-07-11,Health,Health payment 2,135,Net Banking
+2024-07-12,Entertainment,Entertainment payment 5,293,UPI
+2024-07-12,Food & Dining,Food & Dining payment 28,275,Cash
+2024-07-12,Transport,Transport payment 12,101,Credit Card
+2024-07-13,Food & Dining,Food & Dining payment 10,136,UPI
+2024-07-13,Food & Dining,Food & Dining payment 17,200,Net Banking
+2024-07-13,Groceries,Groceries payment 2,446,Credit Card
+2024-07-13,Health,Health payment 1,200,UPI
+2024-07-13,Transport,Transport payment 14,167,UPI
+2024-07-14,Shopping,Shopping payment 2,1120,UPI
+2024-07-16,Food & Dining,Food & Dining payment 12,314,UPI
+2024-07-16,Food & Dining,Food & Dining payment 19,309,Cash
+2024-07-16,Food & Dining,Food & Dining payment 2,225,UPI
+2024-07-16,Food & Dining,Food & Dining payment 25,287,UPI
+2024-07-16,Food & Dining,Food & Dining payment 4,250,UPI
+2024-07-16,Shopping,Shopping payment 1,576,Credit Card
+2024-07-17,Food & Dining,Food & Dining payment 27,314,UPI
+2024-07-18,Food & Dining,Food & Dining payment 9,337,UPI
+2024-07-18,Transport,Transport payment 7,161,Credit Card
+2024-07-18,Transport,Transport payment 8,83,UPI
+2024-07-18,Utilities,Utilities payment 1,479,UPI
+2024-07-19,Food & Dining,Food & Dining payment 23,144,Credit Card
+2024-07-19,Transport,Transport payment 15,110,UPI
+2024-07-20,Groceries,Groceries payment 8,679,UPI
+2024-07-21,Entertainment,Entertainment payment 3,362,UPI
+2024-07-21,Entertainment,Entertainment payment 4,297,Debit Card
+2024-07-21,Groceries,Groceries payment 7,720,UPI
+2024-07-21,Shopping,Shopping payment 5,803,Net Banking
+2024-07-22,Groceries,Groceries payment 10,686,UPI
+2024-07-22,Transport,Transport payment 5,142,Cash
+2024-07-22,Utilities,Utilities payment 4,554,Credit Card
+2024-07-23,Food & Dining,Food & Dining payment 3,169,Net Banking
+2024-07-23,Others,Others payment 2,336,Credit Card
+2024-07-25,Food & Dining,Food & Dining payment 16,229,Debit Card
+2024-07-26,Education,Education payment 1,179,UPI
+2024-07-26,Entertainment,Entertainment payment 6,174,UPI
+2024-07-26,Food & Dining,Food & Dining payment 20,209,UPI
+2024-07-26,Shopping,Shopping payment 3,855,Cash
+2024-07-26,Transport,Transport payment 17,134,UPI
+2024-07-26,Transport,Transport payment 4,173,Credit Card
+2024-07-27,Entertainment,Entertainment payment 2,218,Net Banking
+2024-07-27,Food & Dining,Food & Dining payment 1,1056,UPI
+2024-07-27,Food & Dining,Food & Dining payment 14,282,UPI
+2024-07-27,Food & Dining,Food & Dining payment 6,286,Net Banking
+2024-07-27,Groceries,Groceries payment 5,600,Credit Card
+2024-07-27,Transport,Transport payment 2,162,Net Banking
+2024-07-27,Utilities,Utilities payment 2,578,UPI
+2024-07-28,Food & Dining,Food & Dining payment 13,240,UPI
+2024-07-29,Food & Dining,Food & Dining payment 11,254,Cash
+2024-07-29,Food & Dining,Food & Dining payment 18,267,Cash
+2024-07-29,Transport,Transport payment 9,166,UPI
+2024-07-30,Others,Others payment 3,359,Debit Card
+2024-07-31,Food & Dining,Food & Dining payment 24,323,Debit Card
+2024-07-31,Food & Dining,Food & Dining payment 7,301,UPI
+2024-08-01,Food & Dining,Food & Dining payment 19,284,UPI
+2024-08-01,Rent,Rent payment 1,9750,Credit Card
+2024-08-02,Food & Dining,Food & Dining payment 1,1057,Cash
+2024-08-02,Groceries,Groceries payment 9,571,Credit Card
+2024-08-02,Shopping,Shopping payment 5,700,UPI
+2024-08-02,Transport,Transport payment 11,193,UPI
+2024-08-03,Entertainment,Entertainment payment 3,420,Net Banking
+2024-08-03,Food & Dining,Food & Dining payment 10,234,Cash
+2024-08-03,Transport,Transport payment 13,171,UPI
+2024-08-03,Transport,Transport payment 9,76,UPI
+2024-08-04,Groceries,Groceries payment 3,571,Credit Card
+2024-08-04,Transport,Transport payment 16,80,Debit Card
+2024-08-04,Transport,Transport payment 17,185,Cash
+2024-08-04,Transport,Transport payment 8,112,Credit Card
+2024-08-05,Food & Dining,Food & Dining payment 15,268,Cash
+2024-08-05,Food & Dining,Food & Dining payment 23,241,Debit Card
+2024-08-05,Food & Dining,Food & Dining payment 5,339,UPI
+2024-08-05,Groceries,Groceries payment 6,520,UPI
+2024-08-06,Food & Dining,Food & Dining payment 9,140,Credit Card
+2024-08-07,Transport,Transport payment 5,112,Debit Card
+2024-08-08,Food & Dining,Food & Dining payment 13,263,Credit Card
+2024-08-08,Groceries,Groceries payment 1,389,UPI
+2024-08-09,Food & Dining,Food & Dining payment 17,265,UPI
+2024-08-09,Food & Dining,Food & Dining payment 18,222,Credit Card
+2024-08-10,Entertainment,Entertainment payment 5,396,UPI
+2024-08-10,Food & Dining,Food & Dining payment 3,231,UPI
+2024-08-10,Transport,Transport payment 6,84,Credit Card
+2024-08-11,Entertainment,Entertainment payment 2,270,UPI
+2024-08-11,Food & Dining,Food & Dining payment 25,303,UPI
+2024-08-11,Groceries,Groceries payment 7,342,Net Banking
+2024-08-12,Food & Dining,Food & Dining payment 4,250,Credit Card
+2024-08-12,Health,Health payment 2,182,Credit Card
+2024-08-12,Transport,Transport payment 1,132,Credit Card
+2024-08-12,Transport,Transport payment 7,124,UPI
+2024-08-13,Education,Education payment 2,395,UPI
+2024-08-13,Transport,Transport payment 12,91,UPI
+2024-08-14,Food & Dining,Food & Dining payment 24,305,UPI
+2024-08-14,Food & Dining,Food & Dining payment 28,333,UPI
+2024-08-14,Shopping,Shopping payment 3,595,UPI
+2024-08-14,Shopping,Shopping payment 4,963,UPI
+2024-08-14,Transport,Transport payment 2,97,Credit Card
+2024-08-15,Food & Dining,Food & Dining payment 16,262,Cash
+2024-08-15,Utilities,Utilities payment 2,688,Credit Card
+2024-08-17,Food & Dining,Food & Dining payment 6,335,Credit Card
+2024-08-17,Others,Others payment 3,461,UPI
+2024-08-17,Transport,Transport payment 14,118,Net Banking
+2024-08-17,Transport,Transport payment 4,82,Net Banking
+2024-08-17,Utilities,Utilities payment 4,405,UPI
+2024-08-18,Food & Dining,Food & Dining payment 26,299,Net Banking
+2024-08-18,Food & Dining,Food & Dining payment 7,187,Credit Card
+2024-08-18,Groceries,Groceries payment 5,461,UPI
+2024-08-18,Transport,Transport payment 10,192,Credit Card
+2024-08-18,Transport,Transport payment 18,171,UPI
+2024-08-18,Utilities,Utilities payment 1,436,UPI
+2024-08-19,Entertainment,Entertainment payment 4,227,UPI
+2024-08-19,Shopping,Shopping payment 2,649,Credit Card
+2024-08-19,Transport,Transport payment 3,162,UPI
+2024-08-20,Food & Dining,Food & Dining payment 12,258,UPI
+2024-08-20,Food & Dining,Food & Dining payment 27,201,UPI
+2024-08-21,Groceries,Groceries payment 8,557,UPI
+2024-08-21,Health,Health payment 1,136,UPI
+2024-08-22,Food & Dining,Food & Dining payment 22,243,Debit Card
+2024-08-22,Others,Others payment 1,247,UPI
+2024-08-23,Entertainment,Entertainment payment 6,410,Credit Card
+2024-08-24,Groceries,Groceries payment 2,296,Debit Card
+2024-08-24,Groceries,Groceries payment 4,283,Credit Card
+2024-08-24,Transport,Transport payment 15,176,UPI
+2024-08-24,Travel,Travel payment 1,295,Net Banking
+2024-08-24,Travel,Travel payment 2,563,Credit Card
+2024-08-25,Food & Dining,Food & Dining payment 2,171,UPI
+2024-08-25,Food & Dining,Food & Dining payment 20,192,Net Banking
+2024-08-25,Food & Dining,Food & Dining payment 8,274,Net Banking
+2024-08-25,Shopping,Shopping payment 1,740,UPI
+2024-08-27,Food & Dining,Food & Dining payment 11,189,Net Banking
+2024-08-27,Utilities,Utilities payment 3,420,Debit Card
+2024-08-28,Groceries,Groceries payment 10,395,Credit Card
+2024-08-28,Others,Others payment 2,427,UPI
+2024-08-29,Education,Education payment 1,330,Credit Card
+2024-08-29,Entertainment,Entertainment payment 1,234,UPI
+2024-08-29,Food & Dining,Food & Dining payment 14,273,Net Banking
+2024-08-29,Food & Dining,Food & Dining payment 21,166,UPI
+2024-09-01,Food & Dining,Food & Dining payment 19,255,UPI
+2024-09-01,Food & Dining,Food & Dining payment 9,232,UPI
+2024-09-01,Rent,Rent payment 1,9750,UPI
+2024-09-01,Transport,Transport payment 14,103,UPI
+2024-09-01,Transport,Transport payment 4,120,UPI
+2024-09-02,Food & Dining,Food & Dining payment 24,313,UPI
+2024-09-02,Transport,Transport payment 17,115,Credit Card
+2024-09-02,Utilities,Utilities payment 1,278,Cash
+2024-09-04,Food & Dining,Food & Dining payment 17,308,UPI
+2024-09-04,Groceries,Groceries payment 3,292,UPI
+2024-09-04,Groceries,Groceries payment 5,422,UPI
+2024-09-04,Groceries,Groceries payment 6,576,Cash
+2024-09-04,Groceries,Groceries payment 7,648,Credit Card
+2024-09-04,Health,Health payment 2,292,UPI
+2024-09-04,Others,Others payment 3,215,UPI
+2024-09-04,Shopping,Shopping payment 4,558,UPI
+2024-09-04,Transport,Transport payment 2,147,UPI
+2024-09-05,Groceries,Groceries payment 1,509,UPI
+2024-09-05,Shopping,Shopping payment 3,534,UPI
+2024-09-05,Transport,Transport payment 12,133,UPI
+2024-09-05,Travel,Travel payment 2,689,Debit Card
+2024-09-06,Transport,Transport payment 18,102,Debit Card
+2024-09-07,Food & Dining,Food & Dining payment 23,173,UPI
+2024-09-07,Groceries,Groceries payment 8,341,UPI
+2024-09-07,Groceries,Groceries payment 9,504,Net Banking
+2024-09-07,Transport,Transport payment 5,176,Credit Card
+2024-09-07,Transport,Transport payment 7,178,Credit Card
+2024-09-08,Food & Dining,Food & Dining payment 18,269,Credit Card
+2024-09-08,Groceries,Groceries payment 10,319,UPI
+2024-09-08,Transport,Transport payment 9,190,UPI
+2024-09-09,Education,Education payment 1,237,UPI
+2024-09-09,Food & Dining,Food & Dining payment 27,159,UPI
+2024-09-11,Utilities,Utilities payment 3,417,UPI
+2024-09-12,Education,Education payment 2,319,UPI
+2024-09-12,Food & Dining,Food & Dining payment 7,286,UPI
+2024-09-12,Others,Others payment 1,450,UPI
+2024-09-12,Others,Others payment 2,339,Net Banking
+2024-09-13,Food & Dining,Food & Dining payment 28,182,UPI
+2024-09-14,Food & Dining,Food & Dining payment 11,208,UPI
+2024-09-14,Transport,Transport payment 3,152,UPI
+2024-09-15,Entertainment,Entertainment payment 1,188,UPI
+2024-09-15,Shopping,Shopping payment 2,704,UPI
+2024-09-15,Transport,Transport payment 10,112,Cash
+2024-09-16,Transport,Transport payment 8,101,UPI
+2024-09-17,Entertainment,Entertainment payment 2,187,UPI
+2024-09-17,Food & Dining,Food & Dining payment 10,330,UPI
+2024-09-17,Food & Dining,Food & Dining payment 21,155,Credit Card
+2024-09-17,Transport,Transport payment 6,177,UPI
+2024-09-18,Entertainment,Entertainment payment 4,314,Net Banking
+2024-09-18,Entertainment,Entertainment payment 6,444,Net Banking
+2024-09-18,Food & Dining,Food & Dining payment 14,244,Debit Card
+2024-09-18,Transport,Transport payment 15,113,UPI
+2024-09-21,Entertainment,Entertainment payment 3,327,UPI
+2024-09-21,Entertainment,Entertainment payment 5,222,Credit Card
+2024-09-21,Food & Dining,Food & Dining payment 12,330,Cash
+2024-09-21,Food & Dining,Food & Dining payment 13,150,Credit Card
+2024-09-21,Transport,Transport payment 1,108,Net Banking
+2024-09-21,Transport,Transport payment 16,93,UPI
+2024-09-22,Food & Dining,Food & Dining payment 3,150,Cash
+2024-09-22,Groceries,Groceries payment 4,367,Debit Card
+2024-09-22,Transport,Transport payment 11,137,UPI
+2024-09-22,Transport,Transport payment 13,185,UPI
+2024-09-23,Utilities,Utilities payment 4,418,Credit Card
+2024-09-24,Food & Dining,Food & Dining payment 8,217,UPI
+2024-09-25,Food & Dining,Food & Dining payment 15,205,UPI
+2024-09-25,Food & Dining,Food & Dining payment 25,160,Cash
+2024-09-25,Food & Dining,Food & Dining payment 6,329,UPI
+2024-09-26,Groceries,Groceries payment 2,590,UPI
+2024-09-26,Utilities,Utilities payment 2,414,UPI
+2024-09-27,Food & Dining,Food & Dining payment 2,193,UPI
+2024-09-28,Food & Dining,Food & Dining payment 20,296,UPI
+2024-09-28,Food & Dining,Food & Dining payment 22,144,Net Banking
+2024-09-28,Food & Dining,Food & Dining payment 26,130,Cash
+2024-09-28,Shopping,Shopping payment 1,1128,UPI
+2024-09-28,Shopping,Shopping payment 5,548,Credit Card
+2024-09-29,Food & Dining,Food & Dining payment 1,1056,Debit Card
+2024-09-29,Food & Dining,Food & Dining payment 16,169,UPI
+2024-09-29,Food & Dining,Food & Dining payment 5,270,Net Banking
+2024-09-30,Food & Dining,Food & Dining payment 4,158,UPI
+2024-09-30,Health,Health payment 1,230,Debit Card
+2024-09-30,Travel,Travel payment 1,741,UPI
+2024-10-01,Food & Dining,Food & Dining payment 2,146,Credit Card
+2024-10-01,Food & Dining,Food & Dining payment 3,143,UPI
+2024-10-01,Rent,Rent payment 1,9750,UPI
+2024-10-02,Food & Dining,Food & Dining payment 18,150,Net Banking
+2024-10-02,Food & Dining,Food & Dining payment 8,277,Cash
+2024-10-02,Groceries,Groceries payment 7,640,UPI
+2024-10-02,Transport,Transport payment 7,158,UPI
+2024-10-03,Food & Dining,Food & Dining payment 24,282,Debit Card
+2024-10-03,Shopping,Shopping payment 4,2022,UPI
+2024-10-04,Education,Education payment 2,165,Credit Card
+2024-10-04,Groceries,Groceries payment 5,470,Credit Card
+2024-10-04,Transport,Transport payment 13,111,Cash
+2024-10-04,Travel,Travel payment 1,375,UPI
+2024-10-05,Food & Dining,Food & Dining payment 15,208,UPI
+2024-10-05,Transport,Transport payment 10,185,Debit Card
+2024-10-06,Food & Dining,Food & Dining payment 7,257,UPI
+2024-10-06,Groceries,Groceries payment 6,668,UPI
+2024-10-07,Others,Others payment 2,270,Debit Card
+2024-10-07,Transport,Transport payment 18,185,UPI
+2024-10-08,Entertainment,Entertainment payment 2,429,UPI
+2024-10-08,Food & Dining,Food & Dining payment 5,197,Debit Card
+2024-10-08,Groceries,Groceries payment 1,606,UPI
+2024-10-08,Shopping,Shopping payment 2,1074,UPI
+2024-10-08,Shopping,Shopping payment 3,1364,UPI
+2024-10-08,Utilities,Utilities payment 1,295,UPI
+2024-10-09,Transport,Transport payment 9,191,UPI
+2024-10-10,Groceries,Groceries payment 10,656,Net Banking
+2024-10-10,Groceries,Groceries payment 3,656,Credit Card
+2024-10-10,Groceries,Groceries payment 8,454,Debit Card
+2024-10-10,Others,Others payment 1,348,UPI
+2024-10-11,Food & Dining,Food & Dining payment 6,242,UPI
+2024-10-12,Transport,Transport payment 14,161,Net Banking
+2024-10-13,Food & Dining,Food & Dining payment 26,251,UPI
+2024-10-14,Entertainment,Entertainment payment 4,358,UPI
+2024-10-15,Food & Dining,Food & Dining payment 12,201,UPI
+2024-10-15,Food & Dining,Food & Dining payment 22,204,Credit Card
+2024-10-15,Food & Dining,Food & Dining payment 25,256,UPI
+2024-10-15,Groceries,Groceries payment 4,351,UPI
+2024-10-16,Food & Dining,Food & Dining payment 14,219,Credit Card
+2024-10-16,Food & Dining,Food & Dining payment 16,324,UPI
+2024-10-16,Food & Dining,Food & Dining payment 28,152,Cash
+2024-10-16,Shopping,Shopping payment 5,1628,UPI
+2024-10-16,Transport,Transport payment 1,102,UPI
+2024-10-17,Entertainment,Entertainment payment 1,430,UPI
+2024-10-17,Food & Dining,Food & Dining payment 10,282,UPI
+2024-10-17,Food & Dining,Food & Dining payment 21,199,UPI
+2024-10-18,Entertainment,Entertainment payment 3,445,UPI
+2024-10-18,Transport,Transport payment 8,90,Debit Card
+2024-10-19,Health,Health payment 2,257,Debit Card
+2024-10-19,Shopping,Shopping payment 1,985,Credit Card
+2024-10-19,Transport,Transport payment 16,123,UPI
+2024-10-19,Utilities,Utilities payment 3,408,UPI
+2024-10-20,Entertainment,Entertainment payment 6,414,UPI
+2024-10-20,Transport,Transport payment 12,188,UPI
+2024-10-20,Transport,Transport payment 17,185,Cash
+2024-10-20,Transport,Transport payment 3,113,UPI
+2024-10-20,Utilities,Utilities payment 2,413,UPI
+2024-10-21,Education,Education payment 1,179,Net Banking
+2024-10-21,Food & Dining,Food & Dining payment 1,1057,UPI
+2024-10-21,Food & Dining,Food & Dining payment 27,268,UPI
+2024-10-23,Food & Dining,Food & Dining payment 9,266,Net Banking
+2024-10-23,Others,Others payment 3,369,Net Banking
+2024-10-24,Food & Dining,Food & Dining payment 11,224,UPI
+2024-10-25,Food & Dining,Food & Dining payment 13,217,UPI
+2024-10-25,Food & Dining,Food & Dining payment 19,300,UPI
+2024-10-25,Food & Dining,Food & Dining payment 4,263,UPI
+2024-10-26,Groceries,Groceries payment 9,396,UPI
+2024-10-26,Transport,Transport payment 2,190,Cash
+2024-10-26,Transport,Transport payment 6,177,UPI
+2024-10-27,Food & Dining,Food & Dining payment 20,253,Credit Card
+2024-10-27,Transport,Transport payment 4,98,UPI
+2024-10-28,Transport,Transport payment 11,111,UPI
+2024-10-28,Transport,Transport payment 5,138,Net Banking
+2024-10-28,Utilities,Utilities payment 4,641,Credit Card
+2024-10-29,Entertainment,Entertainment payment 5,269,Net Banking
+2024-10-30,Food & Dining,Food & Dining payment 17,305,UPI
+2024-10-30,Food & Dining,Food & Dining payment 23,287,Cash
+2024-10-30,Health,Health payment 1,319,Net Banking
+2024-10-30,Transport,Transport payment 15,179,UPI
+2024-10-31,Groceries,Groceries payment 2,614,UPI
+2024-10-31,Travel,Travel payment 2,755,Credit Card
+2024-11-01,Entertainment,Entertainment payment 4,239,UPI
+2024-11-01,Food & Dining,Food & Dining payment 18,278,UPI
+2024-11-01,Rent,Rent payment 1,9750,Cash
+2024-11-02,Food & Dining,Food & Dining payment 10,272,UPI
+2024-11-02,Food & Dining,Food & Dining payment 24,279,UPI
+2024-11-02,Groceries,Groceries payment 5,332,Debit Card
+2024-11-02,Others,Others payment 1,324,UPI
+2024-11-03,Education,Education payment 2,324,Debit Card
+2024-11-03,Entertainment,Entertainment payment 6,196,UPI
+2024-11-03,Groceries,Groceries payment 3,287,Credit Card
+2024-11-03,Transport,Transport payment 2,96,UPI
+2024-11-04,Food & Dining,Food & Dining payment 22,324,Cash
+2024-11-05,Groceries,Groceries payment 7,295,UPI
+2024-11-06,Entertainment,Entertainment payment 5,255,Credit Card
+2024-11-06,Food & Dining,Food & Dining payment 14,173,UPI
+2024-11-06,Transport,Transport payment 3,165,UPI
+2024-11-07,Food & Dining,Food & Dining payment 26,198,Net Banking
+2024-11-07,Transport,Transport payment 8,177,UPI
+2024-11-08,Transport,Transport payment 9,113,UPI
+2024-11-09,Entertainment,Entertainment payment 1,327,UPI
+2024-11-09,Food & Dining,Food & Dining payment 13,131,UPI
+2024-11-09,Shopping,Shopping payment 3,2014,UPI
+2024-11-09,Transport,Transport payment 6,164,UPI
+2024-11-09,Utilities,Utilities payment 2,436,Credit Card
+2024-11-10,Food & Dining,Food & Dining payment 16,131,Net Banking
+2024-11-10,Food & Dining,Food & Dining payment 17,166,UPI
+2024-11-10,Food & Dining,Food & Dining payment 28,323,UPI
+2024-11-10,Health,Health payment 2,185,Cash
+2024-11-11,Food & Dining,Food & Dining payment 1,1056,Net Banking
+2024-11-11,Transport,Transport payment 11,78,Net Banking
+2024-11-11,Transport,Transport payment 17,172,UPI
+2024-11-12,Food & Dining,Food & Dining payment 21,138,UPI
+2024-11-13,Entertainment,Entertainment payment 2,374,Debit Card
+2024-11-13,Food & Dining,Food & Dining payment 27,260,Cash
+2024-11-13,Groceries,Groceries payment 8,415,Net Banking
+2024-11-14,Entertainment,Entertainment payment 3,286,UPI
+2024-11-15,Others,Others payment 2,362,UPI
+2024-11-15,Transport,Transport payment 13,147,Net Banking
+2024-11-16,Transport,Transport payment 14,144,UPI
+2024-11-17,Food & Dining,Food & Dining payment 20,144,Cash
+2024-11-17,Food & Dining,Food & Dining payment 3,147,UPI
+2024-11-17,Transport,Transport payment 7,185,Debit Card
+2024-11-18,Groceries,Groceries payment 9,578,Net Banking
+2024-11-18,Transport,Transport payment 15,179,Net Banking
+2024-11-18,Travel,Travel payment 1,587,UPI
+2024-11-18,Utilities,Utilities payment 4,560,UPI
+2024-11-19,Food & Dining,Food & Dining payment 23,251,Credit Card
+2024-11-19,Food & Dining,Food & Dining payment 8,289,UPI
+2024-11-19,Others,Others payment 3,285,UPI
+2024-11-19,Shopping,Shopping payment 2,1845,Credit Card
+2024-11-19,Transport,Transport payment 5,163,Debit Card
+2024-11-20,Food & Dining,Food & Dining payment 9,220,UPI
+2024-11-20,Groceries,Groceries payment 1,578,UPI
+2024-11-21,Shopping,Shopping payment 1,1085,UPI
+2024-11-21,Transport,Transport payment 10,103,UPI
+2024-11-21,Transport,Transport payment 12,119,UPI
+2024-11-22,Food & Dining,Food & Dining payment 15,183,UPI
+2024-11-22,Groceries,Groceries payment 4,651,Debit Card
+2024-11-22,Health,Health payment 1,250,Cash
+2024-11-22,Transport,Transport payment 16,136,UPI
+2024-11-22,Utilities,Utilities payment 3,618,UPI
+2024-11-23,Food & Dining,Food & Dining payment 2,293,Credit Card
+2024-11-23,Food & Dining,Food & Dining payment 25,153,UPI
+2024-11-23,Transport,Transport payment 4,106,UPI
+2024-11-24,Food & Dining,Food & Dining payment 4,162,Credit Card
+2024-11-24,Groceries,Groceries payment 10,533,Credit Card
+2024-11-24,Groceries,Groceries payment 2,444,UPI
+2024-11-24,Transport,Transport payment 1,133,UPI
+2024-11-25,Food & Dining,Food & Dining payment 12,213,Credit Card
+2024-11-25,Food & Dining,Food & Dining payment 7,222,UPI
+2024-11-26,Food & Dining,Food & Dining payment 5,272,UPI
+2024-11-26,Transport,Transport payment 18,193,UPI
+2024-11-27,Food & Dining,Food & Dining payment 19,305,Net Banking
+2024-11-27,Shopping,Shopping payment 5,989,UPI
+2024-11-28,Utilities,Utilities payment 1,695,UPI
+2024-11-29,Food & Dining,Food & Dining payment 11,270,UPI
+2024-11-29,Groceries,Groceries payment 6,325,UPI
+2024-11-30,Education,Education payment 1,302,UPI
+2024-11-30,Food & Dining,Food & Dining payment 6,269,UPI
+2024-11-30,Shopping,Shopping payment 4,1557,UPI
+2024-11-30,Travel,Travel payment 2,306,UPI
+2024-12-01,Rent,Rent payment 1,9750,UPI
+2024-12-02,Transport,Transport payment 14,188,UPI
+2024-12-02,Transport,Transport payment 6,159,UPI
+2024-12-03,Groceries,Groceries payment 6,308,UPI
+2024-12-04,Entertainment,Entertainment payment 6,329,UPI
+2024-12-04,Food & Dining,Food & Dining payment 11,310,Credit Card
+2024-12-05,Food & Dining,Food & Dining payment 19,202,Net Banking
+2024-12-05,Transport,Transport payment 16,183,Credit Card
+2024-12-06,Food & Dining,Food & Dining payment 9,141,Cash
+2024-12-07,Food & Dining,Food & Dining payment 20,236,UPI
+2024-12-07,Food & Dining,Food & Dining payment 24,189,UPI
+2024-12-07,Others,Others payment 2,205,UPI
+2024-12-08,Entertainment,Entertainment payment 5,381,Credit Card
+2024-12-08,Food & Dining,Food & Dining payment 18,151,Cash
+2024-12-08,Food & Dining,Food & Dining payment 2,249,Credit Card
+2024-12-08,Groceries,Groceries payment 8,297,UPI
+2024-12-09,Transport,Transport payment 7,128,UPI
+2024-12-10,Food & Dining,Food & Dining payment 6,193,UPI
+2024-12-10,Transport,Transport payment 9,169,Net Banking
+2024-12-11,Entertainment,Entertainment payment 4,384,Credit Card
+2024-12-11,Food & Dining,Food & Dining payment 14,318,UPI
+2024-12-11,Food & Dining,Food & Dining payment 7,141,UPI
+2024-12-11,Food & Dining,Food & Dining payment 8,194,UPI
+2024-12-11,Groceries,Groceries payment 3,299,Credit Card
+2024-12-11,Groceries,Groceries payment 9,563,UPI
+2024-12-11,Health,Health payment 2,199,Credit Card
+2024-12-11,Utilities,Utilities payment 3,609,Cash
+2024-12-12,Others,Others payment 3,225,UPI
+2024-12-13,Food & Dining,Food & Dining payment 5,144,UPI
+2024-12-13,Transport,Transport payment 1,160,UPI
+2024-12-13,Transport,Transport payment 8,156,Cash
+2024-12-14,Transport,Transport payment 12,136,UPI
+2024-12-15,Health,Health payment 1,244,Credit Card
+2024-12-15,Shopping,Shopping payment 1,852,Credit Card
+2024-12-15,Transport,Transport payment 11,127,UPI
+2024-12-15,Transport,Transport payment 18,178,UPI
+2024-12-15,Travel,Travel payment 1,1300,Credit Card
+2024-12-16,Food & Dining,Food & Dining payment 10,146,Cash
+2024-12-16,Food & Dining,Food & Dining payment 12,236,UPI
+2024-12-16,Food & Dining,Food & Dining payment 26,296,Credit Card
+2024-12-16,Transport,Transport payment 15,119,Net Banking
+2024-12-16,Transport,Transport payment 4,123,UPI
+2024-12-16,Utilities,Utilities payment 1,424,UPI
+2024-12-17,Food & Dining,Food & Dining payment 4,261,UPI
+2024-12-17,Groceries,Groceries payment 4,344,Cash
+2024-12-18,Transport,Transport payment 3,157,UPI
+2024-12-19,Entertainment,Entertainment payment 2,184,UPI
+2024-12-19,Food & Dining,Food & Dining payment 21,181,UPI
+2024-12-19,Food & Dining,Food & Dining payment 3,261,Cash
+2024-12-19,Shopping,Shopping payment 5,572,UPI
+2024-12-20,Entertainment,Entertainment payment 3,389,Debit Card
+2024-12-20,Transport,Transport payment 13,168,UPI
+2024-12-20,Utilities,Utilities payment 4,499,UPI
+2024-12-21,Food & Dining,Food & Dining payment 23,163,UPI
+2024-12-21,Groceries,Groceries payment 10,379,UPI
+2024-12-21,Groceries,Groceries payment 2,524,Debit Card
+2024-12-21,Groceries,Groceries payment 7,382,Debit Card
+2024-12-21,Transport,Transport payment 5,95,Credit Card
+2024-12-21,Travel,Holiday trip,24500,Credit Card
+2024-12-22,Groceries,Groceries payment 5,656,Cash
+2024-12-22,Shopping,Shopping payment 2,1231,UPI
+2024-12-22,Travel,Travel payment 2,819,Net Banking
+2024-12-23,Food & Dining,Food & Dining payment 15,300,Credit Card
+2024-12-23,Transport,Transport payment 2,167,Debit Card
+2024-12-24,Education,Education payment 1,289,UPI
+2024-12-24,Food & Dining,Food & Dining payment 22,222,UPI
+2024-12-24,Food & Dining,Food & Dining payment 25,200,Credit Card
+2024-12-24,Food & Dining,Food & Dining payment 27,143,UPI
+2024-12-24,Food & Dining,Food & Dining payment 28,272,UPI
+2024-12-24,Utilities,Utilities payment 2,482,Cash
+2024-12-26,Entertainment,Entertainment payment 1,235,UPI
+2024-12-26,Food & Dining,Food & Dining payment 16,197,UPI
+2024-12-26,Food & Dining,Food & Dining payment 17,161,UPI
+2024-12-26,Transport,Transport payment 10,89,UPI
+2024-12-27,Food & Dining,Food & Dining payment 1,1056,Debit Card
+2024-12-27,Transport,Transport payment 17,152,UPI
+2024-12-28,Others,Others payment 1,210,UPI
+2024-12-28,Shopping,Shopping payment 3,997,Net Banking
+2024-12-29,Education,Education payment 2,278,UPI
+2024-12-29,Food & Dining,Food & Dining payment 13,246,Net Banking
+2024-12-30,Shopping,Shopping payment 4,781,UPI
+2024-12-31,Groceries,Groceries payment 1,447,Cash
+2025-01-01,Rent,Rent payment 1,9750,UPI
+2025-01-01,Shopping,Shopping payment 2,813,Credit Card
+2025-01-01,Transport,Transport payment 15,143,Debit Card
+2025-01-02,Entertainment,Entertainment payment 2,253,Credit Card
+2025-01-02,Utilities,Utilities payment 1,589,UPI
+2025-01-03,Entertainment,Entertainment payment 1,424,UPI
+2025-01-03,Entertainment,Entertainment payment 5,275,UPI
+2025-01-04,Entertainment,Entertainment payment 6,377,UPI
+2025-01-04,Groceries,Groceries payment 5,700,UPI
+2025-01-04,Groceries,Groceries payment 8,552,UPI
+2025-01-04,Shopping,Shopping payment 1,978,Credit Card
+2025-01-04,Transport,Transport payment 7,78,Cash
+2025-01-05,Food & Dining,Food & Dining payment 7,291,UPI
+2025-01-05,Others,Others payment 2,268,UPI
+2025-01-05,Transport,Transport payment 8,154,Cash
+2025-01-06,Food & Dining,Food & Dining payment 27,290,UPI
+2025-01-07,Food & Dining,Food & Dining payment 28,320,UPI
+2025-01-07,Shopping,Shopping payment 5,842,UPI
+2025-01-07,Transport,Transport payment 9,109,Debit Card
+2025-01-07,Utilities,Utilities payment 4,614,UPI
+2025-01-08,Health,Health payment 1,320,UPI
+2025-01-08,Transport,Transport payment 11,95,Credit Card
+2025-01-08,Transport,Transport payment 17,118,UPI
+2025-01-10,Food & Dining,Food & Dining payment 14,287,UPI
+2025-01-10,Transport,Transport payment 3,103,UPI
+2025-01-11,Entertainment,Entertainment payment 3,187,Credit Card
+2025-01-11,Food & Dining,Food & Dining payment 5,306,Cash
+2025-01-11,Food & Dining,Food & Dining payment 8,209,UPI
+2025-01-12,Food & Dining,Food & Dining payment 11,222,UPI
+2025-01-12,Food & Dining,Food & Dining payment 15,242,UPI
+2025-01-12,Food & Dining,Food & Dining payment 25,151,Cash
+2025-01-12,Food & Dining,Food & Dining payment 26,309,UPI
+2025-01-12,Utilities,Utilities payment 3,413,UPI
+2025-01-13,Food & Dining,Food & Dining payment 24,314,UPI
+2025-01-13,Groceries,Groceries payment 9,569,Net Banking
+2025-01-13,Transport,Transport payment 2,83,Credit Card
+2025-01-14,Groceries,Groceries payment 2,545,Credit Card
+2025-01-14,Groceries,Groceries payment 4,367,Credit Card
+2025-01-14,Transport,Transport payment 12,147,Net Banking
+2025-01-14,Transport,Transport payment 5,172,UPI
+2025-01-15,Others,Others payment 1,247,UPI
+2025-01-16,Groceries,Groceries payment 6,299,UPI
+2025-01-17,Food & Dining,Food & Dining payment 22,298,UPI
+2025-01-18,Food & Dining,Food & Dining payment 6,137,UPI
+2025-01-18,Groceries,Groceries payment 10,325,Net Banking
+2025-01-18,Health,Health payment 2,245,Cash
+2025-01-18,Transport,Transport payment 14,95,UPI
+2025-01-18,Transport,Transport payment 18,82,UPI
+2025-01-19,Food & Dining,Food & Dining payment 12,272,UPI
+2025-01-19,Transport,Transport payment 10,79,UPI
+2025-01-19,Transport,Transport payment 6,91,Credit Card
+2025-01-20,Food & Dining,Food & Dining payment 2,176,UPI
+2025-01-20,Food & Dining,Food & Dining payment 23,182,Credit Card
+2025-01-20,Groceries,Groceries payment 7,478,Credit Card
+2025-01-20,Others,Others payment 3,234,Net Banking
+2025-01-20,Travel,Travel payment 2,598,UPI
+2025-01-21,Food & Dining,Food & Dining payment 18,329,Debit Card
+2025-01-21,Food & Dining,Food & Dining payment 21,333,Net Banking
+2025-01-22,Food & Dining,Food & Dining payment 10,300,UPI
+2025-01-22,Transport,Transport payment 1,130,UPI
+2025-01-23,Food & Dining,Food & Dining payment 1,1057,UPI
+2025-01-23,Food & Dining,Food & Dining payment 20,210,UPI
+2025-01-24,Transport,Transport payment 4,148,UPI
+2025-01-25,Food & Dining,Food & Dining payment 16,300,UPI
+2025-01-25,Food & Dining,Food & Dining payment 17,305,UPI
+2025-01-25,Groceries,Groceries payment 1,274,UPI
+2025-01-25,Travel,Travel payment 1,659,Cash
+2025-01-26,Entertainment,Entertainment payment 4,324,UPI
+2025-01-26,Food & Dining,Food & Dining payment 19,227,UPI
+2025-01-26,Groceries,Groceries payment 3,411,UPI
+2025-01-26,Shopping,Shopping payment 4,708,UPI
+2025-01-26,Transport,Transport payment 13,144,Net Banking
+2025-01-27,Education,Education payment 1,381,Debit Card
+2025-01-27,Food & Dining,Food & Dining payment 4,150,Net Banking
+2025-01-27,Transport,Transport payment 16,84,UPI
+2025-01-28,Food & Dining,Food & Dining payment 3,146,Cash
+2025-01-29,Food & Dining,Food & Dining payment 13,223,UPI
+2025-01-30,Food & Dining,Food & Dining payment 9,304,Net Banking
+2025-01-30,Shopping,Shopping payment 3,1088,UPI
+2025-01-31,Education,Education payment 2,340,UPI
+2025-01-31,Utilities,Utilities payment 2,633,UPI
+2025-02-01,Entertainment,Entertainment payment 3,295,UPI
+2025-02-01,Food & Dining,Food & Dining payment 12,335,UPI
+2025-02-01,Food & Dining,Food & Dining payment 24,227,Net Banking
+2025-02-01,Food & Dining,Food & Dining payment 6,321,Credit Card
+2025-02-01,Food & Dining,Food & Dining payment 7,132,UPI
+2025-02-01,Groceries,Groceries payment 8,538,Net Banking
+2025-02-01,Rent,Rent payment 1,9750,UPI
+2025-02-02,Education,Education payment 1,251,UPI
+2025-02-02,Food & Dining,Food & Dining payment 25,262,Net Banking
+2025-02-03,Others,Others payment 1,228,UPI
+2025-02-03,Transport,Transport payment 10,175,Net Banking
+2025-02-04,Food & Dining,Food & Dining payment 17,183,UPI
+2025-02-04,Food & Dining,Food & Dining payment 21,199,UPI
+2025-02-04,Groceries,Groceries payment 10,703,UPI
+2025-02-04,Shopping,Shopping payment 2,631,Credit Card
+2025-02-04,Transport,Transport payment 3,116,UPI
+2025-02-05,Groceries,Groceries payment 9,476,Credit Card
+2025-02-05,Shopping,Shopping payment 1,1142,Credit Card
+2025-02-06,Food & Dining,Food & Dining payment 3,193,UPI
+2025-02-06,Groceries,Groceries payment 1,596,Net Banking
+2025-02-06,Utilities,Utilities payment 1,616,UPI
+2025-02-07,Food & Dining,Food & Dining payment 9,220,Credit Card
+2025-02-08,Food & Dining,Food & Dining payment 18,296,UPI
+2025-02-08,Food & Dining,Food & Dining payment 26,143,Net Banking
+2025-02-08,Groceries,Groceries payment 5,625,Net Banking
+2025-02-08,Transport,Transport payment 18,114,Net Banking
+2025-02-08,Transport,Transport payment 2,136,Debit Card
+2025-02-08,Transport,Transport payment 5,149,UPI
+2025-02-08,Utilities,Utilities payment 4,464,Net Banking
+2025-02-09,Food & Dining,Food & Dining payment 5,225,UPI
+2025-02-09,Groceries,Groceries payment 2,322,Credit Card
+2025-02-09,Health,Health payment 1,274,Credit Card
+2025-02-10,Education,Education payment 2,285,Net Banking
+2025-02-10,Food & Dining,Food & Dining payment 11,269,UPI
+2025-02-10,Travel,Travel payment 2,522,Credit Card
+2025-02-11,Entertainment,Entertainment payment 4,222,UPI
+2025-02-12,Food & Dining,Food & Dining payment 1,1056,UPI
+2025-02-12,Others,Others payment 2,308,UPI
+2025-02-13,Food & Dining,Food & Dining payment 23,166,Net Banking
+2025-02-13,Food & Dining,Food & Dining payment 4,218,Net Banking
+2025-02-13,Shopping,Shopping payment 5,1028,Debit Card
+2025-02-14,Transport,Transport payment 14,97,UPI
+2025-02-15,Food & Dining,Food & Dining payment 28,138,UPI
+2025-02-15,Food & Dining,Food & Dining payment 8,180,UPI
+2025-02-15,Groceries,Groceries payment 6,322,UPI
+2025-02-15,Transport,Transport payment 1,146,UPI
+2025-02-15,Transport,Transport payment 6,95,Credit Card
+2025-02-15,Transport,Transport payment 7,159,Debit Card
+2025-02-16,Entertainment,Entertainment payment 1,341,UPI
+2025-02-17,Transport,Transport payment 12,114,Credit Card
+2025-02-17,Transport,Transport payment 9,149,UPI
+2025-02-18,Entertainment,Entertainment payment 2,429,Net Banking
+2025-02-18,Food & Dining,Food & Dining payment 15,212,UPI
+2025-02-18,Travel,Travel payment 1,347,UPI
+2025-02-18,Utilities,Utilities payment 3,441,Credit Card
+2025-02-19,Transport,Transport payment 15,168,UPI
+2025-02-20,Food & Dining,Food & Dining payment 20,292,Net Banking
+2025-02-20,Food & Dining,Food & Dining payment 22,245,Net Banking
+2025-02-20,Groceries,Groceries payment 7,690,Cash
+2025-02-20,Shopping,Shopping payment 3,1122,UPI
+2025-02-20,Transport,Transport payment 4,141,UPI
+2025-02-20,Transport,Transport payment 8,73,UPI
+2025-02-21,Health,Health payment 2,134,UPI
+2025-02-21,Transport,Transport payment 11,193,UPI
+2025-02-22,Entertainment,Entertainment payment 5,334,UPI
+2025-02-22,Food & Dining,Food & Dining payment 16,263,Debit Card
+2025-02-22,Utilities,Utilities payment 2,501,UPI
+2025-02-23,Food & Dining,Food & Dining payment 14,337,UPI
+2025-02-23,Food & Dining,Food & Dining payment 19,284,Credit Card
+2025-02-23,Food & Dining,Food & Dining payment 27,226,UPI
+2025-02-23,Groceries,Groceries payment 3,358,Debit Card
+2025-02-23,Others,Others payment 3,437,UPI
+2025-02-24,Entertainment,Entertainment payment 6,388,UPI
+2025-02-26,Food & Dining,Food & Dining payment 13,241,UPI
+2025-02-26,Transport,Transport payment 16,135,UPI
+2025-02-27,Food & Dining,Food & Dining payment 2,153,UPI
+2025-02-27,Groceries,Groceries payment 4,450,UPI
+2025-02-27,Shopping,Shopping payment 4,481,Credit Card
+2025-02-28,Food & Dining,Food & Dining payment 10,180,UPI
+2025-02-28,Transport,Transport payment 13,150,UPI
+2025-02-28,Transport,Transport payment 17,74,Credit Card
+2025-03-01,Food & Dining,Food & Dining payment 1,1056,UPI
+2025-03-01,Groceries,Groceries payment 3,670,UPI
+2025-03-01,Others,Others payment 2,228,UPI
+2025-03-01,Rent,Rent payment 1,9750,UPI
+2025-03-01,Transport,Transport payment 2,112,UPI
+2025-03-01,Travel,Travel payment 2,420,Net Banking
+2025-03-01,Utilities,Utilities payment 2,684,Net Banking
+2025-03-02,Food & Dining,Food & Dining payment 26,189,Debit Card
+2025-03-04,Food & Dining,Food & Dining payment 13,294,UPI
+2025-03-05,Health,Health payment 2,307,Credit Card
+2025-03-06,Food & Dining,Food & Dining payment 8,336,Debit Card
+2025-03-06,Groceries,Groceries payment 9,588,Net Banking
+2025-03-06,Others,Others payment 1,399,Cash
+2025-03-06,Transport,Transport payment 3,98,Credit Card
+2025-03-06,Utilities,Utilities payment 1,517,UPI
+2025-03-08,Entertainment,Entertainment payment 3,290,Debit Card
+2025-03-08,Food & Dining,Food & Dining payment 6,313,UPI
+2025-03-09,Health,Health payment 1,163,UPI
+2025-03-09,Shopping,Shopping payment 5,884,UPI
+2025-03-10,Food & Dining,Food & Dining payment 12,159,Credit Card
+2025-03-10,Transport,Transport payment 14,127,Debit Card
+2025-03-10,Transport,Transport payment 4,169,Cash
+2025-03-11,Food & Dining,Food & Dining payment 9,145,Credit Card
+2025-03-11,Transport,Transport payment 5,116,Debit Card
+2025-03-12,Food & Dining,Food & Dining payment 14,143,Net Banking
+2025-03-12,Food & Dining,Food & Dining payment 18,208,Net Banking
+2025-03-13,Others,Others payment 3,321,Credit Card
+2025-03-13,Transport,Transport payment 16,86,Net Banking
+2025-03-14,Entertainment,Entertainment payment 4,378,UPI
+2025-03-15,Entertainment,Entertainment payment 6,210,UPI
+2025-03-15,Groceries,Groceries payment 6,397,Debit Card
+2025-03-15,Transport,Transport payment 10,177,Net Banking
+2025-03-16,Food & Dining,Food & Dining payment 20,214,Credit Card
+2025-03-16,Food & Dining,Food & Dining payment 21,181,UPI
+2025-03-16,Food & Dining,Food & Dining payment 23,211,Credit Card
+2025-03-16,Food & Dining,Food & Dining payment 3,194,Credit Card
+2025-03-16,Groceries,Groceries payment 1,602,UPI
+2025-03-16,Groceries,Groceries payment 2,448,Credit Card
+2025-03-16,Groceries,Groceries payment 7,709,UPI
+2025-03-16,Travel,Travel payment 1,562,Credit Card
+2025-03-17,Food & Dining,Food & Dining payment 5,203,UPI
+2025-03-17,Shopping,Shopping payment 4,854,Net Banking
+2025-03-17,Transport,Transport payment 13,133,UPI
+2025-03-18,Entertainment,Entertainment payment 1,236,Net Banking
+2025-03-18,Groceries,Groceries payment 10,408,Net Banking
+2025-03-19,Food & Dining,Food & Dining payment 27,233,UPI
+2025-03-19,Shopping,Shopping payment 3,1001,Net Banking
+2025-03-20,Entertainment,Entertainment payment 2,186,UPI
+2025-03-20,Transport,Transport payment 1,109,Net Banking
+2025-03-20,Transport,Transport payment 11,158,UPI
+2025-03-21,Transport,Transport payment 9,120,Credit Card
+2025-03-22,Transport,Transport payment 6,107,UPI
+2025-03-22,Utilities,Utilities payment 3,470,Debit Card
+2025-03-23,Education,Education payment 1,200,Credit Card
+2025-03-23,Entertainment,Entertainment payment 5,415,Net Banking
+2025-03-23,Food & Dining,Food & Dining payment 16,249,Credit Card
+2025-03-23,Food & Dining,Food & Dining payment 25,224,Debit Card
+2025-03-23,Shopping,Shopping payment 2,933,Credit Card
+2025-03-23,Transport,Transport payment 17,167,Debit Card
+2025-03-24,Food & Dining,Food & Dining payment 7,340,UPI
+2025-03-25,Food & Dining,Food & Dining payment 10,206,Net Banking
+2025-03-25,Food & Dining,Food & Dining payment 24,184,UPI
+2025-03-25,Transport,Transport payment 15,100,UPI
+2025-03-25,Transport,Transport payment 8,174,Credit Card
+2025-03-26,Food & Dining,Food & Dining payment 28,309,UPI
+2025-03-27,Groceries,Groceries payment 5,685,Net Banking
+2025-03-27,Shopping,Shopping payment 1,853,UPI
+2025-03-27,Transport,Transport payment 18,127,UPI
+2025-03-28,Food & Dining,Food & Dining payment 11,273,Debit Card
+2025-03-28,Utilities,Utilities payment 4,497,Credit Card
+2025-03-29,Education,Education payment 2,395,UPI
+2025-03-29,Food & Dining,Food & Dining payment 15,207,UPI
+2025-03-29,Food & Dining,Food & Dining payment 17,272,Debit Card
+2025-03-29,Food & Dining,Food & Dining payment 22,285,UPI
+2025-03-29,Groceries,Groceries payment 8,334,UPI
+2025-03-29,Transport,Transport payment 12,78,UPI
+2025-03-29,Transport,Transport payment 7,192,Credit Card
+2025-03-30,Food & Dining,Food & Dining payment 2,146,Credit Card
+2025-03-30,Groceries,Groceries payment 4,447,Debit Card
+2025-03-31,Food & Dining,Food & Dining payment 19,250,UPI
+2025-03-31,Food & Dining,Food & Dining payment 4,219,Credit Card
+2025-04-01,Entertainment,Entertainment payment 3,223,UPI
+2025-04-01,Food & Dining,Food & Dining payment 21,257,Cash
+2025-04-01,Rent,Rent payment 1,9750,Debit Card
+2025-04-01,Transport,Transport payment 18,89,UPI
+2025-04-02,Entertainment,Entertainment payment 6,361,Debit Card
+2025-04-03,Food & Dining,Food & Dining payment 27,234,Credit Card
+2025-04-03,Food & Dining,Food & Dining payment 8,167,Debit Card
+2025-04-03,Shopping,Shopping payment 2,744,Net Banking
+2025-04-04,Food & Dining,Food & Dining payment 3,303,UPI
+2025-04-05,Food & Dining,Food & Dining payment 17,193,UPI
+2025-04-05,Food & Dining,Food & Dining payment 19,328,UPI
+2025-04-05,Transport,Transport payment 13,116,UPI
+2025-04-05,Transport,Transport payment 8,106,UPI
+2025-04-06,Food & Dining,Food & Dining payment 18,235,UPI
+2025-04-06,Groceries,Groceries payment 5,530,Credit Card
+2025-04-06,Transport,Transport payment 3,129,UPI
+2025-04-06,Travel,Travel payment 2,496,Credit Card
+2025-04-09,Groceries,Groceries payment 7,652,UPI
+2025-04-09,Others,Others payment 1,416,Net Banking
+2025-04-10,Food & Dining,Food & Dining payment 28,191,Debit Card
+2025-04-10,Food & Dining,Food & Dining payment 6,202,Cash
+2025-04-10,Shopping,Shopping payment 1,859,Debit Card
+2025-04-11,Entertainment,Entertainment payment 1,309,Cash
+2025-04-11,Groceries,Groceries payment 8,654,Net Banking
+2025-04-12,Entertainment,Entertainment payment 2,407,UPI
+2025-04-12,Food & Dining,Food & Dining payment 23,135,UPI
+2025-04-12,Food & Dining,Food & Dining payment 7,294,Credit Card
+2025-04-13,Others,Others payment 2,276,Net Banking
+2025-04-13,Shopping,Shopping payment 4,624,UPI
+2025-04-13,Utilities,Utilities payment 2,413,UPI
+2025-04-14,Food & Dining,Food & Dining payment 2,240,Net Banking
+2025-04-14,Transport,Transport payment 15,107,UPI
+2025-04-15,Shopping,Shopping payment 5,655,UPI
+2025-04-15,Transport,Transport payment 1,185,Credit Card
+2025-04-16,Food & Dining,Food & Dining payment 16,245,UPI
+2025-04-16,Transport,Transport payment 17,114,UPI
+2025-04-16,Transport,Transport payment 2,145,UPI
+2025-04-16,Transport,Transport payment 6,111,Cash
+2025-04-17,Food & Dining,Food & Dining payment 22,248,Net Banking
+2025-04-17,Food & Dining,Food & Dining payment 25,267,Net Banking
+2025-04-17,Food & Dining,Food & Dining payment 9,221,Debit Card
+2025-04-17,Others,Others payment 3,440,UPI
+2025-04-18,Utilities,Utilities payment 3,705,UPI
+2025-04-19,Entertainment,Entertainment payment 4,421,Net Banking
+2025-04-19,Food & Dining,Food & Dining payment 26,217,Credit Card
+2025-04-19,Groceries,Groceries payment 4,432,UPI
+2025-04-19,Groceries,Groceries payment 6,461,Net Banking
+2025-04-19,Utilities,Utilities payment 4,569,UPI
+2025-04-20,Food & Dining,Food & Dining payment 14,318,Cash
+2025-04-20,Groceries,Groceries payment 9,508,UPI
+2025-04-20,Transport,Transport payment 12,135,UPI
+2025-04-21,Education,Education payment 1,261,Credit Card
+2025-04-21,Entertainment,Entertainment payment 5,264,Credit Card
+2025-04-21,Food & Dining,Food & Dining payment 4,335,Credit Card
+2025-04-22,Food & Dining,Food & Dining payment 12,197,Net Banking
+2025-04-22,Groceries,Groceries payment 2,500,Net Banking
+2025-04-22,Transport,Transport payment 14,90,Net Banking
+2025-04-22,Transport,Transport payment 16,82,Credit Card
+2025-04-22,Transport,Transport payment 5,111,Credit Card
+2025-04-23,Health,Health payment 2,251,Net Banking
+2025-04-24,Food & Dining,Food & Dining payment 20,269,Net Banking
+2025-04-24,Transport,Transport payment 7,112,UPI
+2025-04-24,Utilities,Utilities payment 1,617,UPI
+2025-04-25,Education,Education payment 2,339,UPI
+2025-04-25,Food & Dining,Food & Dining payment 15,182,Credit Card
+2025-04-25,Food & Dining,Food & Dining payment 24,264,Credit Card
+2025-04-25,Travel,Travel payment 1,519,Credit Card
+2025-04-26,Food & Dining,Food & Dining payment 11,161,UPI
+2025-04-26,Food & Dining,Food & Dining payment 5,224,Credit Card
+2025-04-26,Groceries,Groceries payment 1,566,Debit Card
+2025-04-26,Transport,Transport payment 10,91,UPI
+2025-04-27,Food & Dining,Food & Dining payment 1,1056,Net Banking
+2025-04-27,Food & Dining,Food & Dining payment 10,141,UPI
+2025-04-27,Shopping,Shopping payment 3,490,UPI
+2025-04-27,Transport,Transport payment 9,127,UPI
+2025-04-28,Food & Dining,Food & Dining payment 13,203,Debit Card
+2025-04-28,Groceries,Groceries payment 3,419,UPI
+2025-04-28,Transport,Transport payment 11,75,Credit Card
+2025-04-28,Transport,Transport payment 4,136,Credit Card
+2025-04-29,Health,Health payment 1,188,UPI
+2025-04-30,Groceries,Groceries payment 10,340,Credit Card
+2025-05-01,Rent,Rent payment 1,9750,UPI
+2025-05-02,Groceries,Groceries payment 10,280,UPI
+2025-05-03,Food & Dining,Food & Dining payment 23,171,UPI
+2025-05-03,Food & Dining,Food & Dining payment 5,195,UPI
+2025-05-03,Food & Dining,Food & Dining payment 6,328,UPI
+2025-05-03,Transport,Transport payment 3,128,Credit Card
+2025-05-03,Travel,Travel payment 1,1262,Net Banking
+2025-05-03,Travel,Travel payment 2,661,Net Banking
+2025-05-03,Utilities,Utilities payment 2,472,Credit Card
+2025-05-04,Food & Dining,Food & Dining payment 16,246,UPI
+2025-05-04,Transport,Transport payment 2,184,UPI
+2025-05-05,Groceries,Groceries payment 3,662,Net Banking
+2025-05-06,Education,Education payment 2,380,UPI
+2025-05-06,Transport,Transport payment 5,101,UPI
+2025-05-07,Food & Dining,Food & Dining payment 9,234,Cash
+2025-05-07,Groceries,Groceries payment 1,639,UPI
+2025-05-07,Utilities,Utilities payment 3,553,UPI
+2025-05-08,Food & Dining,Food & Dining payment 22,328,Net Banking
+2025-05-08,Food & Dining,Food & Dining payment 27,257,UPI
+2025-05-08,Groceries,Groceries payment 5,626,Net Banking
+2025-05-09,Food & Dining,Food & Dining payment 21,297,UPI
+2025-05-10,Food & Dining,Food & Dining payment 11,243,Cash
+2025-05-10,Food & Dining,Food & Dining payment 19,273,UPI
+2025-05-10,Food & Dining,Food & Dining payment 24,234,UPI
+2025-05-10,Food & Dining,Food & Dining payment 4,238,UPI
+2025-05-10,Groceries,Groceries payment 4,526,UPI
+2025-05-10,Groceries,Groceries payment 8,703,Debit Card
+2025-05-10,Transport,Transport payment 11,130,UPI
+2025-05-11,Entertainment,Entertainment payment 2,387,UPI
+2025-05-11,Shopping,Shopping payment 2,1027,Debit Card
+2025-05-12,Food & Dining,Food & Dining payment 17,236,Net Banking
+2025-05-12,Food & Dining,Food & Dining payment 25,158,UPI
+2025-05-12,Others,Others payment 3,328,Net Banking
+2025-05-13,Education,Education payment 1,426,Debit Card
+2025-05-13,Entertainment,Entertainment payment 6,373,Debit Card
+2025-05-13,Utilities,Utilities payment 4,437,UPI
+2025-05-14,Food & Dining,Food & Dining payment 7,334,UPI
+2025-05-14,Transport,Transport payment 4,159,UPI
+2025-05-15,Food & Dining,Food & Dining payment 20,335,UPI
+2025-05-15,Transport,Transport payment 18,121,UPI
+2025-05-16,Food & Dining,Food & Dining payment 1,1056,UPI
+2025-05-16,Food & Dining,Food & Dining payment 8,203,UPI
+2025-05-17,Health,Health payment 1,251,UPI
+2025-05-17,Transport,Transport payment 15,172,Net Banking
+2025-05-18,Entertainment,Entertainment payment 3,230,UPI
+2025-05-18,Food & Dining,Food & Dining payment 18,188,Debit Card
+2025-05-19,Entertainment,Entertainment payment 1,215,UPI
+2025-05-19,Entertainment,Entertainment payment 5,342,UPI
+2025-05-19,Food & Dining,Food & Dining payment 10,267,UPI
+2025-05-19,Food & Dining,Food & Dining payment 26,230,UPI
+2025-05-19,Shopping,Shopping payment 3,1121,Credit Card
+2025-05-19,Transport,Transport payment 10,128,UPI
+2025-05-19,Transport,Transport payment 6,177,Credit Card
+2025-05-19,Transport,Transport payment 7,183,UPI
+2025-05-21,Shopping,Shopping payment 5,1095,Cash
+2025-05-21,Transport,Transport payment 14,88,UPI
+2025-05-22,Food & Dining,Food & Dining payment 3,290,UPI
+2025-05-22,Groceries,Groceries payment 7,690,UPI
+2025-05-22,Transport,Transport payment 1,89,Net Banking
+2025-05-22,Transport,Transport payment 9,168,Cash
+2025-05-23,Food & Dining,Food & Dining payment 12,220,Cash
+2025-05-23,Transport,Transport payment 13,166,Credit Card
+2025-05-24,Food & Dining,Food & Dining payment 13,283,Net Banking
+2025-05-24,Groceries,Groceries payment 2,663,Net Banking
+2025-05-24,Groceries,Groceries payment 9,414,UPI
+2025-05-24,Transport,Transport payment 17,169,UPI
+2025-05-25,Food & Dining,Food & Dining payment 2,251,UPI
+2025-05-26,Groceries,Groceries payment 6,403,Credit Card
+2025-05-26,Others,Others payment 2,186,UPI
+2025-05-26,Shopping,Shopping payment 4,1045,Net Banking
+2025-05-26,Transport,Transport payment 12,129,UPI
+2025-05-26,Transport,Transport payment 8,157,Credit Card
+2025-05-26,Utilities,Utilities payment 1,781,Credit Card
+2025-05-27,Food & Dining,Food & Dining payment 14,206,UPI
+2025-05-27,Food & Dining,Food & Dining payment 28,198,Credit Card
+2025-05-29,Others,Others payment 1,213,UPI
+2025-05-29,Shopping,Shopping payment 1,576,UPI
+2025-05-31,Entertainment,Entertainment payment 4,231,UPI
+2025-05-31,Food & Dining,Food & Dining payment 15,249,UPI
+2025-05-31,Health,Health payment 2,127,Cash
+2025-05-31,Transport,Transport payment 16,112,Credit Card
+2025-06-01,Food & Dining,Food & Dining payment 18,177,Debit Card
+2025-06-01,Rent,Rent payment 1,9750,UPI
+2025-06-01,Travel,Travel payment 1,544,Net Banking
+2025-06-02,Education,Education payment 2,282,Credit Card
+2025-06-03,Transport,Transport payment 14,142,Debit Card
+2025-06-05,Shopping,Shopping payment 5,488,Cash
+2025-06-06,Food & Dining,Food & Dining payment 1,1056,UPI
+2025-06-06,Food & Dining,Food & Dining payment 26,331,Net Banking
+2025-06-07,Entertainment,Entertainment payment 3,223,Credit Card
+2025-06-07,Entertainment,Entertainment payment 4,382,UPI
+2025-06-08,Health,Health payment 2,255,UPI
+2025-06-08,Others,Others payment 1,468,Net Banking
+2025-06-08,Transport,Transport payment 12,143,UPI
+2025-06-09,Food & Dining,Food & Dining payment 4,133,UPI
+2025-06-09,Food & Dining,Food & Dining payment 9,158,UPI
+2025-06-09,Shopping,Shopping payment 2,552,UPI
+2025-06-10,Entertainment,Entertainment payment 1,189,UPI
+2025-06-10,Health,Health payment 1,230,Cash
+2025-06-11,Education,Education payment 1,378,UPI
+2025-06-11,Food & Dining,Food & Dining payment 5,161,Net Banking
+2025-06-11,Others,Others payment 3,323,Net Banking
+2025-06-11,Transport,Transport payment 5,166,UPI
+2025-06-12,Entertainment,Entertainment payment 6,217,Cash
+2025-06-12,Food & Dining,Food & Dining payment 11,240,UPI
+2025-06-12,Transport,Transport payment 4,87,Net Banking
+2025-06-14,Transport,Transport payment 9,149,UPI
+2025-06-14,Utilities,Utilities payment 2,419,UPI
+2025-06-14,Utilities,Utilities payment 4,691,UPI
+2025-06-15,Food & Dining,Food & Dining payment 19,192,UPI
+2025-06-15,Transport,Transport payment 17,114,UPI
+2025-06-16,Food & Dining,Food & Dining payment 7,323,Cash
+2025-06-17,Groceries,Groceries payment 9,344,UPI
+2025-06-17,Transport,Transport payment 11,137,UPI
+2025-06-17,Transport,Transport payment 2,172,UPI
+2025-06-17,Travel,Travel payment 2,522,UPI
+2025-06-17,Utilities,Utilities payment 3,473,Net Banking
+2025-06-18,Food & Dining,Food & Dining payment 14,292,Net Banking
+2025-06-18,Food & Dining,Food & Dining payment 23,187,UPI
+2025-06-18,Food & Dining,Food & Dining payment 25,336,Net Banking
+2025-06-18,Transport,Transport payment 16,126,Debit Card
+2025-06-18,Transport,Transport payment 18,75,Debit Card
+2025-06-18,Transport,Transport payment 7,85,Net Banking
+2025-06-19,Food & Dining,Food & Dining payment 28,280,UPI
+2025-06-19,Groceries,Groceries payment 1,623,Debit Card
+2025-06-19,Groceries,Groceries payment 10,419,UPI
+2025-06-19,Transport,Transport payment 1,129,UPI
+2025-06-20,Food & Dining,Food & Dining payment 27,190,UPI
+2025-06-20,Shopping,Shopping payment 1,630,Credit Card
+2025-06-21,Food & Dining,Food & Dining payment 12,166,Debit Card
+2025-06-21,Food & Dining,Food & Dining payment 17,181,UPI
+2025-06-21,Groceries,Groceries payment 7,536,UPI
+2025-06-21,Others,Others payment 2,308,UPI
+2025-06-21,Shopping,Shopping payment 4,638,UPI
+2025-06-21,Transport,Transport payment 13,155,UPI
+2025-06-22,Food & Dining,Food & Dining payment 16,258,UPI
+2025-06-22,Food & Dining,Food & Dining payment 24,272,UPI
+2025-06-22,Food & Dining,Food & Dining payment 8,285,UPI
+2025-06-22,Groceries,Groceries payment 6,524,UPI
+2025-06-23,Entertainment,Entertainment payment 2,201,UPI
+2025-06-23,Food & Dining,Food & Dining payment 3,330,UPI
+2025-06-23,Groceries,Groceries payment 8,422,Net Banking
+2025-06-23,Shopping,Shopping payment 3,1246,UPI
+2025-06-24,Food & Dining,Food & Dining payment 21,196,UPI
+2025-06-24,Food & Dining,Food & Dining payment 22,326,Net Banking
+2025-06-24,Groceries,Groceries payment 2,406,UPI
+2025-06-24,Transport,Transport payment 10,91,UPI
+2025-06-24,Transport,Transport payment 8,180,Cash
+2025-06-25,Food & Dining,Food & Dining payment 10,198,Credit Card
+2025-06-25,Food & Dining,Food & Dining payment 15,265,Net Banking
+2025-06-25,Transport,Transport payment 6,132,Credit Card
+2025-06-26,Food & Dining,Food & Dining payment 6,216,Net Banking
+2025-06-26,Groceries,Groceries payment 4,352,UPI
+2025-06-26,Utilities,Utilities payment 1,684,UPI
+2025-06-27,Groceries,Groceries payment 3,580,UPI
+2025-06-28,Groceries,Groceries payment 5,443,UPI
+2025-06-29,Food & Dining,Food & Dining payment 20,173,Net Banking
+2025-06-29,Transport,Transport payment 15,110,Debit Card
+2025-06-30,Entertainment,Entertainment payment 5,177,UPI
+2025-06-30,Food & Dining,Food & Dining payment 13,201,UPI
+2025-06-30,Food & Dining,Food & Dining payment 2,273,UPI
+2025-06-30,Transport,Transport payment 3,188,UPI
+2025-07-01,Entertainment,Entertainment payment 5,236,Net Banking
+2025-07-01,Food & Dining,Food & Dining payment 20,296,Credit Card
+2025-07-01,Rent,Rent payment 1,9750,UPI
+2025-07-01,Utilities,Utilities payment 4,424,Credit Card
+2025-07-02,Food & Dining,Food & Dining payment 15,327,Cash
+2025-07-02,Shopping,Shopping payment 5,511,Cash
+2025-07-02,Transport,Transport payment 6,82,UPI
+2025-07-04,Food & Dining,Food & Dining payment 18,226,UPI
+2025-07-05,Food & Dining,Food & Dining payment 8,213,UPI
+2025-07-05,Others,Others payment 2,435,Debit Card
+2025-07-05,Shopping,Shopping payment 2,954,UPI
+2025-07-05,Transport,Transport payment 2,96,UPI
+2025-07-06,Entertainment,Entertainment payment 4,428,UPI
+2025-07-06,Food & Dining,Food & Dining payment 27,185,UPI
+2025-07-06,Groceries,Groceries payment 10,680,Credit Card
+2025-07-07,Food & Dining,Food & Dining payment 4,282,Debit Card
+2025-07-07,Groceries,Groceries payment 9,574,UPI
+2025-07-08,Food & Dining,Food & Dining payment 11,131,Credit Card
+2025-07-08,Food & Dining,Food & Dining payment 2,321,UPI
+2025-07-08,Others,Others payment 1,254,Net Banking
+2025-07-08,Transport,Transport payment 12,125,UPI
+2025-07-10,Transport,Transport payment 3,184,Cash
+2025-07-11,Groceries,Groceries payment 8,714,UPI
+2025-07-11,Transport,Transport payment 15,95,Credit Card
+2025-07-12,Entertainment,Entertainment payment 2,356,UPI
+2025-07-12,Groceries,Groceries payment 6,612,UPI
+2025-07-12,Shopping,Shopping payment 1,524,UPI
+2025-07-12,Transport,Transport payment 16,143,Cash
+2025-07-12,Transport,Transport payment 17,102,UPI
+2025-07-12,Transport,Transport payment 4,92,Debit Card
+2025-07-12,Transport,Transport payment 9,84,Credit Card
+2025-07-13,Education,Education payment 1,184,UPI
+2025-07-13,Food & Dining,Food & Dining payment 16,228,UPI
+2025-07-13,Food & Dining,Food & Dining payment 23,303,UPI
+2025-07-13,Transport,Transport payment 1,153,UPI
+2025-07-13,Transport,Transport payment 14,128,UPI
+2025-07-14,Food & Dining,Food & Dining payment 1,1056,Credit Card
+2025-07-15,Food & Dining,Food & Dining payment 26,197,UPI
+2025-07-15,Food & Dining,Food & Dining payment 3,251,UPI
+2025-07-15,Utilities,Utilities payment 3,658,UPI
+2025-07-16,Groceries,Groceries payment 4,369,UPI
+2025-07-16,Others,Others payment 3,253,Net Banking
+2025-07-17,Food & Dining,Food & Dining payment 13,189,Debit Card
+2025-07-17,Food & Dining,Food & Dining payment 5,322,UPI
+2025-07-18,Entertainment,Entertainment payment 3,388,UPI
+2025-07-18,Food & Dining,Food & Dining payment 21,289,UPI
+2025-07-18,Transport,Transport payment 18,123,UPI
+2025-07-18,Transport,Transport payment 5,154,UPI
+2025-07-19,Education,Education payment 2,412,Debit Card
+2025-07-19,Food & Dining,Food & Dining payment 10,325,Cash
+2025-07-19,Food & Dining,Food & Dining payment 9,327,Debit Card
+2025-07-19,Groceries,Groceries payment 2,460,UPI
+2025-07-19,Groceries,Groceries payment 5,436,UPI
+2025-07-19,Travel,Travel payment 1,664,UPI
+2025-07-20,Food & Dining,Food & Dining payment 14,244,UPI
+2025-07-21,Food & Dining,Food & Dining payment 12,152,Debit Card
+2025-07-21,Groceries,Groceries payment 3,316,UPI
+2025-07-22,Food & Dining,Food & Dining payment 7,323,Debit Card
+2025-07-22,Health,Health payment 1,244,UPI
+2025-07-22,Transport,Transport payment 13,134,UPI
+2025-07-22,Transport,Transport payment 7,160,UPI
+2025-07-22,Travel,Travel payment 2,648,Debit Card
+2025-07-23,Entertainment,Entertainment payment 1,422,UPI
+2025-07-23,Food & Dining,Food & Dining payment 17,153,UPI
+2025-07-23,Health,Health payment 2,187,UPI
+2025-07-24,Food & Dining,Food & Dining payment 19,169,Net Banking
+2025-07-25,Groceries,Groceries payment 7,721,Net Banking
+2025-07-26,Entertainment,Entertainment payment 6,352,Debit Card
+2025-07-26,Shopping,Shopping payment 3,648,UPI
+2025-07-26,Transport,Transport payment 8,125,Debit Card
+2025-07-27,Food & Dining,Food & Dining payment 25,168,UPI
+2025-07-27,Transport,Transport payment 10,123,UPI
+2025-07-27,Transport,Transport payment 11,168,Credit Card
+2025-07-27,Utilities,Utilities payment 1,640,UPI
+2025-07-28,Shopping,Shopping payment 4,739,UPI
+2025-07-29,Food & Dining,Food & Dining payment 22,310,Cash
+2025-07-29,Food & Dining,Food & Dining payment 24,148,Credit Card
+2025-07-29,Food & Dining,Food & Dining payment 6,315,UPI
+2025-07-29,Groceries,Groceries payment 1,305,UPI
+2025-07-30,Food & Dining,Food & Dining payment 28,288,Debit Card
+2025-07-30,Utilities,Utilities payment 2,528,Cash
+2025-08-01,Food & Dining,Food & Dining payment 3,146,UPI
+2025-08-01,Health,Health payment 1,136,UPI
+2025-08-01,Rent,Rent payment 1,9750,Net Banking
+2025-08-02,Entertainment,Entertainment payment 5,182,Credit Card
+2025-08-02,Food & Dining,Food & Dining payment 6,245,UPI
+2025-08-03,Transport,Transport payment 14,171,Credit Card
+2025-08-03,Transport,Transport payment 16,134,Cash
+2025-08-03,Utilities,Utilities payment 1,315,Net Banking
+2025-08-04,Food & Dining,Food & Dining payment 14,226,Net Banking
+2025-08-04,Food & Dining,Food & Dining payment 19,339,Debit Card
+2025-08-04,Food & Dining,Food & Dining payment 7,250,UPI
+2025-08-04,Transport,Transport payment 5,130,UPI
+2025-08-05,Entertainment,Entertainment payment 6,221,UPI
+2025-08-05,Food & Dining,Food & Dining payment 20,144,Debit Card
+2025-08-05,Shopping,Shopping payment 2,814,UPI
+2025-08-05,Transport,Transport payment 8,170,UPI
+2025-08-05,Utilities,Utilities payment 4,672,UPI
+2025-08-06,Travel,Travel payment 2,553,Net Banking
+2025-08-07,Food & Dining,Food & Dining payment 18,202,UPI
+2025-08-07,Others,Others payment 1,387,UPI
+2025-08-09,Groceries,Groceries payment 9,662,UPI
+2025-08-09,Shopping,Laptop purchase,52000,Credit Card
+2025-08-09,Shopping,Shopping payment 1,1023,Debit Card
+2025-08-10,Food & Dining,Food & Dining payment 1,1056,UPI
+2025-08-10,Food & Dining,Food & Dining payment 13,226,UPI
+2025-08-10,Food & Dining,Food & Dining payment 16,302,Net Banking
+2025-08-10,Food & Dining,Food & Dining payment 8,198,UPI
+2025-08-10,Groceries,Groceries payment 4,361,UPI
+2025-08-12,Groceries,Groceries payment 7,277,UPI
+2025-08-12,Transport,Transport payment 1,188,UPI
+2025-08-13,Food & Dining,Food & Dining payment 23,336,Credit Card
+2025-08-13,Food & Dining,Food & Dining payment 9,154,UPI
+2025-08-15,Transport,Transport payment 13,79,Debit Card
+2025-08-16,Food & Dining,Food & Dining payment 10,252,UPI
+2025-08-16,Food & Dining,Food & Dining payment 25,210,Cash
+2025-08-16,Shopping,Shopping payment 4,557,Credit Card
+2025-08-16,Transport,Transport payment 17,106,UPI
+2025-08-16,Transport,Transport payment 6,129,Net Banking
+2025-08-17,Food & Dining,Food & Dining payment 24,218,Debit Card
+2025-08-17,Food & Dining,Food & Dining payment 26,320,UPI
+2025-08-17,Groceries,Groceries payment 8,575,Net Banking
+2025-08-18,Transport,Transport payment 3,111,UPI
+2025-08-19,Food & Dining,Food & Dining payment 22,291,Net Banking
+2025-08-20,Food & Dining,Food & Dining payment 17,251,UPI
+2025-08-20,Groceries,Groceries payment 1,643,UPI
+2025-08-21,Food & Dining,Food & Dining payment 27,274,Credit Card
+2025-08-21,Food & Dining,Food & Dining payment 4,278,UPI
+2025-08-22,Groceries,Groceries payment 3,294,Cash
+2025-08-22,Shopping,Shopping payment 5,1081,Debit Card
+2025-08-23,Food & Dining,Food & Dining payment 12,225,UPI
+2025-08-23,Food & Dining,Food & Dining payment 2,289,Cash
+2025-08-23,Food & Dining,Food & Dining payment 5,248,UPI
+2025-08-23,Others,Others payment 2,234,Debit Card
+2025-08-23,Shopping,Shopping payment 3,1128,UPI
+2025-08-23,Transport,Transport payment 4,114,Net Banking
+2025-08-23,Transport,Transport payment 7,124,Debit Card
+2025-08-23,Transport,Transport payment 9,77,Debit Card
+2025-08-23,Utilities,Utilities payment 3,626,Debit Card
+2025-08-24,Food & Dining,Food & Dining payment 21,136,UPI
+2025-08-24,Transport,Transport payment 18,107,Cash
+2025-08-25,Transport,Transport payment 12,130,UPI
+2025-08-26,Others,Others payment 3,354,Credit Card
+2025-08-27,Education,Education payment 2,242,UPI
+2025-08-28,Entertainment,Entertainment payment 3,273,Credit Card
+2025-08-28,Entertainment,Entertainment payment 4,440,UPI
+2025-08-28,Health,Health payment 2,249,UPI
+2025-08-29,Food & Dining,Food & Dining payment 11,237,Net Banking
+2025-08-29,Transport,Transport payment 15,108,UPI
+2025-08-29,Travel,Travel payment 1,574,UPI
+2025-08-30,Food & Dining,Food & Dining payment 15,282,UPI
+2025-08-30,Groceries,Groceries payment 10,321,UPI
+2025-08-30,Groceries,Groceries payment 2,634,UPI
+2025-08-30,Groceries,Groceries payment 5,699,UPI
+2025-08-30,Groceries,Groceries payment 6,703,UPI
+2025-08-30,Utilities,Utilities payment 2,672,UPI
+2025-08-31,Education,Education payment 1,404,Net Banking
+2025-08-31,Entertainment,Entertainment payment 1,425,Net Banking
+2025-08-31,Entertainment,Entertainment payment 2,222,UPI
+2025-08-31,Transport,Transport payment 10,164,Net Banking
+2025-08-31,Transport,Transport payment 11,141,UPI
+2025-08-31,Transport,Transport payment 2,150,Net Banking
+2025-09-01,Food & Dining,Food & Dining payment 10,197,UPI
+2025-09-01,Food & Dining,Food & Dining payment 26,181,UPI
+2025-09-01,Food & Dining,Food & Dining payment 9,256,Credit Card
+2025-09-01,Rent,Rent payment 1,9750,UPI
+2025-09-01,Transport,Transport payment 1,193,Net Banking
+2025-09-02,Entertainment,Entertainment payment 3,299,Credit Card
+2025-09-02,Others,Others payment 3,207,UPI
+2025-09-02,Shopping,Shopping payment 2,701,UPI
+2025-09-03,Transport,Transport payment 14,188,Credit Card
+2025-09-04,Food & Dining,Food & Dining payment 21,229,Cash
+2025-09-04,Groceries,Groceries payment 10,690,UPI
+2025-09-04,Health,Health payment 2,308,UPI
+2025-09-04,Shopping,Shopping payment 3,868,Net Banking
+2025-09-04,Transport,Transport payment 2,102,UPI
+2025-09-05,Others,Others payment 2,306,Credit Card
+2025-09-05,Travel,Travel payment 1,388,UPI
+2025-09-05,Travel,Travel payment 2,556,Cash
+2025-09-05,Utilities,Utilities payment 3,368,UPI
+2025-09-06,Education,Education payment 1,315,Cash
+2025-09-06,Food & Dining,Food & Dining payment 4,214,UPI
+2025-09-06,Groceries,Groceries payment 7,561,Credit Card
+2025-09-06,Transport,Transport payment 15,79,Debit Card
+2025-09-06,Transport,Transport payment 17,125,Debit Card
+2025-09-06,Transport,Transport payment 3,150,UPI
+2025-09-06,Transport,Transport payment 5,151,Net Banking
+2025-09-07,Food & Dining,Food & Dining payment 27,265,Debit Card
+2025-09-07,Food & Dining,Food & Dining payment 8,283,UPI
+2025-09-07,Health,Health payment 1,241,Cash
+2025-09-07,Others,Others payment 1,472,Debit Card
+2025-09-08,Food & Dining,Food & Dining payment 16,234,Debit Card
+2025-09-08,Transport,Transport payment 8,163,Net Banking
+2025-09-08,Utilities,Utilities payment 2,436,Net Banking
+2025-09-09,Food & Dining,Food & Dining payment 18,295,UPI
+2025-09-10,Food & Dining,Food & Dining payment 11,159,Credit Card
+2025-09-11,Entertainment,Entertainment payment 2,228,UPI
+2025-09-11,Food & Dining,Food & Dining payment 17,328,Credit Card
+2025-09-11,Food & Dining,Food & Dining payment 3,140,Net Banking
+2025-09-11,Groceries,Groceries payment 9,588,UPI
+2025-09-11,Transport,Transport payment 13,128,Credit Card
+2025-09-13,Food & Dining,Food & Dining payment 23,300,Debit Card
+2025-09-14,Groceries,Groceries payment 8,614,Credit Card
+2025-09-14,Transport,Transport payment 6,87,UPI
+2025-09-15,Transport,Transport payment 10,158,UPI
+2025-09-15,Transport,Transport payment 18,176,UPI
+2025-09-16,Education,Education payment 2,298,UPI
+2025-09-16,Food & Dining,Food & Dining payment 6,141,UPI
+2025-09-17,Food & Dining,Food & Dining payment 1,1056,UPI
+2025-09-17,Food & Dining,Food & Dining payment 13,142,Debit Card
+2025-09-17,Food & Dining,Food & Dining payment 14,315,Debit Card
+2025-09-17,Food & Dining,Food & Dining payment 5,175,Cash
+2025-09-19,Transport,Transport payment 4,161,UPI
+2025-09-20,Food & Dining,Food & Dining payment 2,255,Net Banking
+2025-09-20,Groceries,Groceries payment 4,448,Credit Card
+2025-09-20,Shopping,Shopping payment 4,551,Credit Card
+2025-09-21,Food & Dining,Food & Dining payment 12,176,UPI
+2025-09-21,Groceries,Groceries payment 1,298,Net Banking
+2025-09-21,Transport,Transport payment 9,138,UPI
+2025-09-22,Food & Dining,Food & Dining payment 20,209,Net Banking
+2025-09-22,Food & Dining,Food & Dining payment 7,190,Net Banking
+2025-09-23,Groceries,Groceries payment 6,577,UPI
+2025-09-24,Entertainment,Entertainment payment 1,437,Cash
+2025-09-24,Food & Dining,Food & Dining payment 24,248,Debit Card
+2025-09-24,Groceries,Groceries payment 3,376,UPI
+2025-09-25,Entertainment,Entertainment payment 4,187,UPI
+2025-09-25,Food & Dining,Food & Dining payment 22,192,Net Banking
+2025-09-25,Transport,Transport payment 11,91,Cash
+2025-09-25,Transport,Transport payment 7,121,UPI
+2025-09-25,Utilities,Utilities payment 4,329,UPI
+2025-09-26,Food & Dining,Food & Dining payment 15,261,UPI
+2025-09-26,Shopping,Shopping payment 1,1182,UPI
+2025-09-27,Entertainment,Entertainment payment 5,377,Credit Card
+2025-09-27,Entertainment,Entertainment payment 6,311,UPI
+2025-09-27,Food & Dining,Food & Dining payment 25,246,UPI
+2025-09-27,Shopping,Shopping payment 5,735,UPI
+2025-09-27,Transport,Transport payment 12,74,Debit Card
+2025-09-27,Utilities,Utilities payment 1,409,Credit Card
+2025-09-28,Food & Dining,Food & Dining payment 19,217,UPI
+2025-09-28,Groceries,Groceries payment 5,468,UPI
+2025-09-28,Transport,Transport payment 16,150,Debit Card
+2025-09-30,Groceries,Groceries payment 2,525,Credit Card
+2025-10-01,Food & Dining,Food & Dining payment 17,233,UPI
+2025-10-01,Rent,Rent payment 1,9750,Debit Card
+2025-10-01,Transport,Transport payment 16,112,UPI
+2025-10-02,Travel,Travel payment 1,530,UPI
+2025-10-03,Health,Health payment 1,185,Net Banking
+2025-10-04,Food & Dining,Food & Dining payment 2,241,UPI
+2025-10-04,Food & Dining,Food & Dining payment 20,323,UPI
+2025-10-04,Groceries,Groceries payment 3,339,Credit Card
+2025-10-04,Transport,Transport payment 17,82,Net Banking
+2025-10-04,Transport,Transport payment 18,119,UPI
+2025-10-04,Transport,Transport payment 2,107,UPI
+2025-10-05,Groceries,Groceries payment 10,411,Net Banking
+2025-10-06,Food & Dining,Food & Dining payment 4,234,UPI
+2025-10-06,Food & Dining,Food & Dining payment 9,160,UPI
+2025-10-06,Transport,Transport payment 12,129,Debit Card
+2025-10-06,Transport,Transport payment 9,181,Credit Card
+2025-10-07,Food & Dining,Food & Dining payment 25,307,UPI
+2025-10-08,Food & Dining,Food & Dining payment 23,328,Credit Card
+2025-10-08,Shopping,Shopping payment 5,1037,Net Banking
+2025-10-08,Utilities,Utilities payment 3,451,Credit Card
+2025-10-09,Food & Dining,Food & Dining payment 5,336,UPI
+2025-10-09,Transport,Transport payment 1,127,UPI
+2025-10-10,Education,Education payment 2,397,UPI
+2025-10-10,Groceries,Groceries payment 2,519,Debit Card
+2025-10-10,Others,Others payment 2,322,UPI
+2025-10-11,Entertainment,Entertainment payment 2,424,Credit Card
+2025-10-11,Food & Dining,Food & Dining payment 15,184,Net Banking
+2025-10-11,Transport,Transport payment 10,190,Cash
+2025-10-12,Entertainment,Entertainment payment 3,180,UPI
+2025-10-12,Groceries,Groceries payment 6,700,UPI
+2025-10-12,Transport,Transport payment 4,186,Credit Card
+2025-10-13,Others,Others payment 1,248,UPI
+2025-10-13,Shopping,Shopping payment 3,1336,Net Banking
+2025-10-14,Groceries,Groceries payment 5,601,UPI
+2025-10-14,Shopping,Shopping payment 2,1517,UPI
+2025-10-14,Utilities,Utilities payment 2,679,UPI
+2025-10-15,Entertainment,Entertainment payment 1,243,UPI
+2025-10-15,Food & Dining,Food & Dining payment 13,305,UPI
+2025-10-15,Food & Dining,Food & Dining payment 22,137,Cash
+2025-10-15,Groceries,Groceries payment 8,276,Credit Card
+2025-10-16,Entertainment,Entertainment payment 6,415,Credit Card
+2025-10-17,Groceries,Groceries payment 9,515,Debit Card
+2025-10-18,Food & Dining,Food & Dining payment 12,199,UPI
+2025-10-18,Food & Dining,Food & Dining payment 27,236,UPI
+2025-10-18,Transport,Transport payment 13,150,Debit Card
+2025-10-18,Transport,Transport payment 8,89,Credit Card
+2025-10-18,Utilities,Utilities payment 4,685,Cash
+2025-10-19,Food & Dining,Food & Dining payment 24,291,UPI
+2025-10-19,Food & Dining,Food & Dining payment 7,207,UPI
+2025-10-20,Groceries,Groceries payment 7,523,UPI
+2025-10-20,Others,Others payment 3,370,UPI
+2025-10-20,Transport,Transport payment 3,77,UPI
+2025-10-21,Food & Dining,Food & Dining payment 6,307,Debit Card
+2025-10-21,Transport,Transport payment 14,107,UPI
+2025-10-22,Entertainment,Entertainment payment 4,225,Cash
+2025-10-22,Entertainment,Entertainment payment 5,279,UPI
+2025-10-22,Transport,Transport payment 11,157,UPI
+2025-10-23,Food & Dining,Food & Dining payment 11,217,UPI
+2025-10-23,Food & Dining,Food & Dining payment 3,185,UPI
+2025-10-23,Health,Health payment 2,171,UPI
+2025-10-23,Transport,Transport payment 7,88,Cash
+2025-10-24,Food & Dining,Food & Dining payment 10,327,Credit Card
+2025-10-24,Groceries,Groceries payment 4,684,Net Banking
+2025-10-24,Shopping,Shopping payment 4,1320,Credit Card
+2025-10-24,Transport,Transport payment 6,150,Net Banking
+2025-10-25,Education,Education payment 1,342,UPI
+2025-10-25,Groceries,Groceries payment 1,450,Net Banking
+2025-10-25,Transport,Transport payment 5,173,Debit Card
+2025-10-26,Food & Dining,Food & Dining payment 1,1057,UPI
+2025-10-26,Shopping,Shopping payment 1,1929,UPI
+2025-10-26,Transport,Transport payment 15,182,Net Banking
+2025-10-27,Food & Dining,Food & Dining payment 14,267,Credit Card
+2025-10-27,Food & Dining,Food & Dining payment 8,248,UPI
+2025-10-28,Food & Dining,Food & Dining payment 26,278,UPI
+2025-10-29,Food & Dining,Food & Dining payment 18,297,UPI
+2025-10-30,Food & Dining,Food & Dining payment 16,333,Credit Card
+2025-10-30,Food & Dining,Food & Dining payment 19,281,UPI
+2025-10-30,Utilities,Utilities payment 1,479,UPI
+2025-10-31,Food & Dining,Food & Dining payment 21,264,UPI
+2025-10-31,Travel,Travel payment 2,549,UPI
+2025-11-01,Food & Dining,Food & Dining payment 12,313,Cash
+2025-11-01,Food & Dining,Food & Dining payment 6,141,UPI
+2025-11-01,Food & Dining,Food & Dining payment 8,221,Net Banking
+2025-11-01,Rent,Rent payment 1,9750,Credit Card
+2025-11-01,Travel,Travel payment 2,536,Net Banking
+2025-11-02,Entertainment,Entertainment payment 5,257,UPI
+2025-11-02,Transport,Transport payment 1,104,UPI
+2025-11-02,Transport,Transport payment 17,188,UPI
+2025-11-03,Education,Education payment 2,220,Net Banking
+2025-11-03,Food & Dining,Food & Dining payment 17,196,Debit Card
+2025-11-03,Food & Dining,Food & Dining payment 18,253,Net Banking
+2025-11-03,Transport,Transport payment 16,84,UPI
+2025-11-04,Entertainment,Entertainment payment 4,282,Net Banking
+2025-11-04,Transport,Transport payment 10,138,UPI
+2025-11-05,Food & Dining,Food & Dining payment 19,279,UPI
+2025-11-05,Groceries,Groceries payment 6,599,UPI
+2025-11-06,Food & Dining,Food & Dining payment 20,146,UPI
+2025-11-06,Groceries,Groceries payment 10,417,UPI
+2025-11-06,Groceries,Groceries payment 9,552,Cash
+2025-11-06,Transport,Transport payment 8,126,Cash
+2025-11-07,Groceries,Groceries payment 7,423,UPI
+2025-11-07,Transport,Transport payment 12,131,Credit Card
+2025-11-08,Food & Dining,Food & Dining payment 10,149,UPI
+2025-11-08,Food & Dining,Food & Dining payment 23,199,Net Banking
+2025-11-08,Health,Health payment 1,212,Credit Card
+2025-11-08,Others,Others payment 1,303,UPI
+2025-11-08,Shopping,Shopping payment 2,1910,UPI
+2025-11-08,Transport,Transport payment 3,150,Debit Card
+2025-11-09,Health,Health payment 2,176,Net Banking
+2025-11-09,Others,Others payment 2,194,UPI
+2025-11-10,Groceries,Groceries payment 2,656,Debit Card
+2025-11-11,Entertainment,Entertainment payment 2,298,Credit Card
+2025-11-11,Food & Dining,Food & Dining payment 25,282,UPI
+2025-11-11,Others,Others payment 3,196,Net Banking
+2025-11-11,Utilities,Utilities payment 2,530,Cash
+2025-11-12,Food & Dining,Food & Dining payment 24,159,Debit Card
+2025-11-13,Food & Dining,Food & Dining payment 26,335,UPI
+2025-11-13,Groceries,Groceries payment 3,720,UPI
+2025-11-13,Shopping,Shopping payment 1,1453,Cash
+2025-11-13,Shopping,Shopping payment 4,844,Net Banking
+2025-11-13,Shopping,Shopping payment 5,2112,UPI
+2025-11-14,Education,Education payment 1,339,UPI
+2025-11-14,Entertainment,Entertainment payment 6,219,UPI
+2025-11-14,Transport,Transport payment 4,153,UPI
+2025-11-15,Food & Dining,Food & Dining payment 4,290,UPI
+2025-11-15,Food & Dining,Food & Dining payment 5,209,UPI
+2025-11-15,Transport,Transport payment 5,158,Cash
+2025-11-15,Transport,Transport payment 9,167,Net Banking
+2025-11-16,Food & Dining,Food & Dining payment 21,180,Cash
+2025-11-16,Food & Dining,Food & Dining payment 9,249,Cash
+2025-11-16,Groceries,Groceries payment 5,304,UPI
+2025-11-17,Entertainment,Entertainment payment 3,287,UPI
+2025-11-17,Food & Dining,Food & Dining payment 27,221,Cash
+2025-11-17,Food & Dining,Food & Dining payment 7,165,UPI
+2025-11-17,Transport,Transport payment 18,129,Net Banking
+2025-11-19,Food & Dining,Food & Dining payment 1,1057,UPI
+2025-11-19,Food & Dining,Food & Dining payment 3,267,Cash
+2025-11-19,Transport,Transport payment 7,186,UPI
+2025-11-20,Groceries,Groceries payment 4,521,UPI
+2025-11-20,Transport,Transport payment 13,186,UPI
+2025-11-21,Food & Dining,Food & Dining payment 14,145,Debit Card
+2025-11-21,Food & Dining,Food & Dining payment 2,273,Cash
+2025-11-22,Transport,Transport payment 15,150,Debit Card
+2025-11-22,Utilities,Utilities payment 3,554,Debit Card
+2025-11-23,Transport,Transport payment 11,188,Net Banking
+2025-11-25,Food & Dining,Food & Dining payment 13,229,UPI
+2025-11-25,Food & Dining,Food & Dining payment 15,319,Credit Card
+2025-11-25,Food & Dining,Food & Dining payment 22,211,Cash
+2025-11-25,Shopping,Shopping payment 3,871,UPI
+2025-11-25,Utilities,Utilities payment 4,566,Net Banking
+2025-11-26,Groceries,Groceries payment 8,568,UPI
+2025-11-28,Groceries,Groceries payment 1,633,Cash
+2025-11-29,Entertainment,Entertainment payment 1,267,Credit Card
+2025-11-29,Food & Dining,Food & Dining payment 16,136,Debit Card
+2025-11-29,Transport,Transport payment 14,155,UPI
+2025-11-29,Transport,Transport payment 2,181,UPI
+2025-11-29,Transport,Transport payment 6,142,UPI
+2025-11-29,Travel,Travel payment 1,432,Debit Card
+2025-11-29,Utilities,Utilities payment 1,275,Debit Card
+2025-11-30,Food & Dining,Food & Dining payment 11,138,UPI
+2025-12-01,Food & Dining,Food & Dining payment 26,196,Debit Card
+2025-12-01,Groceries,Groceries payment 8,337,UPI
+2025-12-01,Rent,Rent payment 1,9750,UPI
+2025-12-02,Food & Dining,Food & Dining payment 6,256,UPI
+2025-12-02,Transport,Transport payment 3,127,Debit Card
+2025-12-03,Entertainment,Entertainment payment 3,180,UPI
+2025-12-03,Food & Dining,Food & Dining payment 19,194,Debit Card
+2025-12-03,Health,Health payment 1,202,UPI
+2025-12-03,Shopping,Shopping payment 4,987,UPI
+2025-12-03,Transport,Transport payment 18,172,UPI
+2025-12-04,Education,Education payment 2,206,Debit Card
+2025-12-04,Food & Dining,Food & Dining payment 15,231,UPI
+2025-12-04,Food & Dining,Food & Dining payment 25,329,UPI
+2025-12-04,Transport,Transport payment 10,184,UPI
+2025-12-06,Food & Dining,Food & Dining payment 20,199,Credit Card
+2025-12-06,Shopping,Shopping payment 3,965,Net Banking
+2025-12-06,Transport,Transport payment 13,78,Net Banking
+2025-12-06,Transport,Transport payment 2,138,Cash
+2025-12-07,Groceries,Groceries payment 10,308,UPI
+2025-12-07,Others,Others payment 1,210,UPI
+2025-12-07,Transport,Transport payment 14,89,UPI
+2025-12-07,Transport,Transport payment 5,168,UPI
+2025-12-08,Groceries,Groceries payment 9,392,Cash
+2025-12-08,Utilities,Utilities payment 1,424,Net Banking
+2025-12-09,Food & Dining,Food & Dining payment 7,210,UPI
+2025-12-10,Food & Dining,Food & Dining payment 27,334,UPI
+2025-12-10,Groceries,Groceries payment 2,651,UPI
+2025-12-10,Utilities,Utilities payment 3,639,UPI
+2025-12-11,Food & Dining,Food & Dining payment 1,1056,UPI
+2025-12-11,Food & Dining,Food & Dining payment 24,158,UPI
+2025-12-11,Groceries,Groceries payment 6,353,Credit Card
+2025-12-11,Shopping,Shopping payment 1,987,Credit Card
+2025-12-12,Entertainment,Entertainment payment 2,196,UPI
+2025-12-12,Food & Dining,Food & Dining payment 10,336,Credit Card
+2025-12-12,Groceries,Groceries payment 5,411,UPI
+2025-12-12,Transport,Transport payment 9,91,Credit Card
+2025-12-13,Food & Dining,Food & Dining payment 4,216,UPI
+2025-12-13,Transport,Transport payment 4,78,UPI
+2025-12-14,Food & Dining,Food & Dining payment 12,159,UPI
+2025-12-14,Groceries,Groceries payment 7,652,Cash
+2025-12-14,Travel,Travel payment 2,941,Debit Card
+2025-12-15,Others,Others payment 2,460,UPI
+2025-12-16,Entertainment,Entertainment payment 5,253,Net Banking
+2025-12-16,Food & Dining,Food & Dining payment 9,320,Cash
+2025-12-16,Transport,Transport payment 17,94,Credit Card
+2025-12-18,Groceries,Groceries payment 4,482,UPI
+2025-12-18,Utilities,Utilities payment 2,319,Cash
+2025-12-19,Groceries,Groceries payment 3,602,Cash
+2025-12-19,Transport,Transport payment 16,168,UPI
+2025-12-20,Entertainment,Entertainment payment 6,358,UPI
+2025-12-20,Food & Dining,Food & Dining payment 16,183,UPI
+2025-12-20,Food & Dining,Food & Dining payment 22,200,Net Banking
+2025-12-20,Groceries,Groceries payment 1,606,UPI
+2025-12-20,Transport,Transport payment 11,91,Credit Card
+2025-12-20,Transport,Transport payment 8,155,Cash
+2025-12-21,Education,Education payment 1,279,Net Banking
+2025-12-21,Entertainment,Entertainment payment 1,387,Debit Card
+2025-12-21,Food & Dining,Food & Dining payment 13,233,UPI
+2025-12-21,Food & Dining,Food & Dining payment 14,221,UPI
+2025-12-21,Transport,Transport payment 1,138,UPI
+2025-12-21,Travel,Travel payment 1,987,Net Banking
+2025-12-22,Food & Dining,Food & Dining payment 18,170,UPI
+2025-12-22,Food & Dining,Food & Dining payment 21,299,UPI
+2025-12-22,Transport,Transport payment 6,87,Net Banking
+2025-12-23,Food & Dining,Food & Dining payment 23,310,Debit Card
+2025-12-23,Transport,Transport payment 12,130,Debit Card
+2025-12-23,Transport,Transport payment 15,80,UPI
+2025-12-24,Food & Dining,Food & Dining payment 2,157,UPI
+2025-12-24,Shopping,Shopping payment 5,704,UPI
+2025-12-25,Food & Dining,Food & Dining payment 17,261,Credit Card
+2025-12-25,Food & Dining,Food & Dining payment 5,203,UPI
+2025-12-27,Entertainment,Entertainment payment 4,224,UPI
+2025-12-28,Others,Others payment 3,269,UPI
+2025-12-28,Transport,Transport payment 7,154,UPI
+2025-12-29,Food & Dining,Food & Dining payment 11,164,UPI
+2025-12-30,Food & Dining,Food & Dining payment 3,224,UPI
+2025-12-30,Utilities,Utilities payment 4,662,UPI
+2025-12-31,Food & Dining,Food & Dining payment 8,211,UPI
+2025-12-31,Health,Health payment 2,211,UPI
+2025-12-31,Shopping,Shopping payment 2,1176,UPI
+2026-01-01,Groceries,Groceries payment 1,486,Net Banking
+2026-01-01,Others,Others payment 1,278,Net Banking
+2026-01-01,Rent,Rent payment 1,9750,Credit Card
+2026-01-02,Groceries,Groceries payment 3,621,Net Banking
+2026-01-03,Utilities,Utilities payment 3,541,Cash
+2026-01-04,Food & Dining,Food & Dining payment 8,147,Net Banking
+2026-01-04,Transport,Transport payment 12,98,Credit Card
+2026-01-04,Transport,Transport payment 18,115,UPI
+2026-01-07,Transport,Transport payment 3,126,Debit Card
+2026-01-08,Food & Dining,Food & Dining payment 25,231,UPI
+2026-01-08,Food & Dining,Food & Dining payment 4,323,Net Banking
+2026-01-09,Utilities,Utilities payment 2,653,Debit Card
+2026-01-10,Food & Dining,Food & Dining payment 18,292,Credit Card
+2026-01-10,Shopping,Shopping payment 3,1018,UPI
+2026-01-10,Transport,Transport payment 9,152,Cash
+2026-01-11,Transport,Transport payment 17,148,Net Banking
+2026-01-11,Travel,Travel payment 1,390,UPI
+2026-01-12,Food & Dining,Food & Dining payment 5,244,Net Banking
+2026-01-12,Food & Dining,Food & Dining payment 7,243,Credit Card
+2026-01-13,Food & Dining,Food & Dining payment 22,153,Debit Card
+2026-01-13,Groceries,Groceries payment 5,503,UPI
+2026-01-14,Food & Dining,Food & Dining payment 17,224,UPI
+2026-01-14,Transport,Transport payment 5,176,Credit Card
+2026-01-15,Food & Dining,Food & Dining payment 15,237,UPI
+2026-01-16,Food & Dining,Food & Dining payment 2,338,UPI
+2026-01-16,Food & Dining,Food & Dining payment 23,159,UPI
+2026-01-16,Transport,Transport payment 1,90,UPI
+2026-01-17,Food & Dining,Food & Dining payment 11,337,Credit Card
+2026-01-17,Food & Dining,Food & Dining payment 13,333,UPI
+2026-01-17,Groceries,Groceries payment 2,438,UPI
+2026-01-17,Groceries,Groceries payment 9,505,UPI
+2026-01-17,Travel,Travel payment 2,678,UPI
+2026-01-18,Food & Dining,Food & Dining payment 3,214,UPI
+2026-01-18,Food & Dining,Food & Dining payment 9,268,UPI
+2026-01-18,Groceries,Groceries payment 4,405,UPI
+2026-01-18,Groceries,Groceries payment 6,499,Credit Card
+2026-01-18,Groceries,Groceries payment 8,550,UPI
+2026-01-18,Others,Others payment 2,287,Net Banking
+2026-01-18,Shopping,Shopping payment 2,885,Debit Card
+2026-01-18,Transport,Transport payment 11,166,Net Banking
+2026-01-19,Food & Dining,Food & Dining payment 10,266,UPI
+2026-01-19,Transport,Transport payment 16,134,Debit Card
+2026-01-20,Food & Dining,Food & Dining payment 24,226,UPI
+2026-01-21,Food & Dining,Food & Dining payment 26,221,Net Banking
+2026-01-22,Food & Dining,Food & Dining payment 1,1056,UPI
+2026-01-22,Food & Dining,Food & Dining payment 12,213,Net Banking
+2026-01-22,Food & Dining,Food & Dining payment 19,235,UPI
+2026-01-22,Shopping,Shopping payment 1,480,UPI
+2026-01-22,Transport,Transport payment 8,95,UPI
+2026-01-23,Entertainment,Entertainment payment 1,172,UPI
+2026-01-23,Food & Dining,Food & Dining payment 16,251,Credit Card
+2026-01-23,Food & Dining,Food & Dining payment 27,197,UPI
+2026-01-24,Education,Education payment 2,290,Cash
+2026-01-24,Entertainment,Entertainment payment 4,329,Credit Card
+2026-01-24,Entertainment,Entertainment payment 5,300,UPI
+2026-01-24,Health,Health payment 1,286,Net Banking
+2026-01-24,Health,Health payment 2,126,UPI
+2026-01-24,Shopping,Shopping payment 4,634,UPI
+2026-01-24,Transport,Transport payment 15,78,UPI
+2026-01-25,Food & Dining,Food & Dining payment 21,217,Debit Card
+2026-01-25,Food & Dining,Food & Dining payment 6,205,Cash
+2026-01-25,Transport,Transport payment 14,186,Credit Card
+2026-01-25,Transport,Transport payment 2,157,UPI
+2026-01-25,Transport,Transport payment 4,78,UPI
+2026-01-25,Transport,Transport payment 6,166,UPI
+2026-01-26,Food & Dining,Food & Dining payment 20,134,UPI
+2026-01-26,Transport,Transport payment 13,136,UPI
+2026-01-26,Utilities,Utilities payment 4,600,UPI
+2026-01-27,Others,Others payment 3,336,UPI
+2026-01-29,Education,Education payment 1,221,UPI
+2026-01-29,Entertainment,Entertainment payment 6,380,UPI
+2026-01-29,Groceries,Groceries payment 7,654,Net Banking
+2026-01-29,Shopping,Shopping payment 5,1086,Credit Card
+2026-01-31,Entertainment,Entertainment payment 2,397,Net Banking
+2026-01-31,Entertainment,Entertainment payment 3,281,UPI
+2026-01-31,Food & Dining,Food & Dining payment 14,132,UPI
+2026-01-31,Groceries,Groceries payment 10,354,Debit Card
+2026-01-31,Transport,Transport payment 10,123,Net Banking
+2026-01-31,Transport,Transport payment 7,132,UPI
+2026-01-31,Utilities,Utilities payment 1,369,UPI
+2026-02-01,Food & Dining,Food & Dining payment 18,247,UPI
+2026-02-01,Groceries,Groceries payment 10,649,UPI
+2026-02-01,Rent,Rent payment 1,9750,Cash
+2026-02-01,Utilities,Utilities payment 1,470,UPI
+2026-02-02,Food & Dining,Food & Dining payment 27,136,Net Banking
+2026-02-02,Groceries,Groceries payment 8,352,Credit Card
+2026-02-03,Transport,Transport payment 4,164,UPI
+2026-02-04,Education,Education payment 1,306,Net Banking
+2026-02-04,Education,Education payment 2,187,Net Banking
+2026-02-04,Food & Dining,Food & Dining payment 2,169,UPI
+2026-02-04,Transport,Transport payment 2,107,UPI
+2026-02-05,Food & Dining,Food & Dining payment 10,259,UPI
+2026-02-05,Food & Dining,Food & Dining payment 6,258,Credit Card
+2026-02-06,Food & Dining,Food & Dining payment 15,211,UPI
+2026-02-06,Food & Dining,Food & Dining payment 9,278,UPI
+2026-02-06,Transport,Transport payment 12,112,UPI
+2026-02-06,Transport,Transport payment 17,185,UPI
+2026-02-06,Travel,Travel payment 1,685,Debit Card
+2026-02-07,Entertainment,Entertainment payment 2,297,Net Banking
+2026-02-07,Food & Dining,Food & Dining payment 13,276,UPI
+2026-02-07,Food & Dining,Food & Dining payment 20,225,UPI
+2026-02-07,Food & Dining,Food & Dining payment 24,234,Credit Card
+2026-02-07,Food & Dining,Food & Dining payment 8,259,Net Banking
+2026-02-07,Groceries,Groceries payment 6,646,Cash
+2026-02-07,Others,Others payment 2,399,UPI
+2026-02-07,Shopping,Shopping payment 5,547,UPI
+2026-02-07,Transport,Transport payment 1,79,Credit Card
+2026-02-07,Transport,Transport payment 8,181,Net Banking
+2026-02-08,Transport,Transport payment 11,113,Net Banking
+2026-02-09,Travel,Travel payment 2,576,UPI
+2026-02-11,Groceries,Groceries payment 5,590,UPI
+2026-02-11,Groceries,Groceries payment 9,438,Credit Card
+2026-02-11,Others,Others payment 3,353,Debit Card
+2026-02-11,Transport,Transport payment 5,163,Debit Card
+2026-02-12,Entertainment,Entertainment payment 1,379,Net Banking
+2026-02-12,Food & Dining,Food & Dining payment 14,217,UPI
+2026-02-12,Food & Dining,Food & Dining payment 22,158,Net Banking
+2026-02-12,Health,Dental treatment,18500,Credit Card
+2026-02-12,Shopping,Shopping payment 4,1244,UPI
+2026-02-13,Food & Dining,Food & Dining payment 17,265,Debit Card
+2026-02-14,Entertainment,Entertainment payment 4,382,Net Banking
+2026-02-14,Groceries,Groceries payment 4,714,UPI
+2026-02-14,Groceries,Groceries payment 7,392,UPI
+2026-02-14,Transport,Transport payment 16,180,UPI
+2026-02-15,Entertainment,Entertainment payment 5,228,UPI
+2026-02-15,Transport,Transport payment 3,114,Net Banking
+2026-02-15,Transport,Transport payment 7,132,UPI
+2026-02-16,Food & Dining,Food & Dining payment 11,158,UPI
+2026-02-17,Food & Dining,Food & Dining payment 21,205,UPI
+2026-02-18,Food & Dining,Food & Dining payment 19,158,UPI
+2026-02-19,Food & Dining,Food & Dining payment 16,263,Net Banking
+2026-02-19,Food & Dining,Food & Dining payment 4,312,UPI
+2026-02-19,Groceries,Groceries payment 1,367,Cash
+2026-02-19,Others,Others payment 1,442,UPI
+2026-02-19,Transport,Transport payment 10,97,Credit Card
+2026-02-20,Food & Dining,Food & Dining payment 5,264,Credit Card
+2026-02-20,Transport,Transport payment 14,119,UPI
+2026-02-20,Transport,Transport payment 18,119,UPI
+2026-02-21,Entertainment,Entertainment payment 3,256,UPI
+2026-02-21,Food & Dining,Food & Dining payment 23,332,UPI
+2026-02-21,Groceries,Groceries payment 3,478,UPI
+2026-02-21,Shopping,Shopping payment 1,709,UPI
+2026-02-22,Entertainment,Entertainment payment 6,323,UPI
+2026-02-22,Food & Dining,Food & Dining payment 25,217,Cash
+2026-02-22,Health,Health payment 2,153,Net Banking
+2026-02-22,Shopping,Shopping payment 3,1049,UPI
+2026-02-22,Transport,Transport payment 6,94,Net Banking
+2026-02-22,Transport,Transport payment 9,144,UPI
+2026-02-23,Food & Dining,Food & Dining payment 1,1056,Cash
+2026-02-23,Food & Dining,Food & Dining payment 26,232,UPI
+2026-02-23,Transport,Transport payment 13,162,Cash
+2026-02-23,Utilities,Utilities payment 3,647,Net Banking
+2026-02-24,Food & Dining,Food & Dining payment 3,225,UPI
+2026-02-24,Health,Health payment 1,306,Credit Card
+2026-02-25,Shopping,Shopping payment 2,734,Net Banking
+2026-02-25,Utilities,Utilities payment 2,633,Net Banking
+2026-02-27,Utilities,Utilities payment 4,625,Net Banking
+2026-02-28,Food & Dining,Food & Dining payment 12,193,UPI
+2026-02-28,Food & Dining,Food & Dining payment 7,203,Cash
+2026-02-28,Groceries,Groceries payment 2,436,UPI
+2026-02-28,Transport,Transport payment 15,130,UPI
+2026-03-01,Entertainment,Entertainment payment 4,259,UPI
+2026-03-01,Rent,Rent payment 1,9750,Debit Card
+2026-03-01,Shopping,Shopping payment 4,521,UPI
+2026-03-02,Food & Dining,Food & Dining payment 15,312,UPI
+2026-03-02,Transport,Transport payment 7,113,Credit Card
+2026-03-04,Food & Dining,Food & Dining payment 10,190,UPI
+2026-03-04,Food & Dining,Food & Dining payment 19,233,Credit Card
+2026-03-04,Food & Dining,Food & Dining payment 9,197,Net Banking
+2026-03-05,Entertainment,Entertainment payment 2,359,UPI
+2026-03-05,Groceries,Groceries payment 10,531,UPI
+2026-03-05,Transport,Transport payment 5,107,Net Banking
+2026-03-05,Transport,Transport payment 8,180,Credit Card
+2026-03-05,Travel,Travel payment 2,411,UPI
+2026-03-06,Food & Dining,Food & Dining payment 4,280,Credit Card
+2026-03-06,Shopping,Shopping payment 3,1241,UPI
+2026-03-06,Transport,Transport payment 11,79,UPI
+2026-03-06,Transport,Transport payment 18,89,UPI
+2026-03-07,Others,Others payment 2,341,UPI
+2026-03-07,Transport,Transport payment 4,144,Cash
+2026-03-08,Health,Health payment 1,213,UPI
+2026-03-09,Food & Dining,Food & Dining payment 1,1056,Net Banking
+2026-03-09,Food & Dining,Food & Dining payment 2,179,Net Banking
+2026-03-10,Food & Dining,Food & Dining payment 22,315,UPI
+2026-03-11,Food & Dining,Food & Dining payment 25,330,UPI
+2026-03-11,Transport,Transport payment 12,165,UPI
+2026-03-12,Food & Dining,Food & Dining payment 13,333,Net Banking
+2026-03-12,Groceries,Groceries payment 1,348,UPI
+2026-03-12,Groceries,Groceries payment 4,596,UPI
+2026-03-12,Travel,Travel payment 1,585,UPI
+2026-03-12,Utilities,Utilities payment 2,278,UPI
+2026-03-14,Food & Dining,Food & Dining payment 24,327,UPI
+2026-03-14,Food & Dining,Food & Dining payment 27,284,Net Banking
+2026-03-15,Food & Dining,Food & Dining payment 5,164,UPI
+2026-03-15,Groceries,Groceries payment 6,598,UPI
+2026-03-15,Groceries,Groceries payment 7,488,UPI
+2026-03-15,Health,Health payment 2,243,UPI
+2026-03-15,Transport,Transport payment 10,74,Debit Card
+2026-03-16,Groceries,Groceries payment 3,358,UPI
+2026-03-16,Groceries,Groceries payment 9,284,UPI
+2026-03-16,Utilities,Utilities payment 1,587,UPI
+2026-03-17,Food & Dining,Food & Dining payment 17,280,Net Banking
+2026-03-17,Food & Dining,Food & Dining payment 3,253,UPI
+2026-03-17,Shopping,Shopping payment 1,935,UPI
+2026-03-18,Food & Dining,Food & Dining payment 8,189,UPI
+2026-03-19,Entertainment,Entertainment payment 1,264,UPI
+2026-03-19,Transport,Transport payment 14,170,Net Banking
+2026-03-19,Utilities,Utilities payment 3,545,Credit Card
+2026-03-20,Groceries,Groceries payment 8,347,Cash
+2026-03-20,Transport,Transport payment 17,161,Debit Card
+2026-03-21,Others,Others payment 1,453,UPI
+2026-03-21,Transport,Transport payment 16,141,UPI
+2026-03-21,Transport,Transport payment 2,84,Cash
+2026-03-22,Others,Others payment 3,394,Debit Card
+2026-03-22,Transport,Transport payment 6,162,UPI
+2026-03-23,Food & Dining,Food & Dining payment 16,312,UPI
+2026-03-23,Food & Dining,Food & Dining payment 6,172,UPI
+2026-03-23,Transport,Transport payment 1,190,Cash
+2026-03-24,Food & Dining,Food & Dining payment 21,224,Credit Card
+2026-03-24,Food & Dining,Food & Dining payment 7,142,UPI
+2026-03-24,Shopping,Shopping payment 2,1075,Net Banking
+2026-03-25,Food & Dining,Food & Dining payment 11,311,Debit Card
+2026-03-25,Shopping,Shopping payment 5,961,UPI
+2026-03-25,Transport,Transport payment 15,127,UPI
+2026-03-26,Entertainment,Entertainment payment 5,387,Debit Card
+2026-03-26,Food & Dining,Food & Dining payment 12,272,UPI
+2026-03-26,Food & Dining,Food & Dining payment 14,323,Debit Card
+2026-03-26,Food & Dining,Food & Dining payment 26,130,Net Banking
+2026-03-26,Utilities,Utilities payment 4,610,UPI
+2026-03-27,Entertainment,Entertainment payment 6,211,Debit Card
+2026-03-27,Food & Dining,Food & Dining payment 20,186,UPI
+2026-03-27,Transport,Transport payment 9,91,Credit Card
+2026-03-28,Education,Education payment 1,367,Credit Card
+2026-03-28,Groceries,Groceries payment 5,377,Net Banking
+2026-03-28,Transport,Transport payment 13,137,UPI
+2026-03-29,Education,Education payment 2,335,UPI
+2026-03-29,Entertainment,Entertainment payment 3,385,UPI
+2026-03-29,Groceries,Groceries payment 2,563,UPI
+2026-03-31,Food & Dining,Food & Dining payment 18,289,Credit Card
+2026-03-31,Food & Dining,Food & Dining payment 23,238,UPI
+2026-03-31,Transport,Transport payment 3,132,Debit Card
+2026-04-01,Food & Dining,Food & Dining payment 24,216,Credit Card
+2026-04-01,Groceries,Groceries payment 10,540,UPI
+2026-04-01,Rent,Rent payment 1,9750,UPI
+2026-04-01,Transport,Transport payment 8,155,Cash
+2026-04-02,Food & Dining,Food & Dining payment 17,315,UPI
+2026-04-02,Groceries,Groceries payment 2,401,UPI
+2026-04-02,Groceries,Groceries payment 4,663,UPI
+2026-04-02,Others,Others payment 3,432,Cash
+2026-04-02,Shopping,Shopping payment 1,826,Debit Card
+2026-04-03,Food & Dining,Food & Dining payment 4,182,UPI
+2026-04-03,Transport,Transport payment 18,101,UPI
+2026-04-03,Utilities,Utilities payment 4,705,Net Banking
+2026-04-04,Food & Dining,Food & Dining payment 18,292,Net Banking
+2026-04-04,Food & Dining,Food & Dining payment 21,131,Credit Card
+2026-04-04,Shopping,Shopping payment 3,914,Cash
+2026-04-04,Transport,Transport payment 2,77,UPI
+2026-04-05,Health,Health payment 1,153,UPI
+2026-04-06,Food & Dining,Food & Dining payment 26,151,Net Banking
+2026-04-06,Groceries,Groceries payment 6,630,Net Banking
+2026-04-06,Others,Others payment 1,237,UPI
+2026-04-07,Food & Dining,Food & Dining payment 6,213,UPI
+2026-04-07,Food & Dining,Food & Dining payment 8,268,Net Banking
+2026-04-08,Groceries,Groceries payment 5,647,Credit Card
+2026-04-09,Food & Dining,Food & Dining payment 9,129,UPI
+2026-04-10,Shopping,Shopping payment 4,962,UPI
+2026-04-10,Transport,Transport payment 4,138,Net Banking
+2026-04-10,Utilities,Utilities payment 3,748,Cash
+2026-04-11,Entertainment,Entertainment payment 1,226,UPI
+2026-04-11,Food & Dining,Food & Dining payment 11,273,UPI
+2026-04-11,Food & Dining,Food & Dining payment 15,210,Net Banking
+2026-04-11,Food & Dining,Food & Dining payment 3,186,Credit Card
+2026-04-12,Transport,Transport payment 12,82,Net Banking
+2026-04-12,Transport,Transport payment 14,102,UPI
+2026-04-12,Travel,Travel payment 2,492,Net Banking
+2026-04-12,Utilities,Utilities payment 1,418,UPI
+2026-04-13,Food & Dining,Food & Dining payment 23,261,UPI
+2026-04-13,Food & Dining,Food & Dining payment 7,277,UPI
+2026-04-14,Food & Dining,Food & Dining payment 1,1056,Credit Card
+2026-04-14,Food & Dining,Food & Dining payment 20,160,UPI
+2026-04-14,Health,Health payment 2,125,UPI
+2026-04-14,Transport,Transport payment 15,131,Debit Card
+2026-04-14,Transport,Transport payment 9,86,UPI
+2026-04-15,Food & Dining,Food & Dining payment 14,157,UPI
+2026-04-15,Transport,Transport payment 3,106,Debit Card
+2026-04-17,Food & Dining,Food & Dining payment 5,320,UPI
+2026-04-18,Entertainment,Entertainment payment 3,200,Credit Card
+2026-04-18,Food & Dining,Food & Dining payment 12,276,Net Banking
+2026-04-18,Food & Dining,Food & Dining payment 13,338,UPI
+2026-04-18,Groceries,Groceries payment 3,476,Debit Card
+2026-04-18,Groceries,Groceries payment 8,393,Net Banking
+2026-04-18,Groceries,Groceries payment 9,427,UPI
+2026-04-19,Entertainment,Entertainment payment 2,317,UPI
+2026-04-19,Entertainment,Entertainment payment 4,294,Cash
+2026-04-19,Groceries,Groceries payment 1,597,Credit Card
+2026-04-19,Transport,Transport payment 1,181,UPI
+2026-04-19,Transport,Transport payment 16,143,Debit Card
+2026-04-19,Utilities,Utilities payment 2,860,Cash
+2026-04-20,Food & Dining,Food & Dining payment 2,163,Debit Card
+2026-04-20,Shopping,Shopping payment 2,1100,Debit Card
+2026-04-21,Food & Dining,Food & Dining payment 16,151,UPI
+2026-04-21,Food & Dining,Food & Dining payment 27,253,UPI
+2026-04-21,Transport,Transport payment 5,168,UPI
+2026-04-22,Education,Education payment 1,265,Credit Card
+2026-04-22,Others,Others payment 2,254,Cash
+2026-04-23,Education,Education payment 2,313,Cash
+2026-04-23,Shopping,Shopping payment 5,936,UPI
+2026-04-23,Transport,Transport payment 7,80,Debit Card
+2026-04-24,Food & Dining,Food & Dining payment 19,157,Debit Card
+2026-04-24,Transport,Transport payment 10,148,UPI
+2026-04-25,Food & Dining,Food & Dining payment 10,157,UPI
+2026-04-25,Transport,Transport payment 13,98,Debit Card
+2026-04-26,Entertainment,Entertainment payment 5,195,UPI
+2026-04-26,Food & Dining,Food & Dining payment 22,222,Net Banking
+2026-04-26,Transport,Transport payment 11,94,UPI
+2026-04-26,Transport,Transport payment 17,98,Net Banking
+2026-04-26,Transport,Transport payment 6,179,Net Banking
+2026-04-27,Travel,Travel payment 1,329,UPI
+2026-04-29,Food & Dining,Food & Dining payment 25,311,UPI
+2026-04-29,Groceries,Groceries payment 7,356,Credit Card
+2026-04-30,Entertainment,Entertainment payment 6,322,UPI
+2026-05-01,Rent,Rent payment 1,9750,Net Banking
+2026-05-02,Entertainment,Entertainment payment 4,407,UPI
+2026-05-02,Food & Dining,Food & Dining payment 18,276,Net Banking
+2026-05-02,Transport,Transport payment 18,110,UPI
+2026-05-02,Transport,Transport payment 4,86,UPI
+2026-05-02,Travel,Travel payment 2,1085,UPI
+2026-05-03,Food & Dining,Food & Dining payment 22,194,Net Banking
+2026-05-03,Food & Dining,Food & Dining payment 5,292,UPI
+2026-05-03,Groceries,Groceries payment 2,500,UPI
+2026-05-03,Groceries,Groceries payment 8,512,UPI
+2026-05-04,Food & Dining,Food & Dining payment 3,207,Credit Card
+2026-05-04,Transport,Transport payment 8,189,UPI
+2026-05-05,Groceries,Groceries payment 7,440,UPI
+2026-05-06,Entertainment,Entertainment payment 3,313,UPI
+2026-05-07,Groceries,Groceries payment 3,490,UPI
+2026-05-08,Education,Education payment 2,187,Net Banking
+2026-05-09,Entertainment,Entertainment payment 6,318,UPI
+2026-05-09,Food & Dining,Food & Dining payment 4,290,Debit Card
+2026-05-09,Shopping,Shopping payment 1,878,UPI
+2026-05-09,Transport,Transport payment 1,180,UPI
+2026-05-09,Transport,Transport payment 12,178,UPI
+2026-05-09,Transport,Transport payment 3,108,Debit Card
+2026-05-09,Utilities,Utilities payment 4,809,Debit Card
+2026-05-10,Food & Dining,Food & Dining payment 13,194,UPI
+2026-05-10,Food & Dining,Food & Dining payment 17,273,UPI
+2026-05-10,Food & Dining,Food & Dining payment 2,311,Credit Card
+2026-05-10,Utilities,Utilities payment 1,707,Net Banking
+2026-05-11,Transport,Transport payment 5,158,UPI
+2026-05-12,Groceries,Groceries payment 1,291,Net Banking
+2026-05-14,Groceries,Groceries payment 6,565,UPI
+2026-05-15,Others,Others payment 3,455,UPI
+2026-05-16,Entertainment,Entertainment payment 2,188,UPI
+2026-05-16,Food & Dining,Food & Dining payment 15,243,UPI
+2026-05-16,Food & Dining,Food & Dining payment 21,225,Credit Card
+2026-05-16,Food & Dining,Food & Dining payment 23,286,UPI
+2026-05-16,Groceries,Groceries payment 5,677,Net Banking
+2026-05-16,Groceries,Groceries payment 9,634,Net Banking
+2026-05-16,Health,Health payment 2,317,UPI
+2026-05-16,Transport,Transport payment 6,178,UPI
+2026-05-16,Utilities,Utilities payment 2,767,UPI
+2026-05-17,Food & Dining,Food & Dining payment 14,172,Net Banking
+2026-05-17,Food & Dining,Food & Dining payment 25,164,Debit Card
+2026-05-17,Food & Dining,Food & Dining payment 6,143,UPI
+2026-05-17,Transport,Transport payment 11,109,UPI
+2026-05-17,Transport,Transport payment 7,149,UPI
+2026-05-17,Travel,Travel payment 1,1116,Debit Card
+2026-05-19,Food & Dining,Food & Dining payment 24,278,Net Banking
+2026-05-19,Food & Dining,Food & Dining payment 7,138,UPI
+2026-05-19,Food & Dining,Food & Dining payment 8,295,UPI
+2026-05-20,Groceries,Groceries payment 10,445,Credit Card
+2026-05-20,Transport,Transport payment 13,187,Credit Card
+2026-05-21,Food & Dining,Food & Dining payment 12,259,UPI
+2026-05-22,Shopping,Shopping payment 4,550,Net Banking
+2026-05-22,Transport,Transport payment 10,126,Credit Card
+2026-05-22,Transport,Transport payment 2,83,Cash
+2026-05-23,Entertainment,Entertainment payment 1,234,Credit Card
+2026-05-23,Food & Dining,Food & Dining payment 10,217,Net Banking
+2026-05-23,Health,Health payment 1,307,Debit Card
+2026-05-23,Shopping,Shopping payment 3,1114,UPI
+2026-05-23,Shopping,Shopping payment 5,1118,UPI
+2026-05-23,Transport,Transport payment 9,90,UPI
+2026-05-23,Utilities,Utilities payment 3,558,UPI
+2026-05-24,Food & Dining,Food & Dining payment 16,263,Cash
+2026-05-25,Food & Dining,Food & Dining payment 9,262,UPI
+2026-05-25,Shopping,Shopping payment 2,729,Credit Card
+2026-05-25,Transport,Transport payment 14,123,UPI
+2026-05-26,Education,Education payment 1,194,UPI
+2026-05-26,Transport,Transport payment 16,145,Net Banking
+2026-05-27,Food & Dining,Food & Dining payment 11,147,UPI
+2026-05-27,Groceries,Groceries payment 4,545,Net Banking
+2026-05-29,Food & Dining,Food & Dining payment 19,308,UPI
+2026-05-29,Others,Others payment 2,200,UPI
+2026-05-30,Food & Dining,Food & Dining payment 20,148,UPI
+2026-05-30,Transport,Transport payment 15,150,UPI
+2026-05-30,Transport,Transport payment 17,174,UPI
+2026-05-31,Entertainment,Entertainment payment 5,213,UPI
+2026-05-31,Food & Dining,Food & Dining payment 1,1056,UPI
+2026-05-31,Food & Dining,Food & Dining payment 26,239,Net Banking
+2026-05-31,Food & Dining,Food & Dining payment 27,282,UPI
+2026-05-31,Others,Others payment 1,392,Debit Card
+2026-06-01,Others,Others payment 1,218,UPI
+2026-06-01,Rent,Rent payment 1,9750,UPI
+2026-06-02,Food & Dining,Food & Dining payment 24,129,Credit Card
+2026-06-02,Food & Dining,Food & Dining payment 6,282,UPI
+2026-06-02,Transport,Transport payment 7,93,UPI
+2026-06-03,Entertainment,Entertainment payment 1,365,UPI
+2026-06-03,Food & Dining,Food & Dining payment 12,189,Cash
+2026-06-03,Food & Dining,Food & Dining payment 9,167,Net Banking
+2026-06-03,Shopping,Shopping payment 1,883,Credit Card
+2026-06-04,Food & Dining,Food & Dining payment 19,320,Net Banking
+2026-06-04,Groceries,Groceries payment 4,277,Credit Card
+2026-06-05,Entertainment,Entertainment payment 4,358,UPI
+2026-06-05,Food & Dining,Food & Dining payment 1,1056,UPI
+2026-06-05,Groceries,Groceries payment 5,583,UPI
+2026-06-06,Transport,Transport payment 10,128,UPI
+2026-06-06,Transport,Transport payment 18,156,Net Banking
+2026-06-06,Transport,Transport payment 2,112,UPI
+2026-06-07,Entertainment,Entertainment payment 5,172,UPI
+2026-06-07,Food & Dining,Food & Dining payment 22,202,Cash
+2026-06-07,Groceries,Groceries payment 7,567,UPI
+2026-06-07,Utilities,Utilities payment 2,826,Debit Card
+2026-06-08,Food & Dining,Food & Dining payment 18,292,UPI
+2026-06-08,Food & Dining,Food & Dining payment 26,151,UPI
+2026-06-08,Transport,Transport payment 3,104,UPI
+2026-06-09,Food & Dining,Food & Dining payment 3,246,Debit Card
+2026-06-09,Food & Dining,Food & Dining payment 8,235,Cash
+2026-06-09,Groceries,Groceries payment 9,438,UPI
+2026-06-09,Transport,Transport payment 13,158,UPI
+2026-06-12,Food & Dining,Food & Dining payment 14,131,UPI
+2026-06-12,Food & Dining,Food & Dining payment 17,254,UPI
+2026-06-12,Shopping,Shopping payment 5,1197,UPI
+2026-06-12,Transport,Transport payment 8,183,UPI
+2026-06-12,Travel,Travel payment 1,680,Credit Card
+2026-06-14,Entertainment,Entertainment payment 6,187,UPI
+2026-06-14,Food & Dining,Food & Dining payment 13,198,UPI
+2026-06-14,Shopping,Shopping payment 4,803,UPI
+2026-06-14,Transport,Transport payment 9,134,UPI
+2026-06-15,Food & Dining,Food & Dining payment 15,248,UPI
+2026-06-15,Food & Dining,Food & Dining payment 27,179,UPI
+2026-06-15,Groceries,Groceries payment 6,436,UPI
+2026-06-15,Health,Health payment 1,239,UPI
+2026-06-15,Shopping,Shopping payment 3,680,UPI
+2026-06-15,Transport,Transport payment 4,141,UPI
+2026-06-16,Food & Dining,Food & Dining payment 23,315,Debit Card
+2026-06-18,Food & Dining,Food & Dining payment 11,143,UPI
+2026-06-18,Food & Dining,Food & Dining payment 16,261,UPI
+2026-06-18,Food & Dining,Food & Dining payment 20,180,UPI
+2026-06-19,Others,Others payment 2,347,Net Banking
+2026-06-20,Health,Health payment 2,130,Debit Card
+2026-06-20,Travel,Travel payment 2,489,UPI
+2026-06-21,Groceries,Groceries payment 3,533,UPI
+2026-06-21,Others,Others payment 3,385,Net Banking
+2026-06-21,Transport,Transport payment 16,91,Credit Card
+2026-06-21,Transport,Transport payment 17,182,UPI
+2026-06-22,Food & Dining,Food & Dining payment 10,337,Debit Card
+2026-06-22,Food & Dining,Food & Dining payment 21,216,UPI
+2026-06-22,Transport,Transport payment 12,191,UPI
+2026-06-23,Education,Education payment 2,391,Debit Card
+2026-06-23,Groceries,Groceries payment 1,457,UPI
+2026-06-23,Groceries,Groceries payment 2,593,Net Banking
+2026-06-24,Food & Dining,Food & Dining payment 2,326,Cash
+2026-06-24,Food & Dining,Food & Dining payment 5,197,UPI
+2026-06-24,Transport,Transport payment 1,102,UPI
+2026-06-24,Transport,Transport payment 6,118,UPI
+2026-06-25,Food & Dining,Food & Dining payment 7,145,UPI
+2026-06-26,Transport,Transport payment 15,191,Credit Card
+2026-06-27,Entertainment,Entertainment payment 3,332,UPI
+2026-06-27,Food & Dining,Food & Dining payment 25,309,Net Banking
+2026-06-27,Food & Dining,Food & Dining payment 4,285,UPI
+2026-06-27,Groceries,Groceries payment 10,580,Net Banking
+2026-06-27,Groceries,Groceries payment 8,657,UPI
+2026-06-27,Shopping,Shopping payment 2,877,UPI
+2026-06-27,Utilities,Utilities payment 1,685,Credit Card
+2026-06-28,Education,Education payment 1,193,UPI
+2026-06-28,Transport,Transport payment 11,74,Net Banking
+2026-06-28,Utilities,Utilities payment 4,424,UPI
+2026-06-29,Entertainment,Entertainment payment 2,337,Debit Card
+2026-06-29,Transport,Transport payment 5,112,UPI
+2026-06-29,Utilities,Utilities payment 3,440,Net Banking
+2026-06-30,Transport,Transport payment 14,108,Debit Card
+2026-07-01,Education,Education payment 2,389,Debit Card
+2026-07-01,Rent,Rent payment 1,9750,Debit Card
+2026-07-01,Transport,Transport payment 15,84,UPI
+2026-07-02,Transport,Transport payment 9,84,Net Banking
+2026-07-03,Food & Dining,Food & Dining payment 1,1056,Net Banking
+2026-07-03,Food & Dining,Food & Dining payment 15,215,UPI
+2026-07-03,Food & Dining,Food & Dining payment 27,304,UPI
+2026-07-04,Food & Dining,Food & Dining payment 11,149,UPI
+2026-07-04,Food & Dining,Food & Dining payment 12,204,UPI
+2026-07-04,Food & Dining,Food & Dining payment 4,215,UPI
+2026-07-04,Shopping,Shopping payment 4,1054,Debit Card
+2026-07-04,Transport,Transport payment 8,190,Cash
+2026-07-04,Utilities,Utilities payment 3,666,UPI
+2026-07-05,Food & Dining,Food & Dining payment 13,272,UPI
+2026-07-05,Shopping,Shopping payment 3,639,UPI
+2026-07-05,Transport,Transport payment 2,97,UPI
+2026-07-07,Transport,Transport payment 12,170,Debit Card
+2026-07-08,Food & Dining,Food & Dining payment 19,305,Debit Card
+2026-07-08,Groceries,Groceries payment 6,587,Net Banking
+2026-07-09,Food & Dining,Food & Dining payment 20,157,Net Banking
+2026-07-09,Food & Dining,Food & Dining payment 26,156,Cash
+2026-07-09,Transport,Transport payment 14,90,Credit Card
+2026-07-09,Utilities,Utilities payment 2,579,UPI
+2026-07-10,Groceries,Groceries payment 7,346,Debit Card
+2026-07-10,Transport,Transport payment 4,182,UPI
+2026-07-11,Food & Dining,Food & Dining payment 21,207,Credit Card
+2026-07-11,Food & Dining,Food & Dining payment 25,320,UPI
+2026-07-11,Groceries,Groceries payment 8,276,UPI
+2026-07-12,Food & Dining,Food & Dining payment 9,277,UPI
+2026-07-12,Groceries,Groceries payment 4,370,UPI
+2026-07-12,Health,Health payment 1,161,UPI
+2026-07-12,Others,Others payment 1,466,UPI
+2026-07-12,Transport,Transport payment 5,91,Cash
+2026-07-12,Utilities,Utilities payment 4,560,UPI
+2026-07-13,Groceries,Groceries payment 1,657,Credit Card
+2026-07-13,Utilities,Utilities payment 1,678,UPI
+2026-07-14,Food & Dining,Food & Dining payment 17,227,Net Banking
+2026-07-14,Transport,Transport payment 17,192,UPI
+2026-07-14,Transport,Transport payment 7,108,UPI
+2026-07-14,Travel,Travel payment 2,326,UPI
+2026-07-15,Entertainment,Entertainment payment 5,393,UPI
+2026-07-15,Groceries,Groceries payment 3,588,UPI
+2026-07-17,Entertainment,Entertainment payment 2,413,UPI
+2026-07-17,Food & Dining,Food & Dining payment 7,154,UPI
+2026-07-17,Transport,Transport payment 16,130,Cash
+2026-07-18,Education,Education payment 1,180,UPI
+2026-07-18,Entertainment,Entertainment payment 6,238,Cash
+2026-07-18,Food & Dining,Food & Dining payment 16,287,UPI
+2026-07-18,Groceries,Groceries payment 5,426,UPI
+2026-07-18,Health,Health payment 2,174,Debit Card
+2026-07-18,Transport,Transport payment 11,170,UPI
+2026-07-18,Transport,Transport payment 3,146,Debit Card
+2026-07-20,Transport,Transport payment 10,127,Debit Card
+2026-07-21,Others,Others payment 2,402,UPI
+2026-07-21,Transport,Transport payment 18,189,Net Banking
+2026-07-22,Food & Dining,Food & Dining payment 23,183,Net Banking
+2026-07-22,Food & Dining,Food & Dining payment 3,164,UPI
+2026-07-22,Food & Dining,Food & Dining payment 8,274,Net Banking
+2026-07-22,Groceries,Groceries payment 9,340,Debit Card
+2026-07-22,Shopping,Shopping payment 5,762,Debit Card
+2026-07-23,Food & Dining,Food & Dining payment 24,134,UPI
+2026-07-23,Groceries,Groceries payment 10,469,UPI
+2026-07-25,Entertainment,Entertainment payment 1,373,UPI
+2026-07-25,Food & Dining,Food & Dining payment 14,338,UPI
+2026-07-25,Food & Dining,Food & Dining payment 22,266,Credit Card
+2026-07-25,Groceries,Groceries payment 2,610,UPI
+2026-07-26,Shopping,Shopping payment 2,1145,UPI
+2026-07-26,Transport,Transport payment 6,118,UPI
+2026-07-27,Entertainment,Entertainment payment 4,252,Credit Card
+2026-07-27,Others,Others payment 3,410,UPI
+2026-07-28,Entertainment,Entertainment payment 3,363,Net Banking
+2026-07-28,Food & Dining,Food & Dining payment 6,194,UPI
+2026-07-28,Transport,Transport payment 1,84,UPI
+2026-07-29,Food & Dining,Food & Dining payment 5,333,UPI
+2026-07-29,Transport,Transport payment 13,124,Cash
+2026-07-30,Food & Dining,Food & Dining payment 10,305,UPI
+2026-07-30,Food & Dining,Food & Dining payment 18,158,UPI
+2026-07-30,Shopping,Shopping payment 1,575,Net Banking
+2026-07-31,Food & Dining,Food & Dining payment 2,253,UPI
+2026-07-31,Travel,Travel payment 1,302,Credit Card
+2026-08-01,Food & Dining,Food & Dining payment 1,1057,Debit Card
+2026-08-01,Food & Dining,Food & Dining payment 14,339,UPI
+2026-08-01,Food & Dining,Food & Dining payment 7,319,Net Banking
+2026-08-01,Groceries,Groceries payment 3,569,Net Banking
+2026-08-01,Rent,Rent payment 1,9750,Net Banking
+2026-08-01,Shopping,Shopping payment 5,512,Cash
+2026-08-01,Transport,Transport payment 12,88,UPI
+2026-08-01,Transport,Transport payment 18,183,UPI
+2026-08-02,Food & Dining,Food & Dining payment 20,135,Net Banking
+2026-08-02,Groceries,Groceries payment 2,471,UPI
+2026-08-02,Transport,Transport payment 1,73,UPI
+2026-08-03,Travel,Travel payment 1,322,Credit Card
+2026-08-04,Food & Dining,Food & Dining payment 22,248,UPI
+2026-08-04,Shopping,Shopping payment 3,852,Net Banking
+2026-08-04,Transport,Transport payment 8,81,Net Banking
+2026-08-05,Food & Dining,Food & Dining payment 3,244,UPI
+2026-08-05,Others,Others payment 3,315,Net Banking
+2026-08-06,Entertainment,Entertainment payment 4,422,Net Banking
+2026-08-06,Food & Dining,Food & Dining payment 11,151,Credit Card
+2026-08-06,Food & Dining,Food & Dining payment 9,241,Net Banking
+2026-08-06,Others,Others payment 2,439,Net Banking
+2026-08-06,Transport,Transport payment 9,143,Credit Card
+2026-08-06,Utilities,Utilities payment 2,322,Cash
+2026-08-07,Food & Dining,Food & Dining payment 10,340,Debit Card
+2026-08-07,Food & Dining,Food & Dining payment 23,338,Cash
+2026-08-08,Food & Dining,Food & Dining payment 16,204,Cash
+2026-08-08,Groceries,Groceries payment 1,642,Credit Card
+2026-08-09,Food & Dining,Food & Dining payment 12,185,Net Banking
+2026-08-09,Food & Dining,Food & Dining payment 17,308,UPI
+2026-08-09,Food & Dining,Food & Dining payment 21,329,Credit Card
+2026-08-09,Others,Others payment 1,244,Net Banking
+2026-08-09,Transport,Transport payment 15,111,Cash
+2026-08-10,Education,Education payment 1,344,Net Banking
+2026-08-12,Education,Education payment 2,301,Credit Card
+2026-08-12,Groceries,Groceries payment 4,402,UPI
+2026-08-12,Transport,Transport payment 10,178,Credit Card
+2026-08-13,Entertainment,Entertainment payment 6,305,Debit Card
+2026-08-13,Food & Dining,Food & Dining payment 18,254,Net Banking
+2026-08-13,Food & Dining,Food & Dining payment 6,196,UPI
+2026-08-13,Shopping,Shopping payment 2,1244,UPI
+2026-08-13,Transport,Transport payment 2,188,Cash
+2026-08-13,Transport,Transport payment 4,180,UPI
+2026-08-15,Entertainment,Entertainment payment 2,410,UPI
+2026-08-15,Food & Dining,Food & Dining payment 2,294,UPI
+2026-08-15,Transport,Transport payment 17,106,UPI
+2026-08-16,Food & Dining,Food & Dining payment 25,233,UPI
+2026-08-16,Groceries,Groceries payment 7,291,UPI
+2026-08-16,Health,Health payment 2,261,Credit Card
+2026-08-17,Food & Dining,Food & Dining payment 19,277,Debit Card
+2026-08-17,Transport,Transport payment 11,130,Net Banking
+2026-08-17,Transport,Transport payment 5,132,Credit Card
+2026-08-17,Travel,Travel payment 2,462,UPI
+2026-08-18,Entertainment,Entertainment payment 5,370,UPI
+2026-08-18,Food & Dining,Food & Dining payment 4,322,UPI
+2026-08-18,Shopping,Shopping payment 4,585,Credit Card
+2026-08-18,Transport,Transport payment 16,90,UPI
+2026-08-19,Groceries,Groceries payment 9,721,Net Banking
+2026-08-19,Shopping,Shopping payment 1,593,UPI
+2026-08-20,Food & Dining,Food & Dining payment 15,308,Net Banking
+2026-08-20,Food & Dining,Food & Dining payment 26,178,UPI
+2026-08-20,Groceries,Groceries payment 6,378,UPI
+2026-08-22,Food & Dining,Food & Dining payment 8,141,Debit Card
+2026-08-22,Transport,Transport payment 6,103,UPI
+2026-08-23,Entertainment,Entertainment payment 1,431,UPI
+2026-08-23,Groceries,Groceries payment 8,274,UPI
+2026-08-23,Health,Health payment 1,220,Credit Card
+2026-08-23,Utilities,Utilities payment 1,391,UPI
+2026-08-24,Transport,Transport payment 7,107,Debit Card
+2026-08-25,Food & Dining,Food & Dining payment 27,240,UPI
+2026-08-25,Utilities,Utilities payment 4,389,Credit Card
+2026-08-26,Food & Dining,Food & Dining payment 5,211,UPI
+2026-08-26,Transport,Transport payment 13,143,Cash
+2026-08-27,Transport,Transport payment 14,93,UPI
+2026-08-28,Food & Dining,Food & Dining payment 13,323,UPI
+2026-08-28,Utilities,Utilities payment 3,528,Debit Card
+2026-08-29,Entertainment,Entertainment payment 3,344,UPI
+2026-08-29,Food & Dining,Food & Dining payment 24,233,UPI
+2026-08-29,Transport,Transport payment 3,131,Credit Card
+2026-08-30,Groceries,Groceries payment 10,432,UPI
+2026-08-31,Groceries,Groceries payment 5,543,UPI
+2026-09-01,Food & Dining,Food & Dining payment 8,333,UPI
+2026-09-01,Rent,Rent payment 1,9750,UPI
+2026-09-03,Entertainment,Entertainment payment 3,189,Net Banking
+2026-09-03,Groceries,Groceries payment 4,457,UPI
+2026-09-04,Entertainment,Entertainment payment 4,377,UPI
+2026-09-04,Food & Dining,Food & Dining payment 18,182,UPI
+2026-09-04,Groceries,Groceries payment 5,306,UPI
+2026-09-04,Transport,Transport payment 16,158,UPI
+2026-09-04,Transport,Transport payment 7,173,UPI
+2026-09-05,Food & Dining,Food & Dining payment 20,129,UPI
+2026-09-05,Food & Dining,Food & Dining payment 21,284,Debit Card
+2026-09-05,Food & Dining,Food & Dining payment 3,253,UPI
+2026-09-05,Shopping,Shopping payment 5,1033,Credit Card
+2026-09-05,Utilities,Utilities payment 3,564,UPI
+2026-09-06,Food & Dining,Food & Dining payment 2,296,UPI
+2026-09-06,Food & Dining,Food & Dining payment 26,275,UPI
+2026-09-06,Transport,Transport payment 6,181,Credit Card
+2026-09-07,Education,Education payment 1,307,UPI
+2026-09-07,Others,Others payment 3,251,UPI
+2026-09-07,Shopping,Shopping payment 2,799,Credit Card
+2026-09-09,Groceries,Groceries payment 6,699,Net Banking
+2026-09-09,Transport,Transport payment 1,75,UPI
+2026-09-09,Travel,Travel payment 1,397,UPI
+2026-09-09,Utilities,Utilities payment 4,271,UPI
+2026-09-10,Food & Dining,Food & Dining payment 19,183,UPI
+2026-09-10,Others,Others payment 2,230,UPI
+2026-09-10,Transport,Transport payment 13,117,Net Banking
+2026-09-11,Entertainment,Entertainment payment 6,279,UPI
+2026-09-11,Food & Dining,Food & Dining payment 7,211,Debit Card
+2026-09-12,Education,Education payment 2,202,Debit Card
+2026-09-12,Food & Dining,Food & Dining payment 15,147,Net Banking
+2026-09-12,Food & Dining,Food & Dining payment 17,223,UPI
+2026-09-12,Groceries,Groceries payment 9,586,Debit Card
+2026-09-13,Utilities,Utilities payment 1,380,Credit Card
+2026-09-13,Utilities,Utilities payment 2,660,UPI
+2026-09-15,Shopping,Shopping payment 4,1082,UPI
+2026-09-16,Groceries,Groceries payment 2,361,Debit Card
+2026-09-16,Others,Others payment 1,389,UPI
+2026-09-16,Transport,Transport payment 4,86,UPI
+2026-09-17,Entertainment,Entertainment payment 1,294,UPI
+2026-09-17,Transport,Transport payment 2,118,UPI
+2026-09-17,Transport,Transport payment 9,164,UPI
+2026-09-18,Transport,Transport payment 17,171,UPI
+2026-09-19,Food & Dining,Food & Dining payment 9,257,Debit Card
+2026-09-19,Groceries,Groceries payment 1,399,Credit Card
+2026-09-20,Food & Dining,Food & Dining payment 25,311,Credit Card
+2026-09-21,Transport,Transport payment 12,131,UPI
+2026-09-21,Transport,Transport payment 14,180,Credit Card
+2026-09-21,Transport,Transport payment 15,165,UPI
+2026-09-22,Food & Dining,Food & Dining payment 4,194,Credit Card
+2026-09-23,Groceries,Groceries payment 3,532,UPI
+2026-09-23,Health,Health payment 2,284,Credit Card
+2026-09-23,Transport,Transport payment 8,137,UPI
+2026-09-24,Entertainment,Entertainment payment 5,376,Cash
+2026-09-24,Food & Dining,Food & Dining payment 11,249,Debit Card
+2026-09-24,Food & Dining,Food & Dining payment 23,209,UPI
+2026-09-24,Transport,Transport payment 5,100,UPI
+2026-09-26,Food & Dining,Food & Dining payment 12,159,Net Banking
+2026-09-26,Food & Dining,Food & Dining payment 13,179,Debit Card
+2026-09-26,Food & Dining,Food & Dining payment 6,330,Debit Card
+2026-09-26,Groceries,Groceries payment 7,703,Cash
+2026-09-26,Shopping,Shopping payment 3,913,Cash
+2026-09-26,Transport,Transport payment 11,172,Debit Card
+2026-09-26,Transport,Transport payment 18,177,UPI
+2026-09-26,Travel,Travel payment 2,469,Debit Card
+2026-09-27,Shopping,Shopping payment 1,745,Cash
+2026-09-27,Transport,Transport payment 10,129,UPI
+2026-09-28,Food & Dining,Food & Dining payment 1,1056,Debit Card
+2026-09-28,Food & Dining,Food & Dining payment 10,333,UPI
+2026-09-28,Food & Dining,Food & Dining payment 16,265,Cash
+2026-09-28,Food & Dining,Food & Dining payment 5,156,Net Banking
+2026-09-28,Groceries,Groceries payment 8,639,Credit Card
+2026-09-28,Health,Health payment 1,171,UPI
+2026-09-28,Transport,Transport payment 3,114,Debit Card
+2026-09-29,Food & Dining,Food & Dining payment 14,165,Cash
+2026-09-29,Food & Dining,Food & Dining payment 22,316,UPI
+2026-09-29,Food & Dining,Food & Dining payment 24,151,UPI
+2026-09-29,Food & Dining,Food & Dining payment 27,144,Cash
+2026-09-29,Groceries,Groceries payment 10,526,Net Banking
+2026-09-30,Entertainment,Entertainment payment 2,310,UPI
+2026-10-01,Groceries,Groceries payment 6,642,UPI
+2026-10-01,Rent,Rent payment 1,9750,UPI
+2026-10-02,Food & Dining,Food & Dining payment 14,228,UPI
+2026-10-02,Transport,Transport payment 10,143,UPI
+2026-10-03,Entertainment,Entertainment payment 6,317,UPI
+2026-10-03,Food & Dining,Food & Dining payment 10,269,UPI
+2026-10-03,Food & Dining,Food & Dining payment 4,192,Credit Card
+2026-10-03,Groceries,Groceries payment 8,433,Cash
+2026-10-03,Transport,Transport payment 14,86,UPI
+2026-10-03,Transport,Transport payment 17,126,Debit Card
+2026-10-03,Transport,Transport payment 4,116,UPI
+2026-10-03,Transport,Transport payment 7,92,UPI
+2026-10-04,Entertainment,Entertainment payment 1,321,UPI
+2026-10-04,Food & Dining,Food & Dining payment 19,254,UPI
+2026-10-04,Groceries,Groceries payment 7,692,UPI
+2026-10-04,Transport,Transport payment 11,99,UPI
+2026-10-04,Transport,Transport payment 15,133,Net Banking
+2026-10-04,Transport,Transport payment 2,183,UPI
+2026-10-04,Transport,Transport payment 3,182,UPI
+2026-10-04,Travel,Travel payment 2,635,UPI
+2026-10-05,Food & Dining,Food & Dining payment 16,288,Credit Card
+2026-10-05,Food & Dining,Food & Dining payment 18,243,Debit Card
+2026-10-05,Others,Others payment 1,260,Net Banking
+2026-10-06,Food & Dining,Food & Dining payment 21,217,UPI
+2026-10-06,Food & Dining,Food & Dining payment 5,256,UPI
+2026-10-07,Food & Dining,Food & Dining payment 20,307,Net Banking
+2026-10-08,Transport,Transport payment 1,164,Net Banking
+2026-10-09,Food & Dining,Food & Dining payment 25,280,UPI
+2026-10-09,Transport,Transport payment 16,118,Credit Card
+2026-10-10,Food & Dining,Food & Dining payment 1,1057,Credit Card
+2026-10-10,Food & Dining,Food & Dining payment 2,306,UPI
+2026-10-10,Food & Dining,Food & Dining payment 26,320,Net Banking
+2026-10-10,Utilities,Utilities payment 1,574,Net Banking
+2026-10-11,Entertainment,Entertainment payment 3,396,Cash
+2026-10-12,Food & Dining,Food & Dining payment 6,134,UPI
+2026-10-12,Travel,Travel payment 1,729,UPI
+2026-10-14,Shopping,Shopping payment 5,2132,Cash
+2026-10-15,Groceries,Groceries payment 3,506,UPI
+2026-10-15,Groceries,Groceries payment 4,647,UPI
+2026-10-15,Others,Phone repair,7800,Credit Card
+2026-10-15,Shopping,Shopping payment 3,1387,UPI
+2026-10-15,Shopping,Shopping payment 4,1368,UPI
+2026-10-16,Education,Education payment 2,202,Credit Card
+2026-10-16,Entertainment,Entertainment payment 5,197,UPI
+2026-10-16,Food & Dining,Food & Dining payment 13,223,UPI
+2026-10-17,Food & Dining,Food & Dining payment 8,307,UPI
+2026-10-17,Shopping,Shopping payment 2,1917,Credit Card
+2026-10-17,Transport,Transport payment 13,138,Debit Card
+2026-10-18,Groceries,Groceries payment 5,316,Credit Card
+2026-10-19,Food & Dining,Food & Dining payment 11,244,UPI
+2026-10-19,Food & Dining,Food & Dining payment 12,316,UPI
+2026-10-20,Groceries,Groceries payment 9,394,Debit Card
+2026-10-21,Transport,Transport payment 18,95,UPI
+2026-10-22,Food & Dining,Food & Dining payment 22,312,UPI
+2026-10-22,Health,Health payment 1,252,UPI
+2026-10-22,Health,Health payment 2,213,Credit Card
+2026-10-22,Transport,Transport payment 5,175,Debit Card
+2026-10-22,Utilities,Utilities payment 2,377,UPI
+2026-10-22,Utilities,Utilities payment 3,292,UPI
+2026-10-23,Food & Dining,Food & Dining payment 23,316,UPI
+2026-10-23,Utilities,Utilities payment 4,368,Cash
+2026-10-24,Entertainment,Entertainment payment 4,217,UPI
+2026-10-24,Food & Dining,Food & Dining payment 24,145,Cash
+2026-10-24,Food & Dining,Food & Dining payment 7,191,UPI
+2026-10-24,Groceries,Groceries payment 1,578,UPI
+2026-10-24,Shopping,Shopping payment 1,2007,UPI
+2026-10-24,Transport,Transport payment 8,161,UPI
+2026-10-24,Transport,Transport payment 9,142,UPI
+2026-10-25,Transport,Transport payment 12,107,Cash
+2026-10-25,Transport,Transport payment 6,187,UPI
+2026-10-26,Education,Education payment 1,284,Credit Card
+2026-10-28,Food & Dining,Food & Dining payment 17,147,UPI
+2026-10-28,Food & Dining,Food & Dining payment 9,213,UPI
+2026-10-28,Others,Others payment 2,369,UPI
+2026-10-29,Entertainment,Entertainment payment 2,432,UPI
+2026-10-30,Food & Dining,Food & Dining payment 15,186,UPI
+2026-10-30,Others,Others payment 3,423,UPI
+2026-10-31,Food & Dining,Food & Dining payment 27,272,Credit Card
+2026-10-31,Food & Dining,Food & Dining payment 3,205,UPI
+2026-10-31,Groceries,Groceries payment 10,581,Cash
+2026-10-31,Groceries,Groceries payment 2,416,Debit Card
+2023-11-01,Food & Dining,Food & Dining payment 17,174,UPI
+2023-11-01,Food & Dining,Food & Dining payment 19,229,Net Banking
+2023-11-01,Rent,Rent payment 1,9750,UPI
+2023-11-02,Transport,Transport payment 17,147,UPI
+2023-11-03,Food & Dining,Food & Dining payment 24,337,UPI
+2023-11-03,Health,Health payment 1,258,UPI
+2023-11-04,Food & Dining,Food & Dining payment 27,169,UPI
+2023-11-04,Groceries,Groceries payment 1,721,Credit Card
+2023-11-04,Groceries,Groceries payment 7,666,Net Banking
+2023-11-04,Transport,Transport payment 10,94,Debit Card
+2023-11-04,Utilities,Utilities payment 4,509,UPI
+2023-11-05,Food & Dining,Food & Dining payment 12,178,UPI
+2023-11-05,Groceries,Groceries payment 3,682,Debit Card
+2023-11-05,Transport,Transport payment 9,121,Credit Card
+2023-11-06,Food & Dining,Food & Dining payment 6,244,Net Banking
+2023-11-06,Transport,Transport payment 2,192,Cash
+2023-11-06,Transport,Transport payment 6,142,UPI
+2023-11-07,Transport,Transport payment 5,107,UPI
+2023-11-07,Utilities,Utilities payment 2,314,UPI
+2023-11-07,Utilities,Utilities payment 3,598,Net Banking
+,Food & Dining,Food & Dining payment 17,174,UPI
+2023-11-01,,Food & Dining payment 19,229,Net Banking
+2023-11-01,Rent,Rent payment 1,,UPI
+2023-11-02,Transport,Transport payment 17,0,UPI
+2023-11-03,Food & Dining,Food & Dining payment 24,-1,UPI
+,Health,Health payment 1,258,UPI
+2023-11-04,,Food & Dining payment 27,169,UPI
+2023-11-04,Groceries,Groceries payment 1,,Credit Card
+2023-11-04,Groceries,Groceries payment 7,0,Net Banking
+2023-11-04,Transport,Transport payment 10,-1,Debit Card
+,Utilities,Utilities payment 4,509,UPI
+2023-11-05,,Food & Dining payment 12,178,UPI
+2023-11-05,Groceries,Groceries payment 3,,Debit Card
+2023-11-05,Transport,Transport payment 9,0,Credit Card
+2023-11-06,Food & Dining,Food & Dining payment 6,-1,Net Banking
+,Transport,Transport payment 2,192,Cash
+2023-11-06,,Transport payment 6,142,UPI
+2023-11-07,Transport,Transport payment 5,,UPI
+2023-11-07,Utilities,Utilities payment 2,0,UPI
+2023-11-07,Utilities,Utilities payment 3,-1,Net Banking

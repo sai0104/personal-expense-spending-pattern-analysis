@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+output/
+*.csv
+!expense_data.csv
+.DS_Store
+
